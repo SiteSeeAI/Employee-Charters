@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.03
+# SiteSee Charter Register v0.04
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -18,6 +18,8 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 | [Governance and Risk](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) | Victor Chen (CGR) | 6 | v0.03 approved on 30 November 2026 as the parent for CGR, G1, G01, G02, G03 and G04. F1–F6 accepted. |
 
 **Existing employee approval.** On 30 November 2026 the Operating Founder confirmed that Maya Bennett’s Chief Executive Officer Charter v1.1, dated 13 November 2026, is approved and remains in effect until the Founder approves a superseding revision. This confirmation resolves the earlier “Draft for Founder review” label in the supplied copy. Future revision needs will be recorded as they arise.
+
+**Individual charter submitted.** Victor Chen (CGR), Chief Governance and Risk Officer. v0.00 · Draft for Founder review, submitted 30 November 2026. Home and accountable owner are Governance and Risk and Victor Chen. Maya Bennett (CEO) is the executive reviewer. The draft derives from approved parent v0.03 and F1–F6. Individual approval, qualification and activation await their respective records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.00.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Victor_Chen_CGR_Employee_Charter_v0.00.docx).
 
 ## Dependencies and open boundaries
 
