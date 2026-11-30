@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.13**
+Version **v0.14**
+
+## Founder approval of the Governance and Risk parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Governance and Risk department charter and Word copy | v0.03 submitted | v0.03 approved | On 30 November 2026 the Operating Founder approved the complete charter as parent for CGR, G1, G01, G02, G03 and G04. Updated the approval record. | [b53c75f](https://github.com/SiteSeeAI/Employee-Charters/commit/b53c75f85d8926a7487e62283769ee372c21fed2) |
+| main | Charter register and Word copy, repository guide | Register v0.02, guide v0.13 | Register v0.03, guide v0.14 | Recorded the effective parent version and its six-role scope. | [ed7c979](https://github.com/SiteSeeAI/Employee-Charters/commit/ed7c97946a0b455ae67d6338b15a0b16aff3afbb) |
 
 ## Governance and Risk consolidated parent charter
 
@@ -103,3 +110,4 @@ On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team 
 | technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
 | governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
 | main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |
+
