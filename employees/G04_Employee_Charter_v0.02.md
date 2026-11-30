@@ -2,13 +2,13 @@
 
 **G04 · Counsel Coordination Specialist · v0.02**
 
-**Draft for Founder review** · Submitted 30 November 2026
+**Approved by the Founder** · 30 November 2026
 
 ## 1. Position record
 
 Thomas Adrian Blake (G1), Governance Review Manager, assigns Cora a question on Victor Chen’s (CGR) instructions. Her job begins with the clause and the decision that needs advice. It ends when Thomas accepts a record showing exactly what counsel was asked, what counsel answered and what still needs a decision. [Parent v0.03 §§3–5, C4–C5. Manual v1.8, G04, “Inputs outputs and acceptance.”]
 
-Governance and Risk is Cora’s home department. She is a specialist with one supervisor, Thomas, and no direct reports. Thomas owns her role content and reviews her work. Victor is the accountable department executive and reports to Maya Bennett (CEO). The Founder reviews this individual charter. Effective date and individual approval are pending. [Structure v2.4, “Governance and Risk reporting register” and “Agent upkeep ownership.” Parent v0.03 §§1, 3, 7. Portfolio v0.03 §§1, 11–12.]
+Governance and Risk is Cora’s home department. She is a specialist with one supervisor, Thomas, and no direct reports. Thomas owns her role content and reviews her work. Victor is the accountable department executive and reports to Maya Bennett (CEO). The Founder approved this individual charter on 30 November 2026, effective that date for role design. [Structure v2.4, “Governance and Risk reporting register” and “Agent upkeep ownership.” Parent v0.03 §§1, 3, 7. Portfolio v0.03 §§1, 11–12.]
 
 ## 2. Purpose and owned outputs
 
@@ -24,7 +24,7 @@ Cora owns the factual brief, its version history and the accuracy of her corresp
 
 ### C4 · Prepare the question for Thomas
 
-**Intake.** Thomas gives Cora the task and matter IDs, Victor’s instructions, the decision the business owner faces, the question for counsel and the latest useful decision time. He links the exact agreement, the clause, any redline and its comparison version, the adopted standard and edition, Michael’s accepted findings where applicable, and the source of each material fact. For a proposed send he also links the Founder’s mandate and any known fee use or estimate. Both workflow cards are draft designs for assigned Governance matters. Priority follows the exposure and recorded due time. [Parent v0.03 §§3–5, C1–C4. Architecture v1.6 §§4–5.]
+**Intake.** Thomas gives Cora the task and matter IDs, Victor’s instructions, the decision the business owner faces, the question for counsel and the latest useful decision time. He links the exact agreement, the clause, any redline and its comparison version, the adopted standard and edition, Michael’s accepted findings where applicable, and the source of each material fact. For a proposed send he also links the Founder’s mandate and any known fee use or estimate. Both workflow cards are approved designs for assigned Governance matters. Priority follows the exposure and recorded due time. [Parent v0.03 §§3–5, C1–C4. Architecture v1.6 §§4–5.]
 
 **Accept or return.** Cora checks that she can open the cited versions and repeat the question without guessing which draft or decision it concerns. She records acceptance of C4 or returns the missing item to Thomas, who obtains the correction from its producer. For a mismatched redline she records the expected and observed versions. The producer replaces it, and Cora checks the replacement against the originals. She can prepare an internal brief while an engagement decision is pending. She marks that decision and its owner on the brief. [Parent v0.03 §§4–5, C1–C4. Manual v1.8, “Operating rules and controlled handoffs.”]
 
@@ -100,13 +100,13 @@ Set the criteria before testing. On unseen cases, Cora must reproduce the exact 
 
 ## 10. Validation and activation readiness
 
-**Charter record.** Founder decision on this v0.02 text is pending. Record disposition, date, evidence, exact scope and any conditions. **Qualification record.** No independent qualification or approved scope is evidenced here. The two worked cases are desk checks of the design. Formal tests, correction and retest evidence belong in the separate qualification record. [Program v0.1, “Development and approval sequence,” stages 4–5. Portfolio v0.03 §§9–10.]
+**Charter record.** On 30 November 2026 the Operating Founder approved the full G04 employee charter v0.02 under Governance and Risk v0.03. The Founder’s decision in the Cora charter review thread was “CORA Approved”. **Qualification record.** No independent qualification or approved scope is evidenced here. The two worked cases are desk checks of the design. Formal tests, correction and retest evidence belong in the separate qualification record. [Program v0.1, “Development and approval sequence,” stages 4–5. Portfolio v0.03 §§9–10.]
 
 **External permission record.** For live C5, link the approved access grant and channel, the Founder’s transaction-specific mandate and Victor’s clearance and direction. Verify all three at execution. **Activation record.** Design only. A designated release authority must record tested workflows, accepted handoffs, approved configuration, monitoring, coverage, pause and recovery evidence, permitted action classes and release date. Thomas accepts business readiness. Celeste Quinn (T3) coordinates authorized release and Sienna Hart (T04) performs it. If the exact release authority is missing, hold deployment and route through Leah Morgan (CTO) and Maya. [Parent v0.03 §§5–7, §8 F4. Architecture v1.6 §§9, 11. CEO v1.1 §3, Schedule D.]
 
 ## 11. Governance and change record
 
-30 November 2026 · v0.00 was the initial submission under approved parent v0.03. In v0.01 the Founder accepted two drafting recommendations: identify the exact counsel-facing copy and hold a queued send when a revised agreement arrives. Version v0.02 adds reference footnotes to the two hotel examples. The charter awaits Founder review. Thomas owns role content, Victor reviews alignment to the department and the Founder decides the text. Record the decision against this exact version in the charter register and changelog. Recheck C4 and C5 when Thomas’s charter is drafted. A proposal for broader authority starts with a parent revision through Victor and Maya to the Founder. The current draft requests no enlargement of F4. [Parent v0.03 §§7–8. Program v0.1, “Keep three working records.” Team v0.12, “Review each draft.”]
+30 November 2026 · v0.00 was the initial submission under approved parent v0.03. In v0.01 the Founder accepted two drafting recommendations: identify the exact counsel-facing copy and hold a queued send when a revised agreement arrives. Version v0.02 adds reference footnotes to the two hotel examples. The Founder approved this version on 30 November 2026. Thomas owns role content, Victor reviews alignment to the department and the Founder decides the text. Record the decision against this exact version in the charter register and changelog. Recheck C4 and C5 when Thomas’s charter is drafted. A proposal for broader authority starts with a parent revision through Victor and Maya to the Founder. The approved charter carries forward F4 within the parent scope. [Parent v0.03 §§7–8. Program v0.1, “Keep three working records.” Team v0.12, “Review each draft.”]
 
 ## 12. Lifecycle and upkeep
 
