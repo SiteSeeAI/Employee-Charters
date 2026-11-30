@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.08**
+Version **v0.09**
+
+## Team Charter Blueprint submitted for adoption
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.11 | v0.12 | Completed the drafting standard, added the CEO source and department adoption record, and preserved approved Stage 2 wording. Full blueprint awaits Founder adoption. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
+| main | Charter repository guide | v0.08 | v0.09 | Updated the blueprint links and decision status. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
 
 ## Stage 2 closeout
 
