@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.24**
+Version **v0.25**
+
+## Leila Mansour’s initial employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) employee charter and matching editable Word copy | None | v0.00 | Submitted 30 November 2026. Draft for Founder review. Traces control evidence, claim dispositions and reviewed requirements through two hotel inquiry cases. | [200f7cb](https://github.com/SiteSeeAI/Employee-Charters/commit/200f7cbc336f50e78249344836a6d1dfaf7d9f5c) |
+| main | Charter register, editable register and repository guide | Register v0.10, guide v0.24 | Register v0.11, guide v0.25 | Recorded Leila’s submission and updated links to the current register. | [5a6f2a4](https://github.com/SiteSeeAI/Employee-Charters/commit/5a6f2a471407c7ceae4ce0ee57813645ca191569) |
 
 ## Founder approval of Michael S. Abbott’s employee charter
 
