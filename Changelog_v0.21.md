@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.20**
+Version **v0.21**
+
+## Workday closures during Advent, Lent and Passover
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.12 | v0.13 | Recorded the Founder’s selection of full-period closures on ordinarily scheduled workdays. Working draft for Founder review. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
+| main | Charter repository guide | v0.20 | v0.21 | Linked the updated blueprint and review copy. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
 
 ## CST and religious observances
 
