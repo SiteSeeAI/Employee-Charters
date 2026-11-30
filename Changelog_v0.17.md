@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.16**
+Version **v0.17**
+
+## Cora Nakamura revised charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.00 | v0.01 | Draft for Founder review. Identified the counsel-facing version and attachments at clearance, added the pre-dispatch hold and required reconciliation of an uncertain send. The Founder accepted these drafting recommendations on 30 November 2026. Charter approval is pending. | [9b2099c](https://github.com/SiteSeeAI/Employee-Charters/commit/9b2099c414beec28de8dcf8b12fb9403fa8f90ce) |
+| main | Charter register and Word copy, repository guide | Register v0.05, guide v0.16 | Register v0.06, guide v0.17 | Updated links and Cora’s review status. | [37a9a0e](https://github.com/SiteSeeAI/Employee-Charters/commit/37a9a0eae41d505c4b785173db9c8059e3342c97) |
 
 ## Cora Nakamura employee charter submitted for Founder review
 
