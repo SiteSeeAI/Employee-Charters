@@ -1,6 +1,6 @@
 # SiteSee Team Charter Blueprint
 
-v0.12  |  Complete blueprint submitted for Founder approval
+v0.12  |  Adopted by the Operating Founder on 30 November 2026
 
 Use this blueprint to write and compare departmental charters. A reader should be able to identify the outcome a team owns, the decisions it can make, and the point at which another team takes responsibility. Once approved, the team charter sets the limits for individual employee charters.
 
@@ -85,8 +85,8 @@ Publication and follow-up.  Update the charter register, linked handoff records 
 
 The Program Blueprint identifies a previously approved CEO charter. The supplied Maya Bennett CEO Charter is v1.1, dated 13 November 2026. Its own adoption record says “Draft for Founder review” and leaves the effective date unset. Cite an explicit Founder decision before relying on this version as an adopted delegation. For current role counts and reporting lines, use Structure v2.4 and the Stage 1 register.
 
-### Decision requested on this blueprint
+### Founder adoption of this blueprint
 
 On 30 November 2026 the Founder approved the four Stage 2 drafting rules and their applicability instruction. They appear in outline sections 4 and 5 and in the handoff worksheet. Version 0.12 retains their approved wording and adds the CEO reference and this adoption record.
 
-The remaining decision is whether to adopt this complete v0.12 document as the shared drafting standard for SiteSee department charters. Record that disposition against this version.
+Operating Founder, 30 November 2026. “I approve the SiteSee Team Charter Blueprint v0.12 as the shared drafting standard for all SiteSee departments.”
