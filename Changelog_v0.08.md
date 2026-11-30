@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.07**
+Version **v0.08**
+
+## Stage 2 closeout
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.1 (project source) | v0.11 | Incorporated the four Founder-approved insertions and applicability instruction into the reusable outline and worksheet. Other blueprint content retains working-draft status. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Stage 2 web workflow pilot and editable Word copy | v0.01 | v0.02 | Recorded Founder approval of recommendation 2. Both Stage 2 decisions are closed. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Charter repository guide | v0.07 | v0.08 | Updated current blueprint, pilot and review links. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
 
 ## Stage 2 Founder disposition
 
