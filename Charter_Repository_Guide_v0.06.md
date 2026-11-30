@@ -1,8 +1,10 @@
 # SiteSee charter repository guide
 
-Version **v0.05**
+Version **v0.06**
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.00.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. [Download the Word register](review/SiteSee_Charter_Register_v0.00.docx).
+
+The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.00.md) traces a hotel inquiry form through routine release and business rejection. The proposed outline wording and the open production-authorization decision await Founder review. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.00.docx).
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
