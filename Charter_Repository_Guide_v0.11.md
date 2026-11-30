@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.10**
+Version **v0.11**
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.00.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. [Download the Word register](review/SiteSee_Charter_Register_v0.00.docx).
 
@@ -35,6 +35,10 @@ Use the project sources together. Consult Maya Bennett’s CEO Charter v1.1 for 
 ## Word copies for Founder review
 
 Provide an editable Word (.docx) download with every department and individual employee charter submitted for Founder review. Match the charter text, version and approval status to the Markdown source. Save the Word copy under `review/` on its home branch and include a direct download in the handoff to the Founder.
+
+## Department dossier
+
+When the department charter and every employee charter for its home roster are complete, provide one downloadable, editable Word dossier. Place a contents page first, followed by the full department charter and the full charter for each employee. Identify each employee by name and role ID and retain the version and approval status of each included charter. Check the contents against the charter register so every role in the department appears once. Save the dossier under `review/` on the department branch and give the Founder one download link. Continue providing the individual Word review copies during drafting.
 
 ## File order and revision history
 
