@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.18**
+Version **v0.19**
+
+## Company-wide reply and client messaging hours
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee Charter Program Blueprint and editable Word copy | v0.1 | v0.11 | Recorded the Founder’s 12-hour reply and handoff direction, next-business-morning prospect and client dispatch, and Monday–Saturday hours and holiday closures. Calendar details remain open for confirmation. Working draft for Founder review. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
+| main | Charter repository guide | v0.18 | v0.19 | Linked the company-wide rule and Word copy. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
 
 ## Cora Nakamura review footnotes
 
