@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.23**
+Version **v0.24**
+
+## Founder approval of Michael S. Abbott’s employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Michael S. Abbott (G01) employee charter and editable Word copy | v0.00 draft | v0.01 approved | On 30 November 2026 the Founder approved the charter for role design with two edits. The hotel timeline records Victor’s assessment back to Thomas. The vendor retest quotes the corrected hypothetical clause. | [d4ff09d](https://github.com/SiteSeeAI/Employee-Charters/commit/d4ff09d8a2d74b302115b8307b80d2727a71b67c) |
+| main | Charter register, editable register and repository guide | Register v0.09, guide v0.23 | Register v0.10, guide v0.24 | Recorded the approval and updated register links. | [dcd5b01](https://github.com/SiteSeeAI/Employee-Charters/commit/dcd5b013775f3cf6e2f92c27af703a73a11456ab) |
 
 ## Michael S. Abbott’s initial employee charter
 
