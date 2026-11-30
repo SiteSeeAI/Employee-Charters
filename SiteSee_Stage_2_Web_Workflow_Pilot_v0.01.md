@@ -1,8 +1,8 @@
 # SiteSee Stage 2 web workflow pilot
 
-**v0.00 · 30 November 2026 · Written pilot complete · Proposed for Founder review**
+**v0.01 · 30 November 2026 · Written pilot complete · Release-authority rule approved · Outline wording proposed**
 
-A hotel inquiry can submit successfully and still give the hotel sales team the wrong information. That difference is the reason for the two walkthroughs. Zachary Stone tests the software. Nolan Wu checks what a hotel sales manager actually receives. Leah Morgan decides technical readiness and Adrian Patel decides business readiness. Even when both decisions are favorable, Celeste Quinn needs a separate authorization for the production version before she can assign deployment to Sienna Hart. The sources reviewed do not name the standing authorizer for routine web code. [Manual T03, P04, CTO, CPO, T3, T04; Technology and Product drafts]
+A hotel inquiry can submit successfully and still give the hotel sales team the wrong information. That difference is the reason for the two walkthroughs. Zachary Stone tests the software. Nolan Wu checks what a hotel sales manager actually receives. Leah Morgan decides technical readiness and Adrian Patel decides business readiness. Even when both decisions are favorable, Celeste Quinn needs a separate authorization for the production version before she can assign deployment to Sienna Hart. The Founder has reserved routine web-code authorization, version by version, through Maya Bennett until a written delegation takes effect. [Founder decision 1, this record] [Manual T03, P04, CTO, CPO, T3, T04; Technology and Product drafts]
 
 ## The change under review
 
@@ -16,7 +16,7 @@ Each row gives the sender, intended recipient, version, evidence the recipient m
 
 ### Stage boundary
 
-Stage 1 mapped 100 roles across eight units. The Marketing, Technology and Product charters are initial drafts at v0.00. Governance and Risk v0.02 records six accepted launch decisions and awaits confirmation as a parent charter. The blueprint identifies Maya Bennett’s CEO charter as approved. Its exact approved version remains open for later reconciliation. The proposals in this record await Founder disposition. [Register, Coverage and approval record; Governance §1; Program, Development and approval sequence]
+Stage 1 mapped 100 roles across eight units. The Marketing, Technology and Product charters are initial drafts at v0.00. Governance and Risk v0.02 records six accepted launch decisions and awaits confirmation as a parent charter. The blueprint identifies Maya Bennett’s CEO charter as approved. Its exact approved version remains open for later reconciliation. The shared-outline wording awaits Founder disposition. [Register, Coverage and approval record; Governance §1; Program, Development and approval sequence]
 
 <!-- page -->
 ## Routine release from brief to build
@@ -57,12 +57,12 @@ W09 and W11 have distinct recipients. Naomi reviews engineering evidence and Eth
 <!-- page -->
 ## Production release and content publication
 
-**Authority gap.** Leah can decide technical readiness. Adrian can decide business readiness. Marcus can authorize eligible routine content under Julian Torres’s standards. None of those decisions supplies the separate production-code authorization required by Celeste and Sienna. The sources specify escalation through Maya Bennett to the Operating Founder for an unchartered decision. For the written routine run only, suppose the Founder expressly authorizes A1 once and records its limits. That assumption lets the pilot test the last handoffs without inventing a standing delegation. [Manual, Operating rules and controlled handoffs, CEO, M2, CTO, CPO, T3, T04; Structure, Department acceptance and handoffs]
+**Founder decision 1 · Approved 30 November 2026.** Leah can decide technical readiness. Adrian can decide business readiness. Marcus can authorize eligible routine content under Julian Torres’s standards. None of those decisions supplies the separate production-code authorization required by Celeste and Sienna. The Founder approved reserving each routine web-code release to the Operating Founder through Maya Bennett until a written delegation identifies the role, eligible changes and rollback limits. Maya presents the decision and records the disposition. The A1 authorization below is a simulated example. A live release requires its own explicit decision for that version. [Manual, Operating rules and controlled handoffs, CEO, M2, CTO, CPO, T3, T04; Structure, Department acceptance and handoffs]
 
 | Transfer and version | Evidence of acceptance | Next action owner |
 | --- | --- | --- |
-| W17 · Celeste → Leah, A1 release packet | Leah accepts the missing-authority exception with both readiness records and the intended release scope. | Leah escalates the decision outside her recorded scope. [T3, CTO] |
-| W18 · Leah → Maya (CEO), A1 exception | Maya accepts the decision packet and identifies the unchartered action. | Maya seeks an explicit Founder decision. [CTO, CEO] |
+| W17 · Celeste → Leah, A1 release packet | Leah accepts the request for version-specific authorization with both readiness records and the intended release scope. | Leah escalates the decision outside her recorded scope. [T3, CTO] |
+| W18 · Leah → Maya (CEO), A1 authorization request | Maya accepts the decision packet and identifies the release reserved to the Founder. | Maya seeks an explicit Founder decision. [CTO, CEO] |
 | W19 · Maya → Operating Founder, A1 request | Founder receives the version, target, readiness evidence and recovery limits and explicitly records a one-release authorization in this example. | Founder decides the scope. Maya records the disposition. [CEO; pilot assumption] |
 | W20 · Maya → Celeste, Founder decision for A1 | Celeste accepts the Founder’s recorded authorization for A1, matches target, readiness and permitted recovery. | Celeste coordinates the release window, assigns deployment and arranges monitoring. [CEO, T3; pilot routing] |
 | W21 · Celeste → Sienna Hart (T04), authorized A1 | Sienna accepts the exact build, decision, procedure and permitted rollback. | Sienna executes the authorized deployment and records target, outcome and recovery state. [T3, T04] |
@@ -101,7 +101,7 @@ All three drafts describe compatible purposes. At their current level of detail,
 | W01–W08 · Marketing to Technology | Marketing names the brief and Technology’s acceptance of assignment and capacity. M2 owns priority, M1 accepts creative quality and M09 delivers D1. | Technology names engineering delivery but its handoff example covers database work. T1 accepts web work, T01 owns the application and T03 accepts the test candidate. Show the pending and revised brief on both sides. |
 | W09–W16 · Technology to Product and back | Technology owns technical tests. T03 supplies capability evidence to P1 and readiness evidence to T1 for the CTO. | Product distinguishes business acceptance from technical verification. P1 assigns P04 and brings the evidence to the CPO. Mirror the two dated decisions and exact candidate in Technology’s release record. |
 | R01–R08 · Product to Technology and back | Product returns defects to their owners and explicitly leaves the return and retest record to be drafted. P04 supplies the finding to P1 and the implementation evidence to T1. | Technology owns the correction assignment. T01 corrects this module, T03 independently retests it and P04 repeats business acceptance. Both drafts need the defect ID, new build and hold or resume disposition. |
-| W17–W23 · Technology release | Technology owns controlled release and leaves production approvals open. CTO, T3 and T04 profiles distinguish readiness, coordination and execution. | T3 needs separate authority before assigning T04. T07 accepts deployment evidence for observation. The production authorizer and limits need a recorded decision. |
+| W17–W23 · Technology release | Technology owns controlled release and leaves production approvals open. CTO, T3 and T04 profiles distinguish readiness, coordination and execution. | T3 needs separate authority before assigning T04. T07 accepts deployment evidence for observation. Founder decision 1 supplies the interim route through Maya. A standing delegation would require its own written scope and limits. |
 | C01–C02 · Marketing publication | Marketing owns communications. M2 accepts content and decides eligible routine publication. | M05 accepts Marcus’s instructions, publishes approved content and returns proof to M2. Technology’s code release cannot authorize C1. Link the records when one depends on the other. |
 
 **Reporting check.** Marcus and Clara report to Julian. Amara reports to Marcus and Celia to Clara. Eric, Meera and Zachary report to Naomi. Naomi and Celeste report to Leah. Sienna and Jasper report to Celeste. Nolan reports to Ethan and Ethan to Adrian. Julian, Leah and Adrian report to Maya, who reports to the Operating Founder. These reporting lines govern assignment and escalation. The direct test-evidence transfers in W11 and R04 are named working relationships. [Structure, reporting registers and Web service and integrated development; Register, Role and supervisor register]
@@ -127,10 +127,10 @@ All three drafts describe compatible purposes. At their current level of detail,
 
 “If a request starts both a code release and a content publication, create separate task records. For each, name the authorizer, executor, version and proof of completion. State whether the content can publish against the current live behavior or must wait for a specified deployment. Obtain separate acceptance for each task.”
 
-### Decisions for the Founder
+### Founder decision record
 
-1. **Production authorization.** Identify the role or office that may authorize routine web code, the governing instrument, eligible changes, limits, prerequisites and rollback authority. A practical interim choice is to reserve each version-specific authorization to the Founder through Maya until a standing delegation is recorded. An existing delegation can close this gap if its text and scope are supplied.
-2. **Drafting standard.** Accept or revise the four insertions above, including the proposed rule for a deferred or revised brief. Record the disposition against this pilot. Approval of wording and approval of production authority require separate entries. [Program, Keep three working records; Team, Review each draft]
+1. **Approved · Production authorization.** On 30 November 2026 the Founder approved recommendation one. The Operating Founder authorizes each routine web-code release through Maya until a written delegation identifies the role, eligible changes and rollback limits. Each live candidate requires a version-specific authorization.
+2. **Recommended · Drafting standard. Founder decision pending.** Adopt all four insertions with this sentence before them: “For every workflow, name the decision owner, the work version, the acceptance evidence and the next action owner. Apply the production-release and content-publication fields only when the workflow includes those actions.” This preserves ownership on delayed and rejected work across departments while keeping release-specific controls focused on the work they govern. [Program, Keep three working records; Team, Review each draft]
 
 <!-- page -->
 ## Source record
