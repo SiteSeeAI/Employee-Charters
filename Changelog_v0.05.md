@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.04**
+Version **v0.05**
+
+## Stage 1 company-wide map
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Charter_Register_v0.00.md and Word review copy | — | v0.00 | Initial register maps all 100 roles across eight units, with existing approvals and unresolved dependencies. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
+| main | Charter_Repository_Guide_v0.05.md | v0.04 | v0.05 | Linked Stage 1 register and Word download. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
 
 ## Word downloads for Founder review
 
