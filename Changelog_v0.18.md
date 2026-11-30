@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.17**
+Version **v0.18**
+
+## Cora Nakamura review footnotes
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.01 | v0.02 | Added footnotes defining the two hotel examples’ record labels. Draft for Founder review. | [aa8fbf9](https://github.com/SiteSeeAI/Employee-Charters/commit/aa8fbf969477ed553239372d1f3049103fdfb469) |
+| main | Charter register and Word copy, repository guide | Register v0.06, guide v0.17 | Register v0.07, guide v0.18 | Linked the revised review copies. | [2617276](https://github.com/SiteSeeAI/Employee-Charters/commit/26172761655c43621189e8a12176cd9f5f9b75a0) |
 
 ## Cora Nakamura revised charter submitted for Founder review
 
