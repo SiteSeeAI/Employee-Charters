@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.25**
+Version **v0.26**
+
+## Founder approval of Leila Mansour’s employee charter and standing footer rule
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) employee charter and editable Word copy | v0.00 draft | v0.01 approved | On 30 November 2026 the Founder approved role design with a concise finding, an illustrative closure test, and decision context for reference labels in same-page footers. | [f8eeb20](https://github.com/SiteSeeAI/Employee-Charters/commit/f8eeb205a0164a9a9f86f080fe0982069fe61c6d) |
+| main | Charter register, editable register and repository guide | Register v0.11, guide v0.25 | Register v0.12, guide v0.26 | Recorded G02 approval and the Founder’s standing footer rule for new and revised charters. | [7f4814f](https://github.com/SiteSeeAI/Employee-Charters/commit/7f4814feb1a4b3320389dec729b731ae24b30768) |
 
 ## Leila Mansour’s initial employee charter
 
