@@ -1,6 +1,6 @@
 # SiteSee Charter Program Blueprint
 
-Working draft v0.11  |  Proposed for Founder review
+Working draft v0.12  |  Proposed for Founder review
 
 This blueprint governs how SiteSee develops its charter set. It maps the organization, places each decision at the right level, and defines how an approved change reaches every affected charter. Use the separate Team Charter Blueprint v0.12 to write each department document.
 
@@ -63,17 +63,19 @@ Count nights, Saturdays, Sundays and holidays. Opening hours do not pause the cl
 
 ### Prospect and client messages
 
-SiteSee’s business hours are 05:00–17:45, Monday through Saturday. Sundays, major U.S. holidays and major Christian holidays are closed. The authorized communicator sends prospect and client messages on the morning of the next business day. For an inbound message, use its receipt date to identify the next open business day. For scheduled outreach, use the date the message is ready and authorized for dispatch.
+SiteSee’s business hours are 05:00–17:45 CST, Monday through Saturday. Sundays, major U.S. holidays and the religious closures on SiteSee’s calendar are closed. The authorized communicator sends prospect and client messages on the morning of the next business day, using SiteSee’s CST schedule. For an inbound message, use its receipt date to identify the next open business day. For scheduled outreach, use the date the message is ready and authorized for dispatch.
 
 If the internal deadline comes first, the owner records the response and its disposition within 12 hours and queues the approved message for the next business morning. Record the actual send separately. A queued reply does not count as a delivered customer message. Counsel and other outside parties set their own response times unless an agreement says otherwise.
 
 ### Weekend example
 
-A hotel’s message reaches SiteSee at 17:30 on Saturday. The internal response is due by 05:30 Sunday. The assigned communicator sends the reply Monday morning if Monday is open, or on the next open business morning if Monday is a holiday.
+A hotel’s message reaches SiteSee at 17:30 CST on Saturday. The internal response is due by 05:30 CST Sunday. The assigned communicator sends the reply Monday morning if Monday is open, or on the next open business morning if Monday is a holiday.
 
-### Calendar details for Founder confirmation
+### Holiday calendar
 
-Before configuring scheduled sends, record the time zone for SiteSee’s hours, the morning sending window and its time zone for recipients, and the closure calendar with its observed-date rule. Each department cites this rule when drafting or revising its handoffs.
+SiteSee observes Christmas, Passover, Maundy Thursday, Good Friday, Easter, Advent, Epiphany, Lent, Ash Wednesday, Ascension Day and All Saints’ Day. The annual calendar must identify the closure dates for Advent, Lent and Passover. The Founder has yet to specify which dates within those periods are closed.
+
+Calendar settings still to confirm are the major U.S. holiday list, whether a substitute weekday is observed, and the exact CST morning send window. Each department cites this rule when drafting or revising its handoffs.
 
 ## Development and approval sequence
 
