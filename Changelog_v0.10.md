@@ -1,6 +1,15 @@
 # SiteSee charter changelog
 
-Version **v0.09**
+Version **v0.10**
+
+## Founder adoption of the Team Charter Blueprint
+
+On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team Charter Blueprint v0.12 as the shared drafting standard for all SiteSee departments.”
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.12 submitted | v0.12 adopted | Recorded the decision on the submitted version. Scope is the complete shared drafting standard for all departments. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
+| main | Charter repository guide | v0.09 | v0.10 | Updated the adoption status. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
 
 ## Team Charter Blueprint submitted for adoption
 
