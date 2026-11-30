@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.05**
+Version **v0.06**
+
+## Stage 2 web workflow pilot
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Stage_2_Web_Workflow_Pilot_v0.00.md and editable Word review copy | — | v0.00 | Two written walkthroughs complete. Production authorizer unresolved. Proposed shared-outline wording awaits Founder review. Existing charter approval states preserved. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
+| main | Charter_Repository_Guide_v0.06.md | v0.05 | v0.06 | Indexed the Stage 2 record and Word review copy. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
 
 ## Stage 1 company-wide map
 
