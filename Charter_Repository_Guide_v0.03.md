@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.02**
+Version **v0.03**
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
@@ -13,7 +13,7 @@ Use the branch for the employee’s home department. Record work for other depar
 | Operations | [00_Operations_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/00_Operations_Charter_v0.00.md) |
 | Product | [00_Product_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) |
 | Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
-| Governance and Risk | [00_Governance_and_Risk_Charter_v0.01.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.01.md) |
+| Governance and Risk | [00_Governance_and_Risk_Charter_v0.02.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.02.md) |
 
 ## Project Sources for charter drafting and review
 
