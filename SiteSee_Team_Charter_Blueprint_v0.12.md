@@ -1,6 +1,6 @@
 # SiteSee Team Charter Blueprint
 
-Working draft v0.11  |  Stage 2 drafting rules approved 30 November 2026
+v0.12  |  Complete blueprint submitted for Founder approval
 
 Use this blueprint to write and compare departmental charters. A reader should be able to identify the outcome a team owns, the decisions it can make, and the point at which another team takes responsibility. Once approved, the team charter sets the limits for individual employee charters.
 
@@ -12,6 +12,8 @@ Use this blueprint to write and compare departmental charters. A reader should b
 | Employee Manual v1.8 | Identify each employee by role ID and check the work assigned to that role. Preserve the distinction between doing, reviewing and authorizing the work. |
 | AI First Company System Architecture v1.6 | Trace the event that starts the work, the record that carries it, the acceptance event and the exception path. Check the difference between planned capability and current operating status. |
 | AI Employee Portfolio Charter Master Template v0.03 | Adapt its workflow, authority, review and change records to the team level. Keep the full job description and individual qualification plan in the employee portfolio. |
+| Charter Program Blueprint v0.1 | Use “Development and approval sequence” and “Keep three working records” to record the parent version, linked handoffs and Founder decisions. |
+| Maya Bennett CEO Charter v1.1 | Consult §§3 and 11 for executive escalation, delegation and the recorded disposition. Verify any claimed authority against the applicable Founder decision. See the review note on the final page. |
 
 ### Where external research belongs
 
@@ -64,3 +66,27 @@ Coverage.  Compare the functions with the role register in both directions. Acco
 Scenario check.  Walk a normal delivery, a returned item and a pending acceptance through both charters. At each step identify one active owner and the action that moves the work forward.
 
 Revision and approval.  Record what changed, why, who is affected and which decisions remain open. Recheck affected charters. Record Founder approval before using a team charter as the baseline for employee charters.
+
+## Founder review and adoption
+
+Use the record below when a department charter is ready for decision. It identifies the specific text the Founder reviewed and tells the team which decisions it may carry into employee charters.
+
+### Record the decision
+
+Document and scope.  Enter the department, accountable executive, charter version and repository link. Name the decisions or sections submitted for approval.
+
+Evidence.  Link the roster check and the paired handoffs. Record the result of the routine, rejected and pending cases. Identify any disagreement between departments and who owns its resolution.
+
+Founder disposition.  Record the decision, date, evidence reference, scope approved, conditions and any matters returned for revision. If the Founder approves only part of the text, identify the sections that still need a decision.
+
+Publication and follow-up.  Update the charter register, linked handoff records and changelog. File a matching editable Word copy under review/ on the home branch. Cite the approved parent version when drafting each employee charter. Route a proposal to expand delegated authority back to the parent-charter decision owner.
+
+### Reading the CEO reference
+
+The Program Blueprint identifies a previously approved CEO charter. The supplied Maya Bennett CEO Charter is v1.1, dated 13 November 2026. Its own adoption record says “Draft for Founder review” and leaves the effective date unset. Cite an explicit Founder decision before relying on this version as an adopted delegation. For current role counts and reporting lines, use Structure v2.4 and the Stage 1 register.
+
+### Decision requested on this blueprint
+
+On 30 November 2026 the Founder approved the four Stage 2 drafting rules and their applicability instruction. They appear in outline sections 4 and 5 and in the handoff worksheet. Version 0.12 retains their approved wording and adds the CEO reference and this adoption record.
+
+The remaining decision is whether to adopt this complete v0.12 document as the shared drafting standard for SiteSee department charters. Record that disposition against this version.
