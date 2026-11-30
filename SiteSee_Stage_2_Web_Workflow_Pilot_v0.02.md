@@ -1,6 +1,6 @@
 # SiteSee Stage 2 web workflow pilot
 
-**v0.01 · 30 November 2026 · Written pilot complete · Release-authority rule approved · Outline wording proposed**
+**v0.02 · 30 November 2026 · Stage 2 complete · Both Founder decisions recorded**
 
 A hotel inquiry can submit successfully and still give the hotel sales team the wrong information. That difference is the reason for the two walkthroughs. Zachary Stone tests the software. Nolan Wu checks what a hotel sales manager actually receives. Leah Morgan decides technical readiness and Adrian Patel decides business readiness. Even when both decisions are favorable, Celeste Quinn needs a separate authorization for the production version before she can assign deployment to Sienna Hart. The Founder has reserved routine web-code authorization, version by version, through Maya Bennett until a written delegation takes effect. [Founder decision 1, this record] [Manual T03, P04, CTO, CPO, T3, T04; Technology and Product drafts]
 
@@ -16,7 +16,7 @@ Each row gives the sender, intended recipient, version, evidence the recipient m
 
 ### Stage boundary
 
-Stage 1 mapped 100 roles across eight units. The Marketing, Technology and Product charters are initial drafts at v0.00. Governance and Risk v0.02 records six accepted launch decisions and awaits confirmation as a parent charter. The blueprint identifies Maya Bennett’s CEO charter as approved. Its exact approved version remains open for later reconciliation. The shared-outline wording awaits Founder disposition. [Register, Coverage and approval record; Governance §1; Program, Development and approval sequence]
+Stage 1 mapped 100 roles across eight units. The Marketing, Technology and Product charters are initial drafts at v0.00. Governance and Risk v0.02 records six accepted launch decisions and awaits confirmation as a parent charter. The blueprint identifies Maya Bennett’s CEO charter as approved. Its exact approved version remains open for later reconciliation. The Founder approved the shared-outline wording for use in department drafting. [Register, Coverage and approval record; Governance §1; Program, Development and approval sequence]
 
 <!-- page -->
 ## Routine release from brief to build
@@ -34,7 +34,7 @@ Marcus owns the business backlog throughout. Naomi accepts a specific engineerin
 | W07 · Naomi → Eric M. Lawson (T01), assignment v1 + D1/S1 | Eric accepts the receipt-template module, source version, design and criterion. The connector contract stays in scope as a dependency. | Eric implements the change and records the build and dependencies. [T1, T01, T02] |
 | W08 · Eric → Zachary Stone (T03), A1 + D1/S1 | Zachary accepts the identifiable build, implementation notes, test cases and a reproducible submission. | Zachary runs independent technical tests. Eric owns any returned application defect. [T01, T03] |
 
-**Deferred intake.** If Naomi defers W01, she records the capacity issue and proposed scope or timing. Marcus keeps the request, revises the brief and asks Naomi to accept the new version. Marcus accepts revised business intent. A change to an adopted Product requirement goes through Ethan to Adrian for adoption before retest. The drafts leave the resubmission record open. This wording is proposed below. [Marketing, Next drafting decision; Manual M2, T1, P1, CPO]
+**Deferred intake.** If Naomi defers W01, she records the capacity issue and proposed scope or timing. Marcus keeps the request, revises the brief and asks Naomi to accept the new version. Marcus accepts revised business intent. A change to an adopted Product requirement goes through Ethan to Adrian for adoption before retest. The drafts leave the resubmission record open. The approved drafting rule below covers resubmission. [Marketing, Next drafting decision; Manual M2, T1, P1, CPO]
 
 <!-- page -->
 ## Routine release from test to readiness
@@ -107,9 +107,11 @@ All three drafts describe compatible purposes. At their current level of detail,
 **Reporting check.** Marcus and Clara report to Julian. Amara reports to Marcus and Celia to Clara. Eric, Meera and Zachary report to Naomi. Naomi and Celeste report to Leah. Sienna and Jasper report to Celeste. Nolan reports to Ethan and Ethan to Adrian. Julian, Leah and Adrian report to Maya, who reports to the Operating Founder. These reporting lines govern assignment and escalation. The direct test-evidence transfers in W11 and R04 are named working relationships. [Structure, reporting registers and Web service and integrated development; Register, Role and supervisor register]
 
 <!-- page -->
-## Proposed wording for the shared outline
+## Approved wording for the shared outline
 
-**Proposed for Founder review.** The following insertions refer to the Team Charter Blueprint v0.1. They would give both authors of an interface the same drafting instructions. They confer no operational authority.
+The Founder approved the four insertions together with this instruction for the Team Charter Blueprint v0.11:
+
+“For every workflow, name the decision owner, the work version, the acceptance evidence and the next action owner. Apply the production-release and content-publication fields only when the workflow includes those actions.”
 
 **Section 4 · Decision authority — append**
 
@@ -130,7 +132,7 @@ All three drafts describe compatible purposes. At their current level of detail,
 ### Founder decision record
 
 1. **Approved · Production authorization.** On 30 November 2026 the Founder approved recommendation one. The Operating Founder authorizes each routine web-code release through Maya until a written delegation identifies the role, eligible changes and rollback limits. Each live candidate requires a version-specific authorization.
-2. **Recommended · Drafting standard. Founder decision pending.** Adopt all four insertions with this sentence before them: “For every workflow, name the decision owner, the work version, the acceptance evidence and the next action owner. Apply the production-release and content-publication fields only when the workflow includes those actions.” This preserves ownership on delayed and rejected work across departments while keeping release-specific controls focused on the work they govern. [Program, Keep three working records; Team, Review each draft]
+2. **Approved · Drafting standard.** On 30 November 2026 the Founder approved the four insertions and the applicability instruction above. They are incorporated in Team Charter Blueprint v0.11. [Program, Keep three working records; Team, Review each draft]
 
 <!-- page -->
 ## Source record

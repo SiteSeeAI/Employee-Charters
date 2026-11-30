@@ -1,10 +1,10 @@
 # SiteSee charter repository guide
 
-Version **v0.07**
+Version **v0.08**
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.00.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. [Download the Word register](review/SiteSee_Charter_Register_v0.00.docx).
 
-The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.01.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The shared-outline wording awaits a separate Founder decision. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.01.docx).
+The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
@@ -26,7 +26,7 @@ Use these six project documents together. Cite each by its published version and
 | Source | Use |
 | --- | --- |
 | SiteSee Charter Program Blueprint v0.1 | Map the charter hierarchy, development sequence, dependencies, approval process and changes that affect other teams. |
-| SiteSee Team Charter Blueprint v0.1 | Draft each department charter using the common outline. Check decision limits, handoff acceptance, exception handling and employee charter boundaries. |
+| [SiteSee Team Charter Blueprint v0.11](SiteSee_Team_Charter_Blueprint_v0.11.md) · [Word copy](review/SiteSee_Team_Charter_Blueprint_v0.11.docx) | Draft each department charter using the common outline. Check decision limits, handoff acceptance, exception handling and employee charter boundaries. |
 | SiteSee Corporate Manager and Specialist Structure v2.4 | Verify reporting lines and named handoff routes. |
 | SiteSee Employee Manual v1.8 | Verify role IDs and individual responsibilities. |
 | SiteSee AI First Company System Architecture v1.6 | Trace operational events, records, acceptance and escalation. |
