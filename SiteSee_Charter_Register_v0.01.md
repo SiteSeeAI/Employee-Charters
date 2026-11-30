@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.00
+# SiteSee Charter Register v0.01
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -17,13 +17,13 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 | [Technology](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) | Leah Morgan (CTO) | 15 | v0.00. Initial working draft. |
 | [Governance and Risk](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.02.md) | Victor Chen (CGR) | 6 | v0.02. Six launch decisions accepted. Parent charter confirmation pending. |
 
-**Existing employee approval.** The Program Blueprint and Corporate Leadership overview identify Maya’s CEO charter as previously approved. Its exact approved version and instrument are not present on the Corporate Leadership branch. Link them when reconciling the overview. No other individual charter files appeared on the eight home branches at this checkpoint. A roster entry alone establishes neither charter approval nor permission to act.
+**Existing employee approval.** On 30 November 2026 the Operating Founder confirmed that Maya Bennett’s Chief Executive Officer Charter v1.1, dated 13 November 2026, is approved and remains in effect until the Founder approves a superseding revision. This confirmation resolves the earlier “Draft for Founder review” label in the supplied copy. Future revision needs will be recorded as they arise.
 
 ## Dependencies and open boundaries
 
 | Home unit | What to resolve or verify in the next stages |
 | --- | --- |
-| Corporate leadership | Reconcile the corporate overview with Maya’s existing approved CEO charter. Capture its exact version and the decisions reserved to the Founder. |
+| Corporate leadership | Use Maya’s approved CEO charter v1.1 when reconciling the corporate overview and its Founder-reserved decisions. |
 | Marketing | Marketing owns the web request and content publication. Agree with Technology on deferred requests, capacity and revised scope. |
 | Sales | Verify commercial limits and the two accepted transfers from the executed agreement into Finance billing and Operations fulfillment. |
 | Finance | Define the billing packet that Finance accepts from Sales and who returns incomplete evidence for correction. |
@@ -185,4 +185,4 @@ Each role inherits the home unit and parent-charter status above its table. The 
 - *SiteSee AI First Company System Architecture v1.6*, §§4–5 and “Runtime state and version contract.” Distinguishes role assignment from operational authority and readiness.
 - *SiteSee AI Employee Portfolio Charter Master Template v0.03*, §§1, 4 and 9–12. Records the parent scope, workflow, qualification and activation dependencies of each future employee charter.
 
-**Next in the blueprint.** Stage 2 tests the Marketing–Technology–Product web workflow with a routine release and a rejected change. Use the existing Governance and Risk work in later reconciliation. Individual charters follow approval of their parent scope.
+**Program status.** The Stage 2 pilot is complete. Individual charters follow approval of their parent scope.
