@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.11**
+Version **v0.12**
+
+## CEO charter approval confirmed
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter register and Word copy | v0.00 | v0.01 | Founder confirmed on 30 November 2026 that Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
+| main | Charter repository guide | v0.11 | v0.12 | Linked the updated register and recorded the CEO charter status. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
 
 ## Completed department dossiers
 
