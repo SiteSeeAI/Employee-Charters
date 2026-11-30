@@ -1,6 +1,12 @@
 # SiteSee charter changelog
 
-Version **v0.10**
+Version **v0.11**
+
+## Completed department dossiers
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter repository guide | v0.10 | v0.11 | Recorded the Founder’s single-download requirement for each completed department charter and its full set of employee charters. | [40cd474](https://github.com/SiteSeeAI/Employee-Charters/commit/40cd474e2e501ff98caf7185fdd2de539020749c) |
 
 ## Founder adoption of the Team Charter Blueprint
 
