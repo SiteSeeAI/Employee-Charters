@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.12**
+Version **v0.13**
+
+## Governance and Risk consolidated parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Department charter and matching Word review copy | v0.02 | v0.03 | Final text submitted for Founder adoption. F1–F6 retain their accepted scope. Applied Team Blueprint v0.12 and CEO Charter v1.1, checked six roles and both workflows, and identified pending counterpart references. | [ce24bb5](https://github.com/SiteSeeAI/Employee-Charters/commit/ce24bb57812ffb0084ed7b79fba98ae8c13f5a86) |
+| main | Charter register and Word copy | v0.01 | v0.02 | Recorded the exact version and its pending full-text adoption. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
+| main | Repository guide | v0.12 | v0.13 | Linked the new register and parent charter. Pinned the pilot’s historical v0.02 citation in both formats. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
 
 ## CEO charter approval confirmed
 
