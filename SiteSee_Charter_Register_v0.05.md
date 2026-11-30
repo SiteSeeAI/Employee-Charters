@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.04
+# SiteSee Charter Register v0.05
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -20,6 +20,8 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 **Existing employee approval.** On 30 November 2026 the Operating Founder confirmed that Maya Bennett’s Chief Executive Officer Charter v1.1, dated 13 November 2026, is approved and remains in effect until the Founder approves a superseding revision. This confirmation resolves the earlier “Draft for Founder review” label in the supplied copy. Future revision needs will be recorded as they arise.
 
 **Individual charter submitted.** Victor Chen (CGR), Chief Governance and Risk Officer. v0.00 · Draft for Founder review, submitted 30 November 2026. Home and accountable owner are Governance and Risk and Victor Chen. Maya Bennett (CEO) is the executive reviewer. The draft derives from approved parent v0.03 and F1–F6. Individual approval, qualification and activation await their respective records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.00.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Victor_Chen_CGR_Employee_Charter_v0.00.docx).
+
+**Individual charter submitted.** Cora Nakamura (G04), Counsel Coordination Specialist. v0.00 · Draft for Founder review, submitted 30 November 2026. Governance and Risk is the home department. Thomas Adrian Blake (G1) owns role content and reviews the work. Victor Chen (CGR) is the accountable executive. The draft applies approved parent v0.03, C4–C5 and F4. Individual approval is pending. Qualification sign-off and live counsel communication require separate authority. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G04_Employee_Charter_v0.00.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Cora_Nakamura_G04_Employee_Charter_v0.00.docx).
 
 ## Dependencies and open boundaries
 
@@ -188,5 +190,3 @@ Each role inherits the home unit and parent-charter status above its table. The 
 - *SiteSee AI Employee Portfolio Charter Master Template v0.03*, §§1, 4 and 9–12. Records the parent scope, workflow, qualification and activation dependencies of each future employee charter.
 
 **Program status.** The Stage 2 pilot is complete. Individual charters follow approval of their parent scope.
-
-
