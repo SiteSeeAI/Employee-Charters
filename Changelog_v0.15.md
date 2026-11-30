@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.14**
+Version **v0.15**
+
+## Victor Chen employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Victor Chen (CGR) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Derived from approved parent v0.03. Records F1–F6, both desk checks, qualification and activation prerequisites. | [de482f5](https://github.com/SiteSeeAI/Employee-Charters/commit/de482f5e3f71a87a25640fc24e7ad9850629cb96) |
+| main | Charter register and Word copy, repository guide | Register v0.03, guide v0.14 | Register v0.04, guide v0.15 | Indexed Victor’s initial draft and updated register links. Individual approval is pending. | [631f1d4](https://github.com/SiteSeeAI/Employee-Charters/commit/631f1d41a3d98f8afe90d4d7ca49151755611915) |
 
 ## Founder approval of the Governance and Risk parent charter
 
