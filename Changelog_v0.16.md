@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.15**
+Version **v0.16**
+
+## Cora Nakamura employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Applies parent v0.03, C4–C5 and F4 to an authorized referral and a changed agreement and fee ceiling. Qualification sign-off remains open. | [070ba85](https://github.com/SiteSeeAI/Employee-Charters/commit/070ba8521be1099a45d8655ac33c1fc1fc657c2f) |
+| main | Charter register and Word copy, repository guide | Register v0.04, guide v0.15 | Register v0.05, guide v0.16 | Indexed Cora’s initial draft and refreshed the register links. Individual approval is pending. | [5d92c17](https://github.com/SiteSeeAI/Employee-Charters/commit/5d92c176539740f2eb4dc2a43abdd4cf4f436889) |
 
 ## Victor Chen employee charter submitted for Founder review
 
@@ -117,4 +124,3 @@ On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team 
 | technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
 | governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
 | main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |
-
