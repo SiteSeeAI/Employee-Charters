@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.00**
+Version **v0.01**
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
@@ -14,6 +14,19 @@ Use the branch for the employee’s home department. Record work for other depar
 | Product | [00_Product_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) |
 | Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
 | Governance and Risk | [00_Governance_and_Risk_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.00.md) |
+
+## Project Sources for charter drafting and review
+
+Use these six project documents together. Cite each by its published version and relevant section when drafting or revising a charter.
+
+| Source | Use |
+| --- | --- |
+| SiteSee Charter Program Blueprint v0.1 | Map the charter hierarchy, development sequence, dependencies, approval process and changes that affect other teams. |
+| SiteSee Team Charter Blueprint v0.1 | Draft each department charter using the common outline. Check decision limits, handoff acceptance, exception handling and employee charter boundaries. |
+| SiteSee Corporate Manager and Specialist Structure v2.4 | Verify reporting lines and named handoff routes. |
+| SiteSee Employee Manual v1.8 | Verify role IDs and individual responsibilities. |
+| SiteSee AI First Company System Architecture v1.6 | Trace operational events, records, acceptance and escalation. |
+| SiteSee AI Employee Portfolio Charter Master Template v0.03 | Structure individual portfolios within the approved department scope. |
 
 ## File order and revision history
 
