@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.21**
+Version **v0.22**
+
+## Founder approval of Cora Nakamura’s employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and matching editable Word copy | v0.02 draft | v0.02 approved | On 30 November 2026 the Operating Founder approved the full charter. Qualification, activation and external communication retain their separate decision records. | [905cee5](https://github.com/SiteSeeAI/Employee-Charters/commit/905cee538252a08bcc716a32c6d96d83600dc97a) |
+| main | Charter register, editable register and repository guide | Register v0.07, guide v0.21 | Register v0.08, guide v0.22 | Recorded Cora’s approval and updated the register links. | [8337334](https://github.com/SiteSeeAI/Employee-Charters/commit/83373345c8735303be4c289fcc686d4854d959af) |
 
 ## Workday closures during Advent, Lent and Passover
 
