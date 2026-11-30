@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Cora Nakamura
 
-**G04 · Counsel Coordination Specialist · v0.01**
+**G04 · Counsel Coordination Specialist · v0.02**
 
 **Draft for Founder review** · Submitted 30 November 2026
 
@@ -44,7 +44,7 @@ Cora owns the factual brief, its version history and the accuracy of her corresp
 
 ### Case 1 · A hotel requests uncapped liability
 
-Worked desk check. The names of the lawyer and matter, document labels, wording and fees in these two cases are fictional.
+Worked desk check. The names of the lawyer and matter, document labels, wording and fees in these two cases are fictional.[^1]
 
 **Assignment.** On Victor’s instructions Thomas assigns Cora matter H-17. Michael S. Abbott (G01) has compared Hotel Agreement revision 4, §12.2, with the identified adopted liability standard. The hotel’s text reads, “SiteSee’s liability under this agreement is unlimited.” His C2 finding identifies the departure, cites the standard and links Sales’ request. Thomas has accepted C2. Victor’s Q1 is “What exposure does §12.2 of revision 4 create for SiteSee, and what change to that wording would you recommend?” Cora accepts C4 for revision 4 only. [Parent v0.03 §5, C1–C4.]
 
@@ -56,7 +56,7 @@ Worked desk check. The names of the lawyer and matter, document labels, wording 
 
 ### Case 2 · A revised draft exceeds the fee ceiling
 
-**Revision 5 arrives before dispatch.** Cora holds the queued B1-external send, records the arrival of revision 5 and tells Thomas which versions are affected. Thomas routes the changed clause to Michael for review. If Q1 on revision 4 still serves a specific purpose, Victor records that purpose and expressly reconfirms the original packet. Cora checks M1 and the clearance again before sending it. If Victor needs advice on revision 5, Cora keeps the old send on hold and prepares the revised brief. Victor can clear a revised packet within M1. An expanded matter or higher ceiling goes through Maya to the Founder. [Parent v0.03 §§4–5, C1–C5, §8 F4.]
+**Revision 5 arrives before dispatch.** Cora holds the queued B1-external send, records the arrival of revision 5 and tells Thomas which versions are affected. Thomas routes the changed clause to Michael for review. If Q1 on revision 4 still serves a specific purpose, Victor records that purpose and expressly reconfirms the original packet. Cora checks M1 and the clearance again before sending it. If Victor needs advice on revision 5, Cora keeps the old send on hold and prepares the revised brief. Victor can clear a revised packet within M1. An expanded matter or higher ceiling goes through Maya to the Founder.[^2] [Parent v0.03 §§4–5, C1–C5, §8 F4.]
 
 **If the original send is in flight or already delivered.** When dispatch is uncertain, Cora reconciles the original message ID and send key before sending either version. If B1-external was delivered, she retains the receipt against revision 4. In this example Lee advises, within the existing exchange, that the expanded question will exceed M1’s ceiling. Cora records the fee notice. The notice gives no authority for added work and supplies no receipt for revision 5. [Parent v0.03 §§4–6, C4–C5, §8 F4.]
 
@@ -100,13 +100,13 @@ Set the criteria before testing. On unseen cases, Cora must reproduce the exact 
 
 ## 10. Validation and activation readiness
 
-**Charter record.** Founder decision on this v0.01 text is pending. Record disposition, date, evidence, exact scope and any conditions. **Qualification record.** No independent qualification or approved scope is evidenced here. The two worked cases are desk checks of the design. Formal tests, correction and retest evidence belong in the separate qualification record. [Program v0.1, “Development and approval sequence,” stages 4–5. Portfolio v0.03 §§9–10.]
+**Charter record.** Founder decision on this v0.02 text is pending. Record disposition, date, evidence, exact scope and any conditions. **Qualification record.** No independent qualification or approved scope is evidenced here. The two worked cases are desk checks of the design. Formal tests, correction and retest evidence belong in the separate qualification record. [Program v0.1, “Development and approval sequence,” stages 4–5. Portfolio v0.03 §§9–10.]
 
 **External permission record.** For live C5, link the approved access grant and channel, the Founder’s transaction-specific mandate and Victor’s clearance and direction. Verify all three at execution. **Activation record.** Design only. A designated release authority must record tested workflows, accepted handoffs, approved configuration, monitoring, coverage, pause and recovery evidence, permitted action classes and release date. Thomas accepts business readiness. Celeste Quinn (T3) coordinates authorized release and Sienna Hart (T04) performs it. If the exact release authority is missing, hold deployment and route through Leah Morgan (CTO) and Maya. [Parent v0.03 §§5–7, §8 F4. Architecture v1.6 §§9, 11. CEO v1.1 §3, Schedule D.]
 
 ## 11. Governance and change record
 
-30 November 2026 · v0.00 was the initial submission under approved parent v0.03. In v0.01 the Founder accepted two drafting recommendations: identify the exact counsel-facing copy and hold a queued send when a revised agreement arrives. The charter awaits Founder review. Thomas owns role content, Victor reviews alignment to the department and the Founder decides the text. Record the decision against this exact version in the charter register and changelog. Recheck C4 and C5 when Thomas’s charter is drafted. A proposal for broader authority starts with a parent revision through Victor and Maya to the Founder. The current draft requests no enlargement of F4. [Parent v0.03 §§7–8. Program v0.1, “Keep three working records.” Team v0.12, “Review each draft.”]
+30 November 2026 · v0.00 was the initial submission under approved parent v0.03. In v0.01 the Founder accepted two drafting recommendations: identify the exact counsel-facing copy and hold a queued send when a revised agreement arrives. Version v0.02 adds reference footnotes to the two hotel examples. The charter awaits Founder review. Thomas owns role content, Victor reviews alignment to the department and the Founder decides the text. Record the decision against this exact version in the charter register and changelog. Recheck C4 and C5 when Thomas’s charter is drafted. A proposal for broader authority starts with a parent revision through Victor and Maya to the Founder. The current draft requests no enlargement of F4. [Parent v0.03 §§7–8. Program v0.1, “Keep three working records.” Team v0.12, “Review each draft.”]
 
 ## 12. Lifecycle and upkeep
 
@@ -123,3 +123,7 @@ Set the criteria before testing. On unseen cases, Cora must reproduce the exact 
 **CEO** — Maya Bennett Chief Executive Officer Charter v1.1, §3 decision rights and Schedules B and D, §4 W04 and §11 governance and adoption. The Founder’s 30 November 2026 confirmation in the Stage 1 charter register resolves the older draft label. **Architecture** — SiteSee AI First Company System Architecture v1.6, §§2, 4–6, 9, 11 and the event-driven maintenance and runtime-state sections.
 
 **Portfolio** — SiteSee AI Employee Portfolio Charter Master Template v0.03, §§1–12. **Program** — SiteSee Charter Program Blueprint v0.1, “How the charter set fits together,” “Development and approval sequence” and “Keep three working records.” **Team** — SiteSee Team Charter Blueprint v0.12, “Sources and their authority,” “Handoff and review worksheet” and “Review each draft.”
+
+[^1]: H-17 is the hotel matter. M1 is the Founder’s original approval naming Alex Lee, the matter and the $2,000 fee ceiling. Q1 is Victor’s question about uncapped liability in revision 4. B1 is Cora’s internal brief for Thomas. B1-external is the copy Victor clears for Lee. R1 is Lee’s dated reply. C4 is the brief assignment and review. C5 is the authorized exchange with counsel and Cora’s return of the record to Thomas.
+
+[^2]: M1 still refers to the original approval for revision 4. For revision 5, B2 is Cora’s revised internal brief and B2-external is the copy prepared for Lee. Q2 is the question about adding the hotel’s affiliates. M2 is the Founder’s amended approval for the expanded matter and higher fee ceiling, if granted.
