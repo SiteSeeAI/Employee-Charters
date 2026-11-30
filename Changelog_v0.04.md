@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.03**
+Version **v0.04**
+
+## Word downloads for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | review/SiteSee_Governance_and_Risk_Department_Charter_v0.02.docx | — | v0.02 | Added the editable review copy of the existing v0.02 charter. Parent charter confirmation remains pending. | [68b3a9d](https://github.com/SiteSeeAI/Employee-Charters/commit/68b3a9d9f36962096cde10dd347e2ea876e2d169) |
+| main | Charter_Repository_Guide_v0.04.md | v0.03 | v0.04 | Recorded the Founder’s requirement for a Word download with every department and employee charter review. | [82c1584](https://github.com/SiteSeeAI/Employee-Charters/commit/82c1584432ead1583002a5ca7090f58372fd5716) |
 
 ## Governance and Risk department charter
 
