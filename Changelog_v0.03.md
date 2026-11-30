@@ -1,11 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.02**
+Version **v0.03**
 
 ## Governance and Risk department charter
 
 | Branch | Document | Previous | New | Change and status | Commit |
 | --- | --- | --- | --- | --- | --- |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.02.md | v0.01 | v0.02 | Founder accepted F1–F6 on 30 November 2026. Updated the authority table and both cases. Consolidated parent charter awaits confirmation. | [2974168](https://github.com/SiteSeeAI/Employee-Charters/commit/29741685ce65aa671ef7c548994082e440d97eab) |
+| main | Charter_Repository_Guide_v0.03.md | v0.02 | v0.03 | Index updated to the revised charter. | [4a55dc3](https://github.com/SiteSeeAI/Employee-Charters/commit/4a55dc379158d74856fbf1e0481ea0b3640fa724) |
 | governance-and-risk | 00_Governance_and_Risk_Charter_v0.01.md | v0.00 | v0.01 | Draft for Founder review. Assigned all six roles, traced customer terms and policy maintenance, and recorded six open decisions. Approval pending. | [b69c439](https://github.com/SiteSeeAI/Employee-Charters/commit/b69c439d5abdf9988bd22fbb53392f16f1437132) |
 | main | Charter_Repository_Guide_v0.02.md | v0.01 | v0.02 | Updated the index to the current Governance and Risk draft. | [cec323e](https://github.com/SiteSeeAI/Employee-Charters/commit/cec323ef8ff3203839546b90a0efb7eb879e81f1) |
 
