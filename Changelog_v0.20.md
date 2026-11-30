@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.19**
+Version **v0.20**
+
+## CST and religious observances
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.11 | v0.12 | Recorded CST and the eleven religious observances named by the Founder. Closure dates within multi-day observances, U.S. holiday details and the precise sending window remain open. Working draft for Founder review. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
+| main | Charter repository guide | v0.19 | v0.20 | Updated the blueprint reference and Word link. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
 
 ## Company-wide reply and client messaging hours
 
