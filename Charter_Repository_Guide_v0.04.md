@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.03**
+Version **v0.04**
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
@@ -27,6 +27,10 @@ Use these six project documents together. Cite each by its published version and
 | SiteSee Employee Manual v1.8 | Verify role IDs and individual responsibilities. |
 | SiteSee AI First Company System Architecture v1.6 | Trace operational events, records, acceptance and escalation. |
 | SiteSee AI Employee Portfolio Charter Master Template v0.03 | Structure individual portfolios within the approved department scope. |
+
+## Word copies for Founder review
+
+Provide an editable Word (.docx) download with every department and individual employee charter submitted for Founder review. Match the charter text, version and approval status to the Markdown source. Save the Word copy under `review/` on its home branch and include a direct download in the handoff to the Founder.
 
 ## File order and revision history
 
