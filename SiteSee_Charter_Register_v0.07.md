@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.06
+# SiteSee Charter Register v0.07
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -21,7 +21,7 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 
 **Individual charter submitted.** Victor Chen (CGR), Chief Governance and Risk Officer. v0.00 · Draft for Founder review, submitted 30 November 2026. Home and accountable owner are Governance and Risk and Victor Chen. Maya Bennett (CEO) is the executive reviewer. The draft derives from approved parent v0.03 and F1–F6. Individual approval, qualification and activation await their respective records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.00.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Victor_Chen_CGR_Employee_Charter_v0.00.docx).
 
-**Individual charter submitted.** Cora Nakamura (G04), Counsel Coordination Specialist. v0.01 · Draft for Founder review, revised 30 November 2026. Governance and Risk is the home department. Thomas Adrian Blake (G1) owns role content and reviews the work. Victor Chen (CGR) is the accountable executive. The draft applies approved parent v0.03, C4–C5 and F4. The counsel-facing copy and the hold on a queued send when a newer agreement arrives are explicit. Individual approval is pending. Qualification sign-off and live counsel communication require separate authority. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G04_Employee_Charter_v0.01.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Cora_Nakamura_G04_Employee_Charter_v0.01.docx).
+**Individual charter submitted.** Cora Nakamura (G04), Counsel Coordination Specialist. v0.02 · Draft for Founder review, revised 30 November 2026. Governance and Risk is the home department. Thomas Adrian Blake (G1) owns role content and reviews the work. Victor Chen (CGR) is the accountable executive. The draft applies approved parent v0.03, C4–C5 and F4. The counsel-facing copy and the hold on a queued send when a newer agreement arrives are explicit. Reference footnotes define the labels in both hotel examples. Individual approval is pending. Qualification sign-off and live counsel communication require separate authority. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G04_Employee_Charter_v0.02.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Cora_Nakamura_G04_Employee_Charter_v0.02.docx).
 
 ## Dependencies and open boundaries
 
