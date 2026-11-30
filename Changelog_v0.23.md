@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.22**
+Version **v0.23**
+
+## Michael S. Abbott’s initial employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Michael S. Abbott (G01) employee charter and matching editable Word copy | None | v0.00 | Submitted 30 November 2026. Draft for Founder review. Specifies customer and vendor terms comparison, review disposition, response timing and qualification. | [a240826](https://github.com/SiteSeeAI/Employee-Charters/commit/a2408267baf91abdac863a29c1416d29180f33f7) |
+| main | Charter register, editable register and repository guide | Register v0.08, guide v0.22 | Register v0.09, guide v0.23 | Recorded the G01 draft and updated links to the current register. | [7d373e9](https://github.com/SiteSeeAI/Employee-Charters/commit/7d373e90065b1216027fc5f2c3cfbd9bc0c7265e) |
 
 ## Founder approval of Cora Nakamura’s employee charter
 
