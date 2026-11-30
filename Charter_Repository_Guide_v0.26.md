@@ -1,8 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.25**
+Version **v0.26**
 
-The [Stage 1 charter register](SiteSee_Charter_Register_v0.11.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.11.docx).
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.12.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.12.docx).
 
 The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 
@@ -35,6 +35,8 @@ Use the project sources together. Consult Maya Bennett’s CEO Charter v1.1 for 
 ## Word copies for Founder review
 
 Provide an editable Word (.docx) download with every department and individual employee charter submitted for Founder review. Match the charter text, version and approval status to the Markdown source. Save the Word copy under `review/` on its home branch and include a direct download in the handoff to the Founder.
+
+**Standing Founder direction, 30 November 2026.** In every new or revised charter, explain case, evidence, build, account, workflow and decision labels in the footer of each page where they appear. Give the reader the specific item or event behind the label and the question it helps the named owner decide. Repeat the explanation when a label recurs on another page. Carry the same explanations beside the corresponding section in Markdown. Check their placement in the paginated Word copy and in a compiled dossier.
 
 ## Department dossier
 
