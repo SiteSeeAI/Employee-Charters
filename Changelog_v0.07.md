@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.06**
+Version **v0.07**
+
+## Stage 2 Founder disposition
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Stage 2 web workflow pilot and Word review copy | v0.00 | v0.01 | Founder approved version-specific routine web-code authorization through Maya until written delegation. Drafting standard recommended with an applicability clause; Founder decision pending. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
+| main | Charter repository guide | v0.06 | v0.07 | Indexed the revised pilot, Word review copy and decision status. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
 
 ## Stage 2 web workflow pilot
 
