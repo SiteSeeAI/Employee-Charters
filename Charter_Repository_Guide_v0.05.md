@@ -1,6 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.04**
+Version **v0.05**
+
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.00.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. [Download the Word register](review/SiteSee_Charter_Register_v0.00.docx).
 
 Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
 
