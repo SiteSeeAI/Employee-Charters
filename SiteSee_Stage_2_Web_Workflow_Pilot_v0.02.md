@@ -156,4 +156,4 @@ Short role codes in this pilot refer to the named Employee Manual profile, espec
 
 [Marketing v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/marketing/00_Marketing_Charter_v0.00.md) · [Technology v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) · [Product v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) · Purpose and reporting, Handoff to develop, Next drafting decision.
 
-[Governance and Risk v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.02.md) · §1 Charter record and §8 Founder decision record. The six accepted launch decisions retain their recorded scope.
+[Governance and Risk v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/29741685ce65aa671ef7c548994082e440d97eab/00_Governance_and_Risk_Charter_v0.02.md) · §1 Charter record and §8 Founder decision record. The six accepted launch decisions retain their recorded scope.

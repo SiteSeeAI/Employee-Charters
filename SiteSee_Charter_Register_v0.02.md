@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.01
+# SiteSee Charter Register v0.02
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -15,7 +15,7 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 | [Operations](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/00_Operations_Charter_v0.00.md) | Elena Brooks (COO) | 17 | v0.00. Initial working draft. |
 | [Product](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) | Adrian Patel (CPO) | 6 | v0.00. Initial working draft. |
 | [Technology](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) | Leah Morgan (CTO) | 15 | v0.00. Initial working draft. |
-| [Governance and Risk](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.02.md) | Victor Chen (CGR) | 6 | v0.02. Six launch decisions accepted. Parent charter confirmation pending. |
+| [Governance and Risk](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) | Victor Chen (CGR) | 6 | v0.03. Final text submitted for parent-charter adoption. F1–F6 accepted. |
 
 **Existing employee approval.** On 30 November 2026 the Operating Founder confirmed that Maya Bennett’s Chief Executive Officer Charter v1.1, dated 13 November 2026, is approved and remains in effect until the Founder approves a superseding revision. This confirmation resolves the earlier “Draft for Founder review” label in the supplied copy. Future revision needs will be recorded as they arise.
 
@@ -30,7 +30,7 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 | Operations | Set acceptance evidence for fulfillment and release. Carry the Governance upkeep and closure decisions into the Operations charter. |
 | Product | Specify business acceptance, ownership of returned defects and retest evidence for the shared web workflow. |
 | Technology | Identify who accepts technical delivery and who may release or grant access. Keep technical testing separate from Product’s business acceptance. |
-| Governance and Risk | Founder accepted F1–F6. Confirm v0.02 as the employee-charter parent. Carry the corresponding responsibilities into receiving charters. Record the named signer, approved fallbacks and counsel mandate before use. |
+| Governance and Risk | Founder accepted F1–F6. Record the Founder’s disposition of the consolidated v0.03 parent charter. Carry the corresponding responsibilities into receiving charters. Record the named signer, approved fallbacks and counsel mandate before use. |
 
 ## Role and supervisor register
 
@@ -186,3 +186,4 @@ Each role inherits the home unit and parent-charter status above its table. The 
 - *SiteSee AI Employee Portfolio Charter Master Template v0.03*, §§1, 4 and 9–12. Records the parent scope, workflow, qualification and activation dependencies of each future employee charter.
 
 **Program status.** The Stage 2 pilot is complete. Individual charters follow approval of their parent scope.
+
