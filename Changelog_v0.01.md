@@ -1,6 +1,12 @@
 # SiteSee charter changelog
 
-Version **v0.00**
+Version **v0.01**
+
+## Blueprint references
+
+| Branch | Document | Previous | New | Change | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter_Repository_Guide_v0.01.md | v0.00 | v0.01 | Added both v0.1 blueprints alongside the four original project sources and specified their use in charter drafting and review. | [587061a](https://github.com/SiteSeeAI/Employee-Charters/commit/587061a6e346e7f268bb0032fbe25dd92310ac7c) |
 
 ## Initial repository setup
 
