@@ -1,6 +1,6 @@
 # SiteSee Charter Program Blueprint
 
-Working draft v0.12  |  Proposed for Founder review
+Working draft v0.13  |  Proposed for Founder review
 
 This blueprint governs how SiteSee develops its charter set. It maps the organization, places each decision at the right level, and defines how an approved change reaches every affected charter. Use the separate Team Charter Blueprint v0.12 to write each department document.
 
@@ -73,9 +73,9 @@ A hotel’s message reaches SiteSee at 17:30 CST on Saturday. The internal respo
 
 ### Holiday calendar
 
-SiteSee observes Christmas, Passover, Maundy Thursday, Good Friday, Easter, Advent, Epiphany, Lent, Ash Wednesday, Ascension Day and All Saints’ Day. The annual calendar must identify the closure dates for Advent, Lent and Passover. The Founder has yet to specify which dates within those periods are closed.
+SiteSee observes Christmas, Passover, Maundy Thursday, Good Friday, Easter, Advent, Epiphany, Lent, Ash Wednesday, Ascension Day and All Saints’ Day. During the full periods of Advent, Lent and Passover, SiteSee closes on every date that would ordinarily be a workday (Monday through Saturday). A Sunday within any of these periods creates no substitute closure. Record the full periods on the annual calendar when determining the next open business morning.
 
-Calendar settings still to confirm are the major U.S. holiday list, whether a substitute weekday is observed, and the exact CST morning send window. Each department cites this rule when drafting or revising its handoffs.
+The major U.S. holiday list, the observed-date policy for U.S. holidays and the exact CST morning send window remain open. Each department cites this rule when drafting or revising its handoffs.
 
 ## Development and approval sequence
 

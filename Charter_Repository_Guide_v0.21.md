@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.20**
+Version **v0.21**
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.07.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.07.docx).
 
@@ -25,7 +25,7 @@ Use the project sources together. Consult Maya Bennett’s CEO Charter v1.1 for 
 
 | Source | Use |
 | --- | --- |
-| [SiteSee Charter Program Blueprint v0.12](SiteSee_Charter_Program_Blueprint_v0.12.md) · [Word copy](review/SiteSee_Charter_Program_Blueprint_v0.12.docx) | Map charter scope and approval. Apply the company-wide 12-hour reply and handoff rule and the next-business-morning prospect and client sending rule. |
+| [SiteSee Charter Program Blueprint v0.13](SiteSee_Charter_Program_Blueprint_v0.13.md) · [Word copy](review/SiteSee_Charter_Program_Blueprint_v0.13.docx) | Map charter scope and approval. Apply the company-wide 12-hour reply and handoff rule and the next-business-morning prospect and client sending rule. |
 | [SiteSee Team Charter Blueprint v0.12](SiteSee_Team_Charter_Blueprint_v0.12.md) · [Word copy](review/SiteSee_Team_Charter_Blueprint_v0.12.docx) | Draft each department charter using the common outline. Check decision limits, handoff acceptance, exception handling and employee charter boundaries. |
 | SiteSee Corporate Manager and Specialist Structure v2.4 | Verify reporting lines and named handoff routes. |
 | SiteSee Employee Manual v1.8 | Verify role IDs and individual responsibilities. |
