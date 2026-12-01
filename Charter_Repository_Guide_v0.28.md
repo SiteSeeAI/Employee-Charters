@@ -1,8 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.27**
+Version **v0.28**
 
-The [Stage 1 charter register](SiteSee_Charter_Register_v0.13.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.13.docx).
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.14.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.14.docx).
 
 The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 

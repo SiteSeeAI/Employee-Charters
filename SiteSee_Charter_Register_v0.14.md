@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.13
+# SiteSee Charter Register v0.14
 
 Stage 1 · Company-wide map · 30 November 2026
 
@@ -26,6 +26,8 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 **Individual charter approved.** Michael S. Abbott (G01), Contract Review Specialist. The Founder approved v0.01 for role design on 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews Michael’s findings. Victor Chen (CGR) is the accountable executive. The approved revision records Victor’s assessment before C6 and quotes the corrected vendor clause used in the O1-V retest. Qualification and activation require separate decisions. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G01_Employee_Charter_v0.01.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Michael_S_Abbott_G01_Employee_Charter_v0.01.docx).
 
 **Individual charter approved.** Leila Mansour (G02), Compliance Evidence Analyst. The Operating Founder approved v0.01 for role design on 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews Leila’s findings. Victor Chen (CGR) is the accountable executive. Both worked cases name the evidence, the decision Thomas faces and the next owner. The editable charter explains case labels in the footer of each page where they appear. The Founder directed the addition of decision flowcharts. Illustrated edition v0.02 places the overall process and handoffs first, followed by the access-claim and changed-recipient cases. Qualification and activation require separate decisions. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G02_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Leila_Mansour_G02_Employee_Charter_v0.02.docx).
+
+**Individual charter submitted.** Arthur Dean Wells (G03), Policy and Risk Registrar. v0.00 · Draft for Founder review, submitted 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews the register entries. Victor Chen (CGR) is the accountable executive. The draft traces a privacy revision through verified implementation and an internal risk through changed customer exposure. Qualification and activation await separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G03_Employee_Charter_v0.00.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Arthur_Dean_Wells_G03_Employee_Charter_v0.00.docx).
 
 ## Dependencies and open boundaries
 
