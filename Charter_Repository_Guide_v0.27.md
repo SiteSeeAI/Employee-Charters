@@ -1,8 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.26**
+Version **v0.27**
 
-The [Stage 1 charter register](SiteSee_Charter_Register_v0.12.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.12.docx).
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.13.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.13.docx).
 
 The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 
@@ -38,9 +38,15 @@ Provide an editable Word (.docx) download with every department and individual e
 
 **Standing Founder direction, 30 November 2026.** In every new or revised charter, explain case, evidence, build, account, workflow and decision labels in the footer of each page where they appear. Give the reader the specific item or event behind the label and the question it helps the named owner decide. Repeat the explanation when a label recurs on another page. Carry the same explanations beside the corresponding section in Markdown. Check their placement in the paginated Word copy and in a compiled dossier.
 
+## Decision flowcharts for team and employee charters
+
+The Founder requires decision flowcharts for every position and every team charter. Put them on dedicated pages at the end of the individual charter. Start with the overall decision process and its handoffs. Then illustrate each worked case in the order it appears in that charter. Use the same titles or case numbers so a reader can find the corresponding narrative.
+
+Connect actions and decision points with arrows. Label each branch with the condition or observed result that selects it. Name who decides, who acts next, and where a returned item, correction or escalation re-enters the process. Use everyday wording and repeat the applicable reference explanations in each page footer. Keep the diagrams consistent with the approved authority and the worked examples. Include matching diagrams in the Markdown copy.
+
 ## Department dossier
 
-When the department charter and every employee charter for its home roster are complete, provide one downloadable, editable Word dossier. Place a contents page first, followed by the full department charter and the full charter for each employee. Identify each employee by name and role ID and retain the version and approval status of each included charter. Check the contents against the charter register so every role in the department appears once. Save the dossier under `review/` on the department branch and give the Founder one download link. Continue providing the individual Word review copies during drafting.
+When the department charter and every employee charter for its home roster are complete, provide one downloadable, editable Word dossier. Place a contents page first, followed by the full department charter and the full charter for each employee. Identify each employee by name and role ID and retain the version and approval status of each included charter. Check the contents against the charter register so every role in the department appears once. Save the dossier under `review/` on the department branch and give the Founder one download link. Continue providing the individual Word review copies during drafting. When assembling the dossier, retain the decision and case pages immediately after their own team or employee charter. Apply the rule to previously completed charters as well. Check each roster entry, case order, chart legibility and same-page footer in the compiled Word document before delivery.
 
 ## File order and revision history
 
