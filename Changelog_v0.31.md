@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.30**
+Version **v0.31**
+
+## Thomas Adrian Blake charter submission on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Thomas Adrian Blake (G1), Governance Review Manager, Markdown and editable Word charter | Initial | v0.00 | Pending Founder Approval for role design. Four specialist interfaces, six Founder decisions, two worked cases and three decision charts. | [6d8c195](https://github.com/SiteSeeAI/Employee-Charters/commit/6d8c1953b3884428dbc7be08c57bab92d7474fd8) |
+| main | Charter register and Word register, shared handoff register and repository guide | Charter register v0.16, guide v0.30 | Charter register v0.17, shared handoff register v0.00, guide v0.31 | Recorded Thomas’s submission and indexed the approved parent’s transfer IDs for counterpart review. Preserved Arthur’s recorded v0.02 approval. | [f031e92](https://github.com/SiteSeeAI/Employee-Charters/commit/f031e923eb5eb0e65d5a9f090bc1dea880cb4b35) |
 
 ## Arthur Dean Wells charter approval on 1 December 2026
 
@@ -222,3 +229,4 @@ On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team 
 | technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
 | governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
 | main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |
+
