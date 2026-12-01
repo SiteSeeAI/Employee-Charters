@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.29**
+Version **v0.30**
+
+## Arthur Dean Wells charter approval on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03), Policy and Risk Registrar | v0.01 in repository | v0.02 approved | Founder decision “Arthur Dean Wells = Accepted.” Approval covers the v0.02 role design. The effective date, qualification, access and live activation require separate records. | [55bab0c](https://github.com/SiteSeeAI/Employee-Charters/commit/55bab0cba94bd6bce466be2edc486bfc66143666) |
+| main | Charter register, editable register and repository guide | Register v0.15, guide v0.29 | Register v0.16, guide v0.30 | Recorded the approved version, decision date and scope, and linked the matching charter copies. | [d77885a](https://github.com/SiteSeeAI/Employee-Charters/commit/d77885a598e7a74b7ecddb318b96508f73d89ffc) |
 
 ## Arthur Dean Wells charter revision
 
