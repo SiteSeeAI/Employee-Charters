@@ -2,7 +2,7 @@
 
 **CGR · Chief Governance and Risk Officer · v0.01**
 
-**Pending Founder Approval · Submitted 1 December 2026**
+**Approved for role design · 1 December 2026**
 
 ## 1 Position record
 
@@ -16,7 +16,7 @@ A hotel sales manager needs to know which terms SiteSee can offer. An Operations
 
 I own Governance standards within their recorded delegation, policy interpretation, exposure classification and escalation. I supervise Thomas’s judgment on the quality of his reviews. Routine work can go directly from him to its business owner. Sales owns negotiation, Operations owns vendor performance, Technology owns control tests, and qualified counsel supplies legal advice. Section 9 sets out how my own judgment is tested. [Manual v1.8, Victor, “Principal responsibilities” and “Decisions and role boundaries”. Parent v0.03 §§3–4, 7.]
 
-The Founder approved the department parent on 30 November 2026. The decision now requested concerns my individual role design. Its effective date, qualification, access and activation each require a separate record. The workflows apply to Hospitality, SiteSee’s growth priority, and Real Estate, its first implementation workflow. [Parent v0.03 §§1, 7–8. Portfolio v0.03 §§1, 9–12. SiteSee Charters project instructions, 1 December 2026.]
+The Founder approved the department parent on 30 November 2026. The Founder approved my v0.01 individual role design on 1 December 2026. Its effective date, qualification, access and activation each require a separate record. The workflows apply to Hospitality, SiteSee’s growth priority, and Real Estate, its first implementation workflow. [Parent v0.03 §§1, 7–8. Portfolio v0.03 §§1, 9–12. SiteSee Charters project instructions, 1 December 2026.]
 
 **Page references.** CGR · Victor Chen interprets policy and assesses material exposure. G1 · Thomas Adrian Blake accepts the specialist review and routes exceptions. G01 · Michael S. Abbott compares the contract to the adopted standard. G02 · Leila Mansour checks claim and data-use evidence against policy. G03 · Arthur Dean Wells registers the authorized decision and its closure. G04 · Cora Nakamura checks the permitted packet before counsel contact.
 
@@ -178,9 +178,9 @@ Retain the controlled sources, curriculum version, unseen results, deficiencies,
 
 ## 11 Governance and change record
 
-**v0.01 · Pending Founder Approval.** This revision supersedes the v0.00 review draft. I own the text. Maya reviews it. The Founder decides the role design. Record the approved version, sections, date, scope, conditions, evidence and effective date when decided. This revision incorporates the later response rule, Thomas’s specialist acceptance tests, the hotel’s communication route, same-page explanations and decision charts. It requests no expansion of authority. For any future expansion, label it “Proposed expansion of authority”, identify affected roles, limits and evidence, and take a parent-charter revision through Maya to the Founder. After adoption, reconcile both sides of each handoff and retest the affected work. [Parent v0.03 §§7–8. Program v0.13, “Keep three working records”. Team v0.12, “Record the decision”.]
+**v0.01 · Approved for role design.** This revision supersedes the v0.00 review draft. I own the text. Maya reviews it. The Founder approved v0.01 as written for role design on 1 December 2026 (assessment decision D1): “Victor Chen’s v0.01 charter = approved.” The operational effective date, qualification, access and activation require separate records. This revision incorporates the later response rule, Thomas’s specialist acceptance tests, the hotel’s communication route, same-page explanations and decision charts. It requests no expansion of authority. For any future expansion, label it “Proposed expansion of authority”, identify affected roles, limits and evidence, and take a parent-charter revision through Maya to the Founder. After adoption, reconcile both sides of each handoff and retest the affected work. [Parent v0.03 §§7–8. Program v0.13, “Keep three working records”. Team v0.12, “Record the decision”.]
 
-I checked Thomas’s v0.00 against Michael’s standardized v0.02, Leila’s v0.03, Arthur’s v0.02 and Cora’s v0.03, especially §§4–5 of each. The Founder approved Thomas’s v0.00 role design on 1 December 2026. The charter register confirms that decision. Michael, Leila and Cora have standardized working copies newer than their repository copies. I used the working copies to check handoffs and the dated decisions to establish authority. Victor’s own approval and any live transfer still require their respective records. [Thomas review thread, 1 December 2026. SiteSee Charter Register v0.18, “Coverage and approval record”. Shared Handoff Register v0.01, Governance review interfaces. Parent v0.03 §8.]
+I checked Thomas’s v0.00 against Michael’s standardized v0.02, Leila’s v0.03, Arthur’s v0.02 and Cora’s v0.03, especially §§4–5 of each. The Founder approved Thomas’s v0.00 role design on 1 December 2026. The charter register confirms that decision. Michael, Leila and Cora have standardized working copies newer than their repository copies. I used the working copies to check handoffs and the dated decisions to establish authority. My role-design approval is recorded above. Each live transfer requires its own record. [Thomas review thread, 1 December 2026. SiteSee Charter Register v0.18, “Coverage and approval record”. Shared Handoff Register v0.01, Governance review interfaces. Parent v0.03 §8.]
 
 **Page references.** CEO · Maya Bennett, Chief Executive Officer, decides within delegation or refers the matter to the Founder.
 
