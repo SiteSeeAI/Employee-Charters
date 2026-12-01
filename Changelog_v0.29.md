@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.28**
+Version **v0.29**
+
+## Arthur Dean Wells charter revision
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03) charter and editable Word copy | v0.00 | v0.01 | Pending Founder Approval. Added the clarification loop, named the Case 1 decision owners, separated the noon customer deadline from the 13:50 internal expiry, and removed citations to Victor’s draft. | [6dfb80d](https://github.com/SiteSeeAI/Employee-Charters/commit/6dfb80ddc3291fe5e2a4001b7c11c9f8e82c3570) |
+| main | Charter register, editable register and repository guide | Register v0.14, guide v0.28 | Register v0.15, guide v0.29 | Updated Arthur’s status and links to both review copies. | [0cfa234](https://github.com/SiteSeeAI/Employee-Charters/commit/0cfa234ce5669f815fcc251af7113a80ed01274c) |
 
 ## Arthur Dean Wells initial charter
 
