@@ -2,7 +2,7 @@
 
 Arthur Dean Wells · G03 · Policy and Risk Registrar
 
-v0.00 · Draft for Founder review · 30 November 2026
+v0.01 · Pending Founder Approval · 30 November 2026
 
 ## 1 Position record
 
@@ -34,7 +34,7 @@ Review disposition. I take Thomas’s exact wording for the reviewed version, pr
 
 Risk and closure. I open a supported risk even while acceptance is pending. I record the observed consequence, exposure, evidence, owner, deadline and decision status separately. To record closure I match the authorized verifier’s dated conclusion, scope and result to the outstanding condition. A partial result closes only the part verified. I send Thomas the remaining exposure and its owner.
 
-*Governance and Risk Department Charter v0.03 §§3–5, 7–8. Employee Manual v1.8, G03 “Inputs outputs and acceptance.” Leila Mansour charter v0.02 §§4–5 and Michael S. Abbott charter v0.01 §§4–5, specialist findings to Thomas. Victor Chen charter v0.00 §4, draft, consistent with parent §4.*
+*Governance and Risk Department Charter v0.03 §§3–5, 7–8. Employee Manual v1.8, G03 “Inputs outputs and acceptance.” Leila Mansour charter v0.02 §§4–5 and Michael S. Abbott charter v0.01 §§4–5, specialist findings to Thomas.*
 
 **Page references.** Adoption asks Arthur which dated version has authority. Review disposition asks Thomas which use the reviewed version permits. Risk acceptance identifies who assumed which exposure. Closure asks Arthur which outstanding condition the verifier actually cleared.
 
@@ -136,11 +136,13 @@ Sunday 09:00. Thomas accepts the changed-risk entry, confirms the schedule refer
 
 Sunday 11:15. In this example Victor recommends that Maya seek a two-hour extension. I link recommendation v1 to the original acceptance and changed-risk entry. Maya owns the Founder request. Her acknowledgment of the packet supplies neither the Founder’s decision nor the customer’s agreement. I hold the proposed relief open and flag noon to Thomas. Any required customer assent belongs with the authorized commercial owner.
 
+Sunday 12:00. With the Founder’s answer outstanding and delivery unverified, I record that the customer deadline has passed, alert Thomas and keep the customer item open.
+
 Register at expiry · Sunday 13:50. The internal acceptance v1 has expired. Audrey says the report is fixed. I append her assurance and time, mark “acceptance expired; mitigation unverified,” and report the overdue evidence to Thomas. The original record still names Simone, its internal scope, terms and expiry. The customer item shows its noon deadline passed, delivery unverified, Founder answer outstanding. I do not backdate an approval or infer that the customer received anything.
 
 Next entries. To record internal resolution I need the restored report version, snapshot reconciliation, actual internal delivery and Thomas’s verified disposition against the original conditions. For the customer item I need Maya’s exact journaled answer if relief was sought, the applicable commercial evidence and verified delivery or other authorized resolution against the promise. I append each result with its verifier, version, time and next owner. A refusal goes back to Sales for a compliant recovery. Until the evidence arrives Thomas sees both open items and their separate owners.
 
-*Governance and Risk Department Charter v0.03 §§2–5, 7–8. Manual v1.8, G03 “Inputs outputs and acceptance” and “Access performance and escalation.” CEO Charter v1.1 §3 and §11. Victor Chen charter v0.00 §4, classification and escalation.*
+*Governance and Risk Department Charter v0.03 §§2–5, 7–8. Manual v1.8, G03 “Inputs outputs and acceptance” and “Access performance and escalation.” CEO Charter v1.1 §3 and §11.*
 
 **Page references.** Case 2 — which risk still needs a decision and which needs proof of recovery? The expiry ends Simone’s time-limited acceptance. The reconciliation tests recovery. Maya’s journal establishes the Founder’s answer. Actual delivery evidence tests whether Sales met the commitment.
 
@@ -176,11 +178,11 @@ Assess a wrong effective date, disputed source, duplicate delivery, missing supe
 
 ## 10 Validation and activation readiness
 
-Before live work Thomas requires a tested normal route, specific return, weekend escalation, duplicate-safe retry, restricted evidence, pause, recovery and qualified coverage. Record the tested versions, evaluator, result, deficiencies and retest. Verify current sources, technical controls, accepted receiving routes, permissions and monitoring. Record the activation grant, deciding owner, date, scope, limits and rollback owner. Authority gaps go through Victor and Maya. Status is draft for review, qualification pending, deployment unverified.
+Before live work Thomas requires a tested normal route, specific return, weekend escalation, duplicate-safe retry, restricted evidence, pause, recovery and qualified coverage. Record the tested versions, evaluator, result, deficiencies and retest. Verify current sources, technical controls, accepted receiving routes, permissions and monitoring. Record the activation grant, deciding owner, date, scope, limits and rollback owner. Authority gaps go through Victor and Maya. Charter status is Pending Founder Approval. Qualification is pending and deployment is unverified.
 
 ## 11 Governance and change record
 
-v0.00 is my initial draft under Governance and Risk v0.03. Thomas reviews role content. Victor owns departmental follow-through. Founder action requested: approve the role design or return a specific correction. Approval, effective date, qualification and activation each require a recorded decision. A broader mandate first requires a proposed parent revision.
+v0.01 revises the decision charts and cites the approved department charter v0.03 for risk classification and escalation. Thomas reviews role content. Victor owns departmental follow-through. Founder action requested: approve the role design or return a specific correction. Approval, effective date, qualification and activation each require a recorded decision. A broader mandate first requires a proposed parent revision.
 
 ## 12 Lifecycle upkeep
 
@@ -219,6 +221,7 @@ flowchart TD
   n7 -->|Grace verifies closure| n9
   n8 -->|Decision returned| n9
   n9 -->|Compare to original| n10
+  n2 -->|Clarified source| n0
 ```
 
 **Page references.** Decision intake asks Arthur what the source supports. Thomas returns disputed wording to its owner. Grace verifies policy implementation. A changed risk goes to Victor for classification before any new acceptance.
@@ -229,32 +232,38 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  n0["Thomas delivers Founder adoption to Arthur"]
-  n1["Arthur records adoption and sends separate packets"]
-  n2["Renee accepts map and sends it to Grace"]
-  n3{"Has Audrey accepted her transfer?"}
-  n4["Arthur follows up with Simone if overdue"]
-  n5["Audrey tests Anika’s proposal sample"]
-  n6["Anika removes the guest list and resubmits"]
-  n7["Audrey accepts retest and Renee links approved versions"]
-  n8{"Does Grace have every acceptance and test?"}
-  n9["Grace closes implementation and Arthur links adoption"]
-  n0 --> n1
-  n1 -->|Controlled links| n2
-  n1 -->|Sales impact| n3
-  n3 -->|Pending| n4
-  n4 -->|Response| n3
-  n3 -->|Accepted| n5
-  n5 -->|Guest list attached| n6
-  n6 -->|New sample| n5
-  n5 -->|Pass| n7
-  n2 -->|Map| n8
-  n7 -->|Evidence| n8
-  n8 -->|Sales gap| n5
-  n8 -->|Complete| n9
+  a["Arthur records adoption and sends two packets"]
+  b["Renee maps dependencies and sends them to Grace"]
+  c{"Has Audrey accepted the Sales handoff?"}
+  d["Arthur alerts Simone if overdue"]
+  e["Audrey checks Anika’s sample"]
+  f["Anika removes the guest list and resubmits"]
+  g["Thomas records permitted proposal use"]
+  h["Yara independently retests handling"]
+  i["Audrey accepts the Sales workflow"]
+  j{"Does Grace have all acceptances, tests and published links?"}
+  k["Grace requests missing evidence from its owner"]
+  l["Grace closes implementation and Arthur links closure"]
+  a -->|Controlled versions| b
+  a -->|Sales impact| c
+  c -->|Overdue| d
+  d -->|Reply| c
+  c -->|Accepted| e
+  e -->|Guest list attached| f
+  f -->|Revised sample| e
+  e -->|Corrected sample| g
+  e -->|Corrected sample| h
+  h -->|Failed| f
+  g -->|Use documented| i
+  h -->|Passed| i
+  b -->|Map| j
+  i -->|Accepted workflow| j
+  j -->|Incomplete| k
+  k -->|Evidence returned| j
+  j -->|Complete| l
 ```
 
-**Page references.** Case 1 asks Arthur which handoff remains open after Renee accepts. The failed proposal tells Anika what to remove. The retest lets Audrey accept the workflow. Grace checks the full packet before Arthur links closure.
+**Page references.** Case 1 asks Thomas which proposal use is permitted, Yara whether the revised handling passes an independent test, and Audrey whether Sales can use the workflow. Grace checks the evidence before Arthur links closure.
 
 
 
@@ -262,32 +271,39 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  n0["Arthur checks Simone’s signed internal acceptance"]
-  n1["Arthur records scope, mitigation owner and expiry"]
-  n2["Audrey identifies customer schedule dependency"]
-  n3["Thomas verifies facts and Victor classifies exposure"]
-  n4{"Does Sales seek relief from its commitment?"}
-  n5["Sales pursues timely delivery and supplies proof"]
-  n6["Victor sends options to Maya for Founder decision"]
-  n7["Maya journals answer and routes it through Victor and Thomas"]
-  n8["Arthur checks decision scope and actual outcome"]
-  n9["Thomas tracks missing decision or recovery proof"]
-  n10["Arthur records only the verified outcome"]
-  n0 -->|Internal scope supported| n1
-  n1 -->|New evidence| n2
-  n2 -->|Urgent| n3
-  n3 --> n4
-  n4 -->|No| n5
-  n4 -->|Yes| n6
-  n6 -->|Founder decides| n7
-  n7 -->|Relief declined| n5
-  n7 -->|Decision with conditions| n8
-  n5 -->|Delivery evidence| n8
-  n8 -->|Expired or unverified| n9
-  n9 -->|Evidence returned| n8
-  n8 -->|Verified| n10
+  a["Arthur records Simone’s internal acceptance and expiry"]
+  b["Audrey identifies a customer commitment"]
+  c["Arthur alerts Thomas and Victor classifies the exposure"]
+  d{"Does Sales seek relief?"}
+  e["Sales pursues delivery and returns evidence"]
+  f["Victor recommends relief through Maya"]
+  g{"Founder answer by noon?"}
+  h["Maya journals and routes the decision"]
+  i["At noon Arthur logs the passed deadline and alerts Thomas. Delivery unverified. Customer item open."]
+  j["Arthur checks actual delivery and any authorized relief or customer assent"]
+  k["Arthur records the verified customer outcome"]
+  l["At 13:50 Arthur records expiry. Internal recovery unverified."]
+  m["Thomas verifies reconciliation and internal delivery"]
+  n["Arthur records verified internal recovery"]
+  a -->|Changed dependency| b
+  a -->|Internal acceptance expires| l
+  l -->|Evidence returned| m
+  m -->|Verified| n
+  b -->|Urgent| c
+  c -->|Customer impact| d
+  d -->|No| e
+  d -->|Yes| f
+  f -->|Maya seeks decision| g
+  g -->|Yes| h
+  g -->|No answer or delivery proof| i
+  h -->|Relief declined| e
+  h -->|Relief authorized| j
+  e -->|Delivery evidence| j
+  i -->|Later decision or evidence| j
+  j -->|Verified| k
+  j -->|Evidence outstanding| j
 ```
 
-**Page references.** Case 2 asks Victor whether the changed exposure reaches a customer commitment. Maya needs the Founder’s answer to proposed relief. Arthur keeps expired internal acceptance and unverified customer delivery visible until their respective evidence arrives.
+**Page references.** Case 2 separates the noon customer deadline from Simone’s 13:50 internal risk expiry. Arthur flags missing delivery evidence to Thomas at noon and records the expired internal acceptance if recovery is still unverified at 13:50.
 
 
