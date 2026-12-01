@@ -1,6 +1,19 @@
 # SiteSee charter changelog
 
-Version **v0.38**
+Version **v0.39**
+
+## Founder disposition of controlled amendments and calendar on 1 December 2026
+
+**Decision evidence.** Reviewing *SiteSee Governance Revision and Pilot Review v0.00*, the Operating Founder stated: “Calendar 1 = named holidays and all major federal holidays. Calendar 2 and 3 = agreed. All else approved.” The calendar choices are on page 7. The packet's earlier pending labels record its state at submission. This disposition governs the wording and charts submitted in that edition, subject to the Calendar 1 amendment below.
+
+| Decision | Scope approved |
+| --- | --- |
+| Calendar 1 • Closures | Retain the named holidays and observances and include all major federal holidays. The six U.S. holiday examples proposed in the packet are not an exhaustive list. Apply the recorded full-period rules for Advent, Lent and Passover and count overlapping closures once. |
+| Calendar 2 • Observed dates | Apply closure on the actual holiday when it falls on a normally open SiteSee day. Saturday holidays close Saturday. A Sunday holiday creates no substitute weekday closure. |
+| Calendar 3 • Client and prospect dispatch | Use 08:00–10:00 CST on the next open SiteSee business day. Use inbound receipt date or, for scheduled outreach, the date ready and authorized. The authorized communicator records actual dispatch separately from queueing and the internal disposition. The 12-elapsed-hour internal response clock continues on weekends and holidays. |
+| All other submitted wording | Approved for controlled incorporation: the evidence-reuse and retry instructions, internal timing and handoffs, edition reconciliation, counterpart wording, counsel clearance and fee balance, coverage and designation procedure, and the department's overall and two case flowcharts. Preserve the six prior launch decisions and the approval history of each role. |
+
+**Execution and evidence.** The limited pilot remains at test scope. This approval records role and procedure wording. Named backup appointments, individual grants, qualification, independent technical and business acceptance, any expansion, and live activation remain subject to their separate authority records. Publication of amended editions and implementation closure remain distinct under department charter v0.03 §4. Suggestions arising from the new advisory review require their own disposition.
 
 ## Founder review decision D5 on 1 December 2026
 
