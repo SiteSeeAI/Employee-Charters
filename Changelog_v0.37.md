@@ -1,6 +1,12 @@
 # SiteSee charter changelog
 
-Version **v0.36**
+Version **v0.37**
+
+## Founder review decision D4 on 1 December 2026
+
+The Operating Founder replied “Approved” to drafting the backup coverage schedule and the client communication calendar under assessment recommendations R03 and R11. Victor Chen handles coverage for Thomas Adrian Blake. Maya Bennett handles coverage for Victor. The schedule is to identify the qualified backup, existing permitted scope, expiry and accepted transfer. This drafting decision appoints no substitute and grants no additional authority.
+
+The calendar draft must return three choices for separate Founder decision: the major U.S. holidays SiteSee observes, how observed dates are handled, and the exact CST morning send window. Apply the established internal 12-elapsed-hour response rule and next-open-business-morning client dispatch rule. The revised wording remains pending review. Assessment decision D5 remains open.
 
 ## Founder review decision D3 on 1 December 2026
 
