@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.42**
+Version **v0.43**
+
+## Founder approval of independent review during backup coverage on 1 December 2026
+
+The Operating Founder answered “I do.” to “Do you approve this backup-review rule?” This adopts recommendation 4 in *Governance and Risk Advisory Review v0.00*. When a finding requires independent review, its author cannot accept the finding as its independent reviewer while covering a different role. Victor Chen resolves a conflict for Thomas Adrian Blake’s coverage. Maya Bennett resolves a conflict for Victor’s coverage. The substitute must be independent, qualified and authorized for that finding and version. When an eligible reviewer is unavailable, escalate the gap and hold the acceptance and its dependent actions. Other authorized work proceeds.
+
+The [shared handoff register v0.06](https://github.com/SiteSeeAI/Employee-Charters/blob/d7c22a9d8ae6b6fd9b57ee2292a71cc8d0284a93/SiteSee_Shared_Handoff_Register_v0.06.md#independent-review-during-backup-coverage) applies one coverage instruction to existing review records. Record the producer, reviewer’s prior participation, substitute designation and authority, scope, expiry, acceptance, disposition and handback. The approval covers the procedure. Each actual appointment and review requires its own evidence. Advisory recommendations 5 and 6 remain proposed.
+
+See Governance Revision and Pilot Review v0.04 p.6, Thomas v0.00 §4, Victor v0.01 §12 and CEO Charter v1.1 W05.
 
 ## Founder approval of escalation for notices due before the next permitted dispatch on 1 December 2026
 
