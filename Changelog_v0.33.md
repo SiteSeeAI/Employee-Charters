@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.32**
+Version **v0.33**
+
+## Victor Chen revised charter submitted on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Victor Chen employee charter, editable Word and five flowchart figures | v0.00 | v0.01 | Pending Founder Approval for role design. Reconciled the approved manager charter and four specialist working copies, applied the Founder’s response rule and documented both decision paths. No expanded authority requested. | [1ae5abf](https://github.com/SiteSeeAI/Employee-Charters/commit/1ae5abfaafd5808869a48c8f5edae04145811a38) |
+| main | Charter register, editable register, shared handoff register and guide | Register v0.18, handoffs v0.01, guide v0.32 | Register v0.19, handoffs v0.02, guide v0.33 | Updated Victor’s review status and counterpart references. | [06b1d7b](https://github.com/SiteSeeAI/Employee-Charters/commit/06b1d7b90942f5bb740458dce9dbfba88c704bb1) |
 
 ## Thomas Adrian Blake charter approval on 1 December 2026
 
