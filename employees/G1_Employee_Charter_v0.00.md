@@ -2,7 +2,7 @@
 
 G1 · Governance Review Manager · v0.00
 
-Pending Founder Approval · Submitted 1 December 2026
+Approved for role design · 1 December 2026
 
 ## 1 Position record
 
@@ -18,7 +18,7 @@ I assign the review, judge whether another reader can reproduce the finding, and
 
 To exercise this judgment I must be able to read a redline, trace a claim to an observed result, verify the scope of a decision, and distinguish a dated receipt from evidence that the work actually changed. Section 9 describes how those skills are assessed.
 
-**Page references.** The roster identifies who can assign, return or escalate a review. Submission starts Founder review of Thomas’s role design. G1 · Thomas Adrian Blake decides if a review is usable. CGR · Victor Chen decides interpretation and assesses exceptions. G01 · Michael S. Abbott compares terms for Thomas. G02 · Leila Mansour tests the fit between evidence and policy. G03 · Arthur Dean Wells records the authorized decision and its closure link. G04 · Cora Nakamura prepares the counsel brief and checks contact authority.
+**Page references.** The roster identifies who can assign, return or escalate a review. The Founder approved Thomas’s role design on 1 December 2026. G1 · Thomas Adrian Blake decides if a review is usable. CGR · Victor Chen decides interpretation and assesses exceptions. G01 · Michael S. Abbott compares terms for Thomas. G02 · Leila Mansour tests the fit between evidence and policy. G03 · Arthur Dean Wells records the authorized decision and its closure link. G04 · Cora Nakamura prepares the counsel brief and checks contact authority.
 
 ---
 
@@ -214,11 +214,11 @@ Set criteria before assessment. Use a changed hotel contract, a narrow control r
 
 ## 10 Validation and activation readiness
 
-Charter approval is pending. The 1 December 2026 submission has no effective adoption date. Qualification is pending independent assessment and a recorded approver. Access is pending its own scoped grant. Deployment and runtime state are unverified. Victor accepts business readiness for the demonstrated scope. Record approved sources, test identities, handoff receipts, permitted tools, duplicate protection, monitor, pause, rollback and a named coverage owner before requesting activation. Leah verifies the applicable release authority and routes a gap through Maya. Celeste coordinates an authorized release and Sienna executes it. Record the exact deployed configuration, date and observed result separately. [Portfolio §§9–12. Architecture §§9, 11 and “Runtime state and version contract.”]
+The Founder approved charter v0.00 for role design on 1 December 2026. Qualification is pending independent assessment and a recorded approver. Access is pending its own scoped grant. Deployment and runtime state are unverified. Victor accepts business readiness for the demonstrated scope. Record approved sources, test identities, handoff receipts, permitted tools, duplicate protection, monitor, pause, rollback and a named coverage owner before requesting activation. Leah verifies the applicable release authority and routes a gap through Maya. Celeste coordinates an authorized release and Sienna executes it. Record the exact deployed configuration, date and observed result separately. [Portfolio §§9–12. Architecture §§9, 11 and “Runtime state and version contract.”]
 
 ## 11 Governance and change record
 
-Initial issue · v0.00 · 1 December 2026 · Pending Founder Approval. Victor owns follow-through. The requested decision is approval of Thomas’s role design within the approved parent. A proposed expansion goes first to Victor for a parent revision, then through Maya to the Founder. Record the Founder’s actual decision, approved version, scope, conditions, effective date and evidence before changing status. [Parent §§7–8. Program, “Keep three working records.”]
+Initial issue · v0.00 · Approved for role design on 1 December 2026. In the Thomas Adrian Blake charter review thread, the Operating Founder replied “Approved” to the request to adopt v0.00 under Governance and Risk v0.03. Victor owns follow-through. A proposed expansion goes first to Victor for a parent revision, then through Maya to the Founder. The approval covers the role design as submitted. Operational qualification, access and activation require their own decisions. [Parent §§7–8. Program, “Keep three working records.”]
 
 Michael’s role design was approved at v0.01, Leila’s at v0.01 and Cora’s at v0.02 on 30 November. Their standardized review copies are v0.02, v0.03 and v0.03 respectively. The chart and footer revisions carry the same handoff boundaries. The department branch still holds Michael v0.01, Leila v0.02 and Cora v0.02. The Founder accepted Arthur’s standardized v0.02 on 1 December (“Arthur Dean Wells = Accepted”). Charter register v0.16 and the department branch now record Arthur’s approval. His operational effective date requires its own record. I use Arthur’s accepted design for register review and closure linkage. These decisions provide no evidence of individual qualification, counsel-contact permission or live activation. [Specialist charters §§10–12 and dated Founder decisions.]
 
@@ -226,7 +226,7 @@ Michael’s role design was approved at v0.01, Leila’s at v0.01 and Cora’s a
 
 Receipt of a new task, a corrected source, changed decision, expiring grant or overdue handoff wakes the assigned owner. Renee maps versions and affected active or dormant roles. Grace routes upkeep. I accept my specialists’ revised domain work. Victor accepts mine. Isaac maintains learning material, Yara reassesses behavior, and technical owners verify changed configuration and access. Keep the affected task restricted while dependencies are stale. On reactivation, verify current charter, sources, model, permissions, qualification and queued effects. Reconcile prior sends and receipts before resuming. Renee publishes approved versions, Grace records closure, and Arthur links it to the decision. [Structure, “Agent upkeep ownership.” Architecture, “Event driven maintenance and reactivation.” Program v0.13, records. Portfolio §12.]
 
-**Page references.** The Founder decides this charter. The qualification, access, release and runtime records identify who may act and under what conditions. G1 · Thomas Adrian Blake decides if a review is usable.
+**Page references.** The Founder approved this role design. The qualification, access, release and runtime records identify who may act and under what conditions. G1 · Thomas Adrian Blake decides if a review is usable.
 
 ---
 
