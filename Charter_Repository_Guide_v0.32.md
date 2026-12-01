@@ -1,8 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.31**
+Version **v0.32**
 
-The [Stage 1 charter register](SiteSee_Charter_Register_v0.17.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.17.docx).
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.18.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.18.docx).
 
 The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 
@@ -19,7 +19,7 @@ Use the branch for the employee’s home department. Record work for other depar
 | Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
 | Governance and Risk | [00_Governance_and_Risk_Charter_v0.03.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) |
 
-The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.00.md) indexes the Governance review transfers against the approved parent and Thomas’s submitted charter. Record counterpart acceptance against the exact task and version.
+The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.01.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design. Record counterpart acceptance against the exact task and version.
 
 ## Project Sources for charter drafting and review
 

@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.17
+# SiteSee Charter Register v0.18
 
 Stage 1 · Company-wide map · 1 December 2026
 
@@ -29,7 +29,7 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 
 **Individual charter approved.** Arthur Dean Wells (G03), Policy and Risk Registrar. On 1 December 2026 the Operating Founder approved v0.02 for role design under the Governance and Risk Department Charter v0.03. Thomas Adrian Blake (G1) owns role content and reviews the entries. Victor Chen (CGR) is the accountable executive. The effective date, qualification, access and live activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G03_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Arthur_Dean_Wells_G03_Employee_Charter_v0.02.docx).
 
-**Individual charter submitted.** Thomas Adrian Blake (G1), Governance Review Manager. v0.00 · Pending Founder Approval · 1 December 2026. Victor Chen supervises Thomas. The draft applies the approved parent to the four specialist reviews and the dispositions for Sales, Marketing, Operations and Technology. Qualification, access and activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G1_Employee_Charter_v0.00.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Thomas_Adrian_Blake_G1_Employee_Charter_v0.00.docx) · [Shared handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.00.md).
+**Individual charter approved.** Thomas Adrian Blake (G1), Governance Review Manager. v0.00 · Approved for role design by the Operating Founder on 1 December 2026 (“Approved”). Victor Chen supervises Thomas. The charter applies the approved parent to the four specialist reviews and the dispositions for Sales, Marketing, Operations and Technology. Qualification, access and activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G1_Employee_Charter_v0.00.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Thomas_Adrian_Blake_G1_Employee_Charter_v0.00.docx) · [Shared handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.01.md).
 
 ## Dependencies and open boundaries
 

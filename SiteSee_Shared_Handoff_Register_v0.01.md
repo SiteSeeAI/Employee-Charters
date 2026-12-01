@@ -1,8 +1,8 @@
-# SiteSee Shared Handoff Register v0.00
+# SiteSee Shared Handoff Register v0.01
 
 1 December 2026 · Governance review interfaces
 
-These rows index the approved department handoffs used in Thomas Adrian Blake’s v0.00 submission. The Governance design is checked against the four specialist working copies and the named recipients’ role profiles. Thomas’s charter is Pending Founder Approval. Counterpart department charters remain at draft stage. Victor owns follow-up with each counterpart. Runtime acceptance is recorded on the actual transfer.
+These rows index the approved department handoffs used in Thomas Adrian Blake’s approved v0.00 charter. The Governance design is checked against the four specialist working copies and the named recipients’ role profiles. The Founder approved Thomas’s role design on 1 December 2026. Counterpart department charters remain at draft stage. Victor owns follow-up with each counterpart. Runtime acceptance is recorded on the actual transfer.
 
 [Approved parent §5](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) · [Thomas’s review and handoff criteria](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G1_Employee_Charter_v0.00.md) · [Stage 2 web pilot with release, return and publication transfers](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md)
 
