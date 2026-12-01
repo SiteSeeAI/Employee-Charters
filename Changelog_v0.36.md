@@ -1,6 +1,12 @@
 # SiteSee charter changelog
 
-Version **v0.35**
+Version **v0.36**
+
+## Founder review decision D3 on 1 December 2026
+
+The Operating Founder replied “Yes. Approved.” to drafting the counsel fee control in assessment recommendation R09. The approved drafting direction is one shared fee balance per approved counsel engagement and one-at-a-time clearance of chargeable requests at launch. Daniel Park confirms the financial record. Victor Chen checks the approved matter and available balance and records each clearance before the next request is cleared. On cancellation, the confirmed unused amount becomes available again. Cora Nakamura may prepare an internal brief while chargeable work is held. An increase in the Founder-approved ceiling requires a separate Founder decision through Maya Bennett.
+
+Disposition covers drafting the control for review. Its final wording, implementation and any transaction-specific counsel engagement or spending authority require their respective decisions. D4 and D5 remain open.
 
 ## Founder review decision D2 on 1 December 2026
 
