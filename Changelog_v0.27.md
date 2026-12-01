@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.26**
+Version **v0.27**
+
+## Decision flowcharts in team and employee charters
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) charter and editable Word copy | v0.01 approved for role design | v0.02 illustrated edition | Added four closing charts showing the approved decision process, handoffs and both worked cases in original order. | [78a6195](https://github.com/SiteSeeAI/Employee-Charters/commit/78a6195687b5651f945c4af2f3f79e4d0db9b929) |
+| main | Repository guide and charter register with editable register | Guide v0.26, register v0.12 | Guide v0.27, register v0.13 | Recorded the Founder’s standing direction for every team and position and the dossier assembly check. Linked the illustrated G02 edition. | [a0376ea](https://github.com/SiteSeeAI/Employee-Charters/commit/a0376eab70a1a4537980974d0e257c41233c106f) |
 
 ## Founder approval of Leila Mansour’s employee charter and standing footer rule
 
