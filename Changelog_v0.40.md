@@ -1,6 +1,17 @@
 # SiteSee charter changelog
 
-Version **v0.39**
+Version **v0.40**
+
+## Founder approval of the hotel decision chart correction on 1 December 2026
+
+The Operating Founder replied “Approved.” to correcting the two return paths on page 9 of *Governance Revision and Pilot Review v0.01*. The correction adopts recommendation 1 in *Governance and Risk Advisory Review v0.00*. The chart must show the outcome of each question independently.
+
+| Founder decision | Return path |
+| --- | --- |
+| Counsel authorization | Maya Bennett returns the disposition to Victor Chen. With authorization, Victor clears the exact brief within the approved scope and fee authority. Cora Nakamura contacts qualified counsel. Thomas Adrian Blake checks the returned response and Victor reassesses the clause. If authorization is absent or declined, external contact stays on hold. |
+| Hotel commercial exception | Maya returns the approval or denial and any conditions to Victor. Thomas conveys the recorded disposition to Audrey K. Sullivan in Sales. Sales may offer only authorized terms. |
+
+The worked case for the corrected chart pairs approval to consult counsel with denial of the requested hotel exception. Each recipient must receive the decision within their remit. Department charter v0.03 §§4–5 and §8 govern the underlying authority. This decision adopts the chart correction only. The prior calendar disposition stands. Advisory recommendations 2–6 await Founder review.
 
 ## Founder disposition of controlled amendments and calendar on 1 December 2026
 
