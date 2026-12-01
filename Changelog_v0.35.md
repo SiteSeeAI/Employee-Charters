@@ -1,6 +1,10 @@
 # SiteSee charter changelog
 
-Version **v0.34**
+Version **v0.35**
+
+## Founder review decision D2 on 1 December 2026
+
+The Operating Founder replied “Approved.” to the request to draft the Governance and Risk corrections, retain all six launch decisions and return the revised wording for Founder approval. The authorization covers assessment recommendations R01–R02, R04–R08 and R10 as grouped under D2 on page 30 of the Eight-Pass Assessment v0.00. It covers response timing, paired handoffs and receipts, edition reconciliation and the department decision and case charts. Victor coordinates department drafting, Thomas reviews specialist interfaces, and Renee reconciles editions and records. Proposed replacement text remains Pending Founder Approval. D3–D5 await separate decisions.
 
 ## Founder approval of Victor Chen v0.01 on 1 December 2026
 
