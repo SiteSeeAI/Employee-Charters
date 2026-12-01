@@ -1,6 +1,6 @@
 # SiteSee charter repository guide
 
-Version **v0.35**
+Version **v0.36**
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.20.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.20.docx).
 
@@ -19,7 +19,7 @@ Use the branch for the employee’s home department. Record work for other depar
 | Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
 | Governance and Risk | [00_Governance_and_Risk_Charter_v0.03.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) |
 
-The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.04.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design, with Victor’s v0.01 role design approved by the Operating Founder on 1 December 2026. The register also carries the Founder’s 1 December 2026 instruction to assign each dated contractual promise to a named owner in the existing task. Record counterpart acceptance against the exact task and version.
+The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.05.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design, with Victor’s v0.01 role design approved by the Operating Founder on 1 December 2026. The register also carries the Founder’s 1 December 2026 instruction to assign each dated contractual promise to a named owner in the existing task. It specifies the immediate escalation route for notices due before the next permitted dispatch. Record counterpart acceptance against the exact task and version.
 
 ## Project Sources for charter drafting and review
 
