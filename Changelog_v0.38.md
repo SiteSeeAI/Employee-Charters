@@ -1,6 +1,12 @@
 # SiteSee charter changelog
 
-Version **v0.37**
+Version **v0.38**
+
+## Founder review decision D5 on 1 December 2026
+
+The Operating Founder replied “Yes.” to designing and running a limited pilot for automated checks and evidence reuse. Compare the same test cases under both procedures, including a stale redline and a duplicate delivery. Report time to acceptance, correction effort, cost per accepted review and missed material issues where measurable. Thomas owns business acceptance, Technology tests within its authority, and Victor reviews results before recommending expansion. Return results before expansion. Live deployment requires a separate decision.
+
+All five decisions on page 30 of the Governance and Risk Eight-Pass Assessment v0.00 have Founder dispositions. D1 approved Victor’s role design. D2–D4 authorized drafting. D5 authorizes the limited pilot. The proposed wording and three open calendar choices still require Founder review.
 
 ## Founder review decision D4 on 1 December 2026
 
