@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.43**
+Version **v0.44**
+
+## Founder approval of counsel invoice reconciliation on 1 December 2026
+
+The Operating Founder replied “Approved” to “Do you approve this invoice rule?” This adopts recommendation 5 in *Governance and Risk Advisory Review v0.00*. When counsel bills above the amount reserved, Daniel Park reconciles the invoice against the engagement’s remaining balance and the Founder’s approved ceiling, including other outstanding commitments. Cora Nakamura links the invoice to the original mandate and clearance. Finance handles invoice resolution and payment within its existing authority. A reservation overrun that fits within the ceiling is recorded in the existing financial record. Victor Chen holds further chargeable work that relies on disputed or unavailable funds. A charge that takes the engagement over its authorized ceiling goes through Victor and Maya Bennett to the Founder. A later increase applies prospectively. The original overrun remains recorded.
+
+The [shared handoff register v0.07](https://github.com/SiteSeeAI/Employee-Charters/blob/cface256950a4acb4ba2c5a9c86376674b21a72c/SiteSee_Shared_Handoff_Register_v0.07.md#counsel-invoices-above-the-reservation) carries the procedure. The example of $1,300 billed against $1,000 reserved illustrates the $300 variance. This decision approves the procedure. It records no actual invoice, payment, engagement or fee increase. Advisory recommendation 6 remains proposed.
+
+See Governance and Risk Department Charter v0.03 §4, Cora v0.03 §§4–6 and Governance Revision and Pilot Review v0.05 p.6.
 
 ## Founder approval of independent review during backup coverage on 1 December 2026
 
