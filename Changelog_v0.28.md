@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.27**
+Version **v0.28**
+
+## Arthur Dean Wells initial charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03) charter and editable Word copy | Initial | v0.00 | Draft for Founder review. Records policy dependencies, changed-risk escalation, closure evidence and three decision flowcharts. | [c82e29a](https://github.com/SiteSeeAI/Employee-Charters/commit/c82e29a3963b241eb6feb028094edd0c6915ca3f) |
+| main | Charter register, editable register and repository guide | Register v0.13, guide v0.27 | Register v0.14, guide v0.28 | Recorded Arthur’s submission and updated the current register links. | [584c649](https://github.com/SiteSeeAI/Employee-Charters/commit/584c64911d46434027a87cfdca4f9b09c8c3496f) |
 
 ## Decision flowcharts in team and employee charters
 
