@@ -1,6 +1,15 @@
 # SiteSee charter changelog
 
-Version **v0.33**
+Version **v0.34**
+
+## Founder approval of Victor Chen v0.01 on 1 December 2026
+
+Assessment decision D1. In response to the request to approve the charter as written for role design, the Operating Founder stated “Victor Chen’s v0.01 charter = approved.” The decision covers Victor’s individual role design, §§1–12, including its worked cases and charts. Operational effective date, qualification, access and activation each require a separate record. Assessment decisions D2–D5 remain open.
+
+| Branch | Updated records | Evidence |
+| --- | --- | --- |
+| governance-and-risk | Victor v0.01 Markdown and Word, approval status and decision record | [Approval commit](https://github.com/SiteSeeAI/Employee-Charters/commit/2b598a69b8d4c2b8e61bf978b96150d5388c7918) |
+| main | Charter register v0.20 and Word copy, shared handoff register v0.03, repository guide v0.34 | [Register commit](https://github.com/SiteSeeAI/Employee-Charters/commit/e7f94440a2f9970f1222aaf4cd36e9258a44fee9) |
 
 ## Victor Chen revised charter submitted on 1 December 2026
 
