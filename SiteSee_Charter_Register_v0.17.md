@@ -1,4 +1,4 @@
-# SiteSee Charter Register v0.16
+# SiteSee Charter Register v0.17
 
 Stage 1 · Company-wide map · 1 December 2026
 
@@ -28,6 +28,8 @@ The register covers Corporate Leadership and seven departments. Each of the 100 
 **Individual charter approved.** Leila Mansour (G02), Compliance Evidence Analyst. The Operating Founder approved v0.01 for role design on 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews Leila’s findings. Victor Chen (CGR) is the accountable executive. Both worked cases name the evidence, the decision Thomas faces and the next owner. The editable charter explains case labels in the footer of each page where they appear. The Founder directed the addition of decision flowcharts. Illustrated edition v0.02 places the overall process and handoffs first, followed by the access-claim and changed-recipient cases. Qualification and activation require separate decisions. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G02_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Leila_Mansour_G02_Employee_Charter_v0.02.docx).
 
 **Individual charter approved.** Arthur Dean Wells (G03), Policy and Risk Registrar. On 1 December 2026 the Operating Founder approved v0.02 for role design under the Governance and Risk Department Charter v0.03. Thomas Adrian Blake (G1) owns role content and reviews the entries. Victor Chen (CGR) is the accountable executive. The effective date, qualification, access and live activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G03_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Arthur_Dean_Wells_G03_Employee_Charter_v0.02.docx).
+
+**Individual charter submitted.** Thomas Adrian Blake (G1), Governance Review Manager. v0.00 · Pending Founder Approval · 1 December 2026. Victor Chen supervises Thomas. The draft applies the approved parent to the four specialist reviews and the dispositions for Sales, Marketing, Operations and Technology. Qualification, access and activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G1_Employee_Charter_v0.00.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Thomas_Adrian_Blake_G1_Employee_Charter_v0.00.docx) · [Shared handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.00.md).
 
 ## Dependencies and open boundaries
 
@@ -196,3 +198,4 @@ Each role inherits the home unit and parent-charter status above its table. The 
 - *SiteSee AI Employee Portfolio Charter Master Template v0.03*, §§1, 4 and 9–12. Records the parent scope, workflow, qualification and activation dependencies of each future employee charter.
 
 **Program status.** The Stage 2 pilot is complete. Individual charters follow approval of their parent scope.
+
