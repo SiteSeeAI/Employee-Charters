@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.41**
+Version **v0.42**
+
+## Founder approval of escalation for notices due before the next permitted dispatch on 1 December 2026
+
+The Operating Founder replied “Approved.” to the question “Do you approve this escalation rule for notices due before the next permitted send time?” This adopts recommendation 3 in *Governance and Risk Advisory Review v0.00*. Michael S. Abbott flags a conflict before signature whenever possible. When an already binding notice comes due before the next permitted dispatch, Thomas Adrian Blake immediately sends Victor Chen the exact notice requirement, deadline, channel and consequence of delay. Victor refers it to Maya Bennett. Maya identifies applicable authority or obtains a specific Founder decision before the deadline. The authorized communicator acts within the recorded authority and logs actual dispatch and any required proof of receipt. The named owner keeps the obligation open while the decision is pending.
+
+The scope is approval of the escalation procedure. The three adopted calendar rules still govern routine communications. This decision grants no standing off-calendar dispatch authority, signs no contract and records no live implementation or external send. Advisory recommendations 4–6 remain proposed.
+
+The [shared handoff register v0.05](https://github.com/SiteSeeAI/Employee-Charters/blob/d18c079401d7b53b0e7631b3b2439483beeaa2d8/SiteSee_Shared_Handoff_Register_v0.05.md#notices-due-before-the-next-permitted-dispatch) applies the approved rule to the existing clause finding (C2), material referral (C3) and executive escalation (CEO-E). See Governance and Risk Department Charter v0.03 §§4–5, CEO Charter v1.1 W04–W05, Charter Program Blueprint v0.13 p.3 and the Founder’s 1 December 2026 calendar disposition.
 
 ## Founder approval of named ownership for dated contractual promises on 1 December 2026
 
