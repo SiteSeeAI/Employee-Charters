@@ -1,6 +1,14 @@
 # SiteSee charter changelog
 
-Version **v0.40**
+Version **v0.41**
+
+## Founder approval of named ownership for dated contractual promises on 1 December 2026
+
+The Operating Founder replied “Recommendation approved” to assigning each dated contractual promise to a named owner through the existing handoff. This adopts recommendation 2 in *Governance and Risk Advisory Review v0.00*. Michael S. Abbott flags the promise and its timing. Thomas Adrian Blake includes it in the contract disposition. Monica Elise Hartwell checks the final signed wording and Felix Kim links it to the appropriate business task. The named person responsible for execution accepts the deadline and records completion. For an existing customer’s renewal notice, Rebecca Lynn Foster is an example of the business owner.
+
+Elise Warren and Mateo Alvarez independently accept billing and fulfillment inputs. Those receipts do not close an outstanding promise. Arthur Dean Wells links a residual risk only when one exists. The existing task carries the owner, deadline, acceptance and completion evidence. The scope is design approval. Counterpart acceptance, publication and live implementation require their own evidence. Advisory recommendations 3–6 remain proposed. The Founder’s calendar decisions and page 9 chart correction retain their recorded dispositions.
+
+The [shared handoff register v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/599e8581454e4ad61f63f0bfe8f01edc80a4c2b4/SiteSee_Shared_Handoff_Register_v0.04.md) revises C2, the clause finding, and C6, the Governance disposition to Sales. The [repository guide v0.35](https://github.com/SiteSeeAI/Employee-Charters/blob/599e8581454e4ad61f63f0bfe8f01edc80a4c2b4/Charter_Repository_Guide_v0.35.md) points to this edition. Prior editions are retained in history. See Governance and Risk Department Charter v0.03 §5, “What closes the agreement,” and Employee Manual v1.8, Sales contract administration and renewal duties.
 
 ## Founder approval of the hotel decision chart correction on 1 December 2026
 
