@@ -1,6 +1,13 @@
 # SiteSee charter changelog
 
-Version **v0.31**
+Version **v0.32**
+
+## Thomas Adrian Blake charter approval on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Thomas Adrian Blake (G1), Governance Review Manager | v0.00 submitted | v0.00 approved | The Operating Founder replied “Approved” to the role-design approval request. The six decisions and handoffs retain their existing scope. Qualification, access and activation require separate records. | [e4c4e3f](https://github.com/SiteSeeAI/Employee-Charters/commit/e4c4e3f8b3d384ede16134fcd600fa7f546e34cd) |
+| main | Charter register and Word register, shared handoff register and repository guide | Register v0.17, handoffs v0.00, guide v0.31 | Register v0.18, handoffs v0.01, guide v0.32 | Recorded Thomas’s approval date and scope. Counterpart acceptance remains open. | [b159660](https://github.com/SiteSeeAI/Employee-Charters/commit/b159660884e887d22a0bccd1b602085482d97cdb) |
 
 ## Thomas Adrian Blake charter submission on 1 December 2026
 
