@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Leila Mansour
 
-**G02 · Compliance Evidence Analyst · v0.01**  
+**G02 · Compliance Evidence Analyst · v0.02**  
 **Approved by the Operating Founder for role design** · 30 November 2026
 
 ## 1 Position record
@@ -131,6 +131,8 @@ Record the activation authority and delegation, decision date, approved workflow
 
 **v0.01 · 30 November 2026 · Approved by the Operating Founder for role design.** The Founder approved §§1–12 with a decision summary for Thomas, a worked closure finding, and same-page footer explanations for the reference labels. Thomas owns the content and Victor owns departmental follow-through. A broader mandate starts with a proposed parent change. [Parent §§7–8. Portfolio §11. Program, “Development and approval sequence” and “Keep three working records.”]
 
+**v0.02 · Illustrated edition.** At the Founder’s direction, the closing pages illustrate the role design approved in v0.01 and trace the two cases in their original order.
+
 **Page references.** G02 identifies my role and qualification plan. O12 is Isaac’s curriculum role. O13 is Yara’s independent evaluator role. The decision here is whether the evidence supports qualification for a defined scope. Activation requires its own authorization.
 
 ## 12 Lifecycle and upkeep
@@ -158,3 +160,127 @@ Short citations identify the following editions. Section numbers, role profiles,
 | Pilot | SiteSee Stage 2 Web Workflow Pilot v0.02, W01–W23, R01–R08, C01–C02 and Founder decision 1. |
 
 **Page references.** W01–W23 are the pilot’s routine web-work steps, from accepting a brief to observing deployment. R01–R08 cover a rejected candidate and retest. C01–C02 cover the separate decision to publish copy and verify the live page. Founder decision 1 reserves routine web-code release authorization.
+
+### How I reach an evidence finding
+
+I assess each part of the proposed claim, data use or control against the provision that governs it.
+
+```mermaid
+flowchart TD
+    A["Thomas assigns the exact item and version"]
+    B{"Is the governing provision clear?"}
+    C["I send the question through Thomas to Victor"]
+    D{"Can Victor interpret an adopted provision?"}
+    E["Maya takes the reserved decision to the Founder"]
+    F{"What does the evidence establish?"}
+    G["I state the supported conclusion and its limits"]
+    H["I identify the missing evidence and its owner"]
+    I["I record expected and observed behavior"]
+    J["I send Thomas the finding and open items"]
+    A --> B
+    B -->|Yes| F
+    B -->|No| C
+    C --> D
+    D -->|Interpretation returned| F
+    D -->|New policy needed| E
+    E -->|Decision returned| F
+    F -->|Supports| G
+    F -->|Insufficient| H
+    F -->|Contradicts| I
+    G --> J
+    H --> J
+    I --> J
+```
+
+**Page references.** Charter §§3–5. Victor interprets adopted policy. A change to permitted use goes through Maya to the Founder. I can report the facts and the open policy question to Thomas while that decision is pending.
+
+### Who acts on my finding
+
+Thomas can accept a complete finding that identifies an open gap. The recipient of his disposition owns the next decision.
+
+```mermaid
+flowchart TD
+    A["Thomas reviews my finding"]
+    B{"Can he trace my conclusion to the provision and evidence?"}
+    C["I correct the missing comparison"]
+    D["Thomas accepts my finding and issues the disposition"]
+    E{"Can Marcus authorize this exact copy?"}
+    F["Amara accepts authorized website copy and returns publication proof"]
+    G["Marcus holds, retires or revises the wording"]
+    H["Benjamin accepts and routes the technical requirement"]
+    I["Technology corrects the source and Rachel supplies test evidence"]
+    J["I reassess the corrected version for Thomas"]
+    A --> B
+    B -->|No| C
+    C -->|Resubmit| A
+    B -->|Yes| D
+    D -->|Claim disposition| E
+    D -->|Control requirement| H
+    E -->|Yes| F
+    E -->|No| G
+    H --> I
+    I --> J
+    J -->|Revised finding| A
+```
+
+**Page references.** Charter §§4–5. Marcus owns the applicable Marketing decision. Benjamin assigns accepted technical work. Rachel owns technical control testing. Each internal handoff requires acceptance or reasoned return within 12 elapsed hours, including weekends.
+
+### Case 1 Can Marketing say “only”?
+
+Marketing proposes that only authorized hotel staff can view the property’s inquiries. I separate the observed read from the claim about every other viewer.
+
+```mermaid
+flowchart TD
+    A["Rachel shows that one assigned staff account read the sample inquiry"]
+    B{"Does this test establish who else can view it?"}
+    C["I accept the observed read and record the coverage gap"]
+    D["Thomas tells Marcus to hold the broader claim"]
+    E{"How does Marcus proceed?"}
+    F["Retire the wording or submit revised copy for review"]
+    G["Await the viewer list and Rachel’s additional control tests"]
+    H{"Does fresh evidence support the exact claim for the live version?"}
+    I["I send the supported scope to Thomas for disposition"]
+    J["I identify the remaining gap or contrary result for Thomas"]
+    A --> B
+    B -->|No| C
+    C --> D
+    D --> E
+    E -->|Change the copy| F
+    E -->|Keep the claim pending| G
+    G --> H
+    H -->|Yes| I
+    H -->|No| J
+```
+
+**Page references.** Illustrative case in §5. Rachel’s original test covered one assigned staff account in a test environment. Thomas decides what that result supports. Marcus decides what eligible copy may be published.
+
+### Case 2 Can the shared desk receive the inquiry?
+
+The new form adds a recipient. I open a linked review for that version and check policy permission separately from actual delivery.
+
+```mermaid
+flowchart TD
+    A["I match the old hotel-only test to the changed recipient list"]
+    B["I return the stale test and ask Thomas who qualifies as the hotel’s sales team"]
+    C["Victor interprets the adopted provision for Thomas"]
+    D["In this example Victor excludes the shared desk"]
+    E["Marcus corrects the brief and map. Benjamin routes the technical requirement"]
+    F["Rachel traces the synthetic inquiry on the corrected build"]
+    G{"Did the selected hotel receive it and the excluded desk receive no copy?"}
+    H["I link the decision and retest. Thomas can accept the finding"]
+    I["I record the observed failure. The source owner corrects it"]
+    J["I request the missing observation and keep the gap open"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G -->|Both verified| H
+    G -->|Observed mismatch| I
+    G -->|Evidence incomplete| J
+    I --> F
+    J --> F
+```
+
+**Page references.** Illustrative case in §5. The old route can continue while its approved scope, live version and evidence still match. If the proposed use requires new permission, Victor takes it through Maya to the Founder. A technical retest supplies delivery evidence.
