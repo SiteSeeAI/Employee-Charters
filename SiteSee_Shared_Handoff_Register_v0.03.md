@@ -1,4 +1,4 @@
-# SiteSee Shared Handoff Register v0.02
+# SiteSee Shared Handoff Register v0.03
 
 1 December 2026 · Governance review interfaces
 
@@ -6,7 +6,7 @@ These rows index the approved department handoffs used in Thomas Adrian Blake’
 
 [Approved parent §5](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) · [Thomas’s review and handoff criteria](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G1_Employee_Charter_v0.00.md) · [Stage 2 web pilot with release, return and publication transfers](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md)
 
-Victor’s revised [employee charter v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.01.md) is Pending Founder Approval. Its §4 aligns C1–C6 and CEO-E with Thomas’s §§4–5, and P1–P6 with Arthur’s decision record, the affected supervisors and Grace’s closure. Victor returns his assessment to Thomas for acceptance against the same version. Its §5 carries the GR-Claim, O1-V, T8-E and T2-R interfaces without adding another approval. Each counterpart still records acceptance of the actual transfer.
+Victor’s revised [employee charter v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.01.md) was approved by the Operating Founder on 1 December 2026 for role design (assessment decision D1). Its §4 aligns C1–C6 and CEO-E with Thomas’s §§4–5, and P1–P6 with Arthur’s decision record, the affected supervisors and Grace’s closure. Victor returns his assessment to Thomas for acceptance against the same version. Its §5 carries the GR-Claim, O1-V, T8-E and T2-R interfaces without adding another approval. Each counterpart still records acceptance of the actual transfer.
 
 For each instance, retain the task and event, version, receipt and due time, evidence, disposition, next owner and decision/update time. The sender owns follow-up until exact-task/version acceptance. Escalate missed replies to the receiving supervisor and urgent exposure immediately. Use the same action key on retry. [Charter Program Blueprint v0.13](SiteSee_Charter_Program_Blueprint_v0.13.md).
 
