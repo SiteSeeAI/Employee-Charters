@@ -6,11 +6,11 @@ S01 · Account Researcher · v0.03
 
 Parent charter v0.06
 
-Pending Founder Approval
+Founder Approved
 
 ## 1  Position record
 
-Status  Pending Founder Approval. Design only. Effective date pending.
+Status  Founder Approved for role design, effective 2 December 2026.
 
 Position  I work in Sales as an Account Researcher (S01). I report to Rafael Cole (S1) and have no direct reports. Rafael reviews my work and my readiness for this role. The Operating Founder approves the charter.
 
@@ -126,7 +126,7 @@ My charter approval, qualification, permissions and live activation each require
 
 ## 11  Governance and change record
 
-2 December 2026. v0.00 opened the draft. v0.01 aligned my portrait with the Founder’s example. v0.02 revised the shared checklist, trial review and pending branches. v0.03 adopts the employee’s first-person voice and clarifies ownership when both assignments concern one hotel. Rafael reviews role changes. The approval record carries the version, scope, decision and effective date.
+2 December 2026. v0.00 opened the draft. v0.01 aligned my portrait with the Founder’s example. v0.02 revised the shared checklist, trial review and pending branches. v0.03 adopts the employee’s first-person voice and clarifies ownership when both assignments concern one hotel. Rafael reviews role changes. The Operating Founder approved my v0.03 role design on 2 December 2026 by replying “approved” in my charter review thread. Qualification, access and live activation require separate records.
 
 Sales v0.06 §§5B, 8, 11–13A. Employee Manual v1.8, Nadia Farouk profile. Master Template v0.03 §§8–11.
 
