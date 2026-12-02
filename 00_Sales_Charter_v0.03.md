@@ -1,6 +1,6 @@
 # SiteSee Sales Department Charter
 
-v0.02   ·   Pending Founder Approval   ·   2 December 2026
+v0.03   ·   Pending Founder Approval   ·   2 December 2026
 
 A hotel has signed for two properties. It needs one correct bill when payment comes due and a delivery assignment that identifies what SiteSee owes at each property. Arjun Mehta returns the executed agreement. Monica Elise Hartwell verifies it. Felix Kim records that version once, then tracks separate receipts from Finance and Operations.
 
@@ -12,9 +12,9 @@ Sales owns the evidenced transition from interest to an accepted commercial agre
 | --- | --- |
 | Accountable executive | Simone Carter, Chief Sales Officer, reports to Maya Bennett, Chief Executive Officer. The Operating Founder decides adoption. |
 | Scope | 31 Sales positions across acquisition, commercial and enterprise sales, contract administration and two outbound teams. Hospitality is the growth priority. Real Estate is the first implementation workflow. |
-| Review basis | Revision of Sales v0.01 with the Founder’s 2 December lead direction. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
-| Status and authority | Design submitted 2 December 2026. Founder disposition, scope, conditions, evidence and effective date remain open. Existing Founder decisions cited here retain their own scope. |
-| Reading order | Follow the signed record and its three possible outcomes first. Then follow the work from representatives to Simone, review the decisions requested, and use the four closing flowcharts. |
+| Review basis | Revision of Sales v0.02 following the Founder’s approval of its changes and Section 12 recommendations, with revised service counting and lead allocation. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
+| Status and authority | Design submitted 2 December 2026. The revised charter and its effective date await Founder disposition. Section 12 records the approved recommendations and outstanding implementation evidence. |
+| Reading order | Follow the signed record and its three possible outcomes first. Then follow the work from representatives to Simone, review the Founder’s decisions, and use the four closing flowcharts. |
 
 *Sales v0.00, “Purpose and reporting” and “Handoff to develop”. Structure v2.4, “Sales and database management” and “Department acceptance and handoffs”. Charter Register v0.20, “Sales”. Team Blueprint v0.12, “Reusable team charter outline”.*
 
@@ -125,31 +125,39 @@ Imani Rochelle Hayes (S17), Luca Matteo Moretti (S18), Alejandro Esteban Cruz (S
 
 ## 5A   Lead distribution and replenishment
 
-### Exactly 60 active properties per representative
+### Property leads and service opportunities
 
-The Founder directed each of the ten outbound representatives to carry exactly 60 active leads. Count one property and customer as one lead. A platform opportunity and a photography opportunity at the same property share the same property lead record and the same representative. For the proposed trial, Graham and Marisol assign each lead to one primary queue for counting. Each participating rep carries 50 platform leads and 10 photography leads. An additional service stays on the same lead. Managers record any reclassification and rebalance the mix without creating a duplicate.
+Count each property once in the assigned representative’s active lead total. Track each qualifying service opportunity separately under that property, with its own service, stage, owner, next action and evidence. SiteSee offers website design, photography, videography and its primary offering, the platform. A property pursuing all four services counts as one active lead with four active opportunities. Qualification and proposal scope can differ for each service. If a hotel signs for photography, record one sold opportunity. Website design, videography and the platform can remain active, so the rep still has one active lead and three active opportunities.
 
-Graham Elliot Wexler and Marisol Beatriz Ortega own distribution for their respective five representatives. A lead is active when it is assigned to that rep for current pursuit with a named next action. The rep records a recycle or decline with the reason and evidence. The manager checks the disposition, releases the slot and replaces it one for one from the eligible reserve, in the same queue during the trial. If a decline leaves another opportunity at that property active with the same rep, the manager keeps the lead active, reclassifies it if needed and restores the trial mix through eligible queue assignments. Apply slot releases and replacements together when an eligible replacement is ready. Once Rafael accepts a full transfer out of the rep’s queue, the manager also replaces the released slot one for one.
+Close a service opportunity as sold when it has accepted execution evidence or as declined when its disposition is recorded. Keep each other pursued service active until its own sale or decline. Felix retains all outcomes under the same property and maintains one recorded commercial contact for the assigned scope. The property leaves the rep’s active lead count when its last active opportunity closes. A transfer or approved recycle releases the rep’s slot only when the property’s remaining work has a recorded destination or follow-up.
 
-Felix records property identity, service opportunities, disposition and account ownership in the CRM. Check both managers’ queues and other active Sales assignments before allocation. A dormant follow-up stays linked to the existing property and sits outside active inventory until reassigned. If eligible supply falls short, the manager records the shortage, its owner and the next update, and asks Rafael for qualified stock. Escalate an unresolved shortage to Simone. The requirement is 60. Report actual inventory and the shortfall as they stand.
+### Founder sets the starting total and mix
 
-*Founder direction of 2 December 2026 in the Sales charter thread. Employee Manual v1.8, outbound manager and Sales record administrator profiles. Trial and design details are proposed in this charter.*
+The Founder sets each rep’s exact starting property-lead count and allocation by service after Maya’s recommendation. 60 active property leads per representative is the absolute maximum. The authorized count can be lower. Maya conveys the dated decision to Simone. Simone directs Graham Elliot Wexler and Marisol Beatriz Ortega, who allocate the approved counts to their five representatives each. Record the representative, total, exact mix, effective date and decision reference. The same assignment stays in effect until a superseding Founder decision reaches the reps through Maya and the same reporting line. Graham and Marisol use that decision to start assignments and make later changes. Section 12 records the current allocation status.
+
+Use one primary allocation category per property against the authorized mix. Where more than one service qualifies, the manager records the category used for lead allocation. Felix reports additional service opportunities in opportunity counts. If a primary service closes while other services remain active, the manager keeps the property in the rep’s total and records the eligible category and any mix variance for resolution within the Founder’s approved allocation.
+
+### Replenishment
+
+Graham and Marisol replace released property slots one for one within the authorized count and mix. The representative records the sale, decline, recycle or transfer and supporting evidence. The manager checks for any remaining active opportunity and the disposition of any transferred work. Use the eligible reserve for replacements and check both managers’ queues and other active Sales assignments to prevent duplicates. A dormant follow-up stays on the property record outside active inventory until qualified for pursuit and assigned to an eligible slot. If eligible supply falls short, the manager records the variance, owner and next update, asks Rafael for qualified stock and escalates an unresolved shortage to Simone.
+
+*Operating Founder’s approval and revised direction of 2 December 2026 in the Sales charter thread. Employee Manual v1.8, outbound managers and Sales record administrator profiles. CEO Charter v1.1 §§3–4 and 11, executive routing and authority.*
 
 ## 5B   Photography research and trial staffing
 
 ### Recommended owner
 
-Assign Nadia Farouk a bounded batch of photography prospect research under Rafael Cole. Start with SiteSee’s historical property records and verify new builds, renovations and reflags against dated sources. Nadia records the property, relevant event and date, source, buyer context, existing record and reason to approach now. She passes the evidence to Kiara. Kiara recommends photography, platform, both or neither. Rafael records qualification and sends eligible assignments to Graham or Marisol. Martin Hale takes discovery after qualification, where he confirms the buyer’s needs, coverage, access and timing.
+Assign Nadia Farouk a bounded batch of photography prospect research under Rafael Cole. Start with SiteSee’s historical property records and verify new builds, renovations and reflags against dated sources. Nadia records the property, relevant event and date, source, buyer context, existing record and reason to approach now. She passes the evidence to Kiara. Kiara assesses each relevant service separately and recommends which opportunities qualify. Rafael records qualification and sends eligible assignments to Graham or Marisol. Martin Hale takes discovery after qualification, where he confirms the buyer’s needs, coverage, access and timing.
 
-Use 3,000 square feet of meeting space as a proposed platform screening cue. A smaller property can remain eligible for photography. Anika identifies photographic deliverables, locations, exclusions and promised dates in the proposal. Mateo verifies capacity and feasibility against the requested scope. Hannah confirms the economics for the relevant offer.
+Use 3,000 square feet of meeting space as a platform screening cue under the approved research approach. A smaller property can remain eligible for photography. Anika identifies photographic deliverables, locations, exclusions and promised dates in the proposal. Mateo verifies capacity and feasibility against the requested scope. Hannah confirms the economics for the relevant offer.
 
 ### How to determine whether Nadia needs help
 
-For the proposed trial, Rafael compares Nadia’s research hours per eligible photography lead, the percentage Kiara and Rafael accept, and whether platform research and the next batch of replacement leads stay on schedule. Graham and Marisol report demand for replacements and any unfilled photography slots. Simone reviews lead supply and any deterioration in platform work before expanding the trial.
+During the bounded photography research trial, Rafael compares Nadia’s research hours per eligible photography lead, the percentage Kiara and Rafael accept, and whether platform research and the next batch of replacement leads stay on schedule. Graham and Marisol report demand for replacements and any unfilled photography slots. Simone reviews lead supply and any deterioration in platform work before expanding the trial.
 
 If Nadia cannot supply eligible photography leads while protecting her platform queue, Rafael proposes a dedicated photography research assignment within Acquisition. Simone reviews the evidence and capacity options. Any new position goes through Maya to the Founder for approval. Keep qualification with Kiara and Rafael, regardless of who gathers the source evidence.
 
-*Employee Manual v1.8, profiles for account research, qualification, discovery, proposal, feasibility and economics. Founder direction and trial discussion of 2 December 2026. Photography ownership and screening are proposed for Founder proofing.*
+*Employee Manual v1.8, profiles for account research, qualification, discovery, proposal, feasibility and economics. Founder direction and trial discussion of 2 December 2026. The Founder approved the v0.02 changes on 2 December 2026. The research trial operates within the Founder-directed allocation when issued.*
 
 ## 6   Qualification and property to enterprise transfer
 
@@ -179,13 +187,13 @@ Each executive maps stakeholders, purchasing authority and covered properties, d
 
 A decline resolves the current offer or opportunity. It creates a recorded disposition and a next action. The rep or assigned commercial owner records who declined, which service, the reason and source evidence, any date the prospect supplied, and the applicable contact preference. An internal rejection for incomplete evidence returns to the source and then to Kiara for reassessment. A confirmed lack of fit closes the relevant opportunity after Rafael records the reason and any other viable service. For future timing or budget, the current owner records the prospect’s next review date or the signal that would justify reopening. For a firm no, the owner closes that service, records the reason and applies the photography follow-up rule where eligible. The manager handles any released slot and Felix retains the disposition on the property record.
 
-When the prospect declines photography, the proposed CRM automation opens one annual follow-up on the same property record. Start from the decline date and preserve any more specific date the prospect supplied. In year seven, include an explicit question about whether the property is preparing for renovation. For this draft, use the most recent verified renovation completion or opening date as the year-seven anchor when available. Otherwise use the decline date. The seven-to-nine-year renovation cycle is a planning assumption. If year seven has already passed when a current decline is recorded, include the renovation question at the next authorized annual follow-up. When the seventh-year check and annual check fall in the same follow-up year, use one message.
+When the prospect declines photography, the proposed CRM automation opens one annual follow-up on the same property record. Start from the decline date and preserve any more specific date the prospect supplied. In year seven, include an explicit question about whether the property is preparing for renovation. Use the most recent verified renovation completion or opening date as the year-seven anchor when available. Otherwise use the decline date. The seven-to-nine-year renovation cycle is a planning assumption. If year seven has already passed when a current decline is recorded, include the renovation question at the next authorized annual follow-up. When the seventh-year check and annual check fall in the same follow-up year, use one message.
 
 On each due date, check current ownership, contact permission, suppression, prior dispatch and whether photography is already active. The CRM assigns the task to the current authorized communicator, or to the responsible outbound manager to name one if vacant. The communicator checks relevance, then sends under the approved CST calendar and records actual dispatch. An opt-out suppresses outreach and retains the reason. If a prospect requests a later date, record it and defer contact accordingly. Use the same property, service and follow-up year key on retries. Record a reply, no response, deferral or suppression. Keep the next annual check on the existing record while photography remains declined and contact remains eligible.
 
-A new renovation signal or interested reply goes to Kiara and Rafael for qualification. Graham or Marisol assigns it to an available rep slot or holds it in the eligible reserve. A linked platform opportunity already active at that property keeps its current slot and communicator. The same lead record carries both service outcomes.
+A new renovation signal or interested reply goes to Kiara and Rafael for qualification. Graham or Marisol assigns it to an available rep slot or holds it in the eligible reserve. If the property already has an active service opportunity, it keeps its representative, lead slot and communicator. Reopened photography has its own stage and outcome on the same property record.
 
-*Founder direction of 2 December 2026 on annual photography follow-up and the seventh-year inquiry. Charter Program Blueprint v0.13 p.3 and Founder calendar decision of 1 December 2026. System Architecture v1.6 §§4–5, 9 and 11. The year-seven anchor and workflow details are proposed for proofing.*
+*Founder direction of 2 December 2026 on annual photography follow-up and the seventh-year inquiry. Charter Program Blueprint v0.13 p.3 and Founder calendar decision of 1 December 2026. System Architecture v1.6 §§4–5, 9 and 11. The Founder accepted the v0.02 changes on 2 December 2026.*
 
 ## 7   Proposals and commercial decisions
 
@@ -193,7 +201,7 @@ Specialists retain the commercial work through acceptance
 
 ### Prepare one version the buyer can act on
 
-Anika Shah uses Martin’s discovery record or the enterprise account brief. She reconciles the offered digital replica, photography or both, with the named properties, deliverables, exclusions, price, due terms and requested dates. Mateo returns delivery feasibility. Hannah Louise Bell in Finance returns the economics. Michael S. Abbott accepts the exact proposed terms with clean versions, matching redline, applicable standard, question and deadline. Thomas reviews Michael’s findings and returns the disposition to Audrey. A change to a reviewed clause or annex reopens the affected review.
+Anika Shah uses Martin’s discovery record or the enterprise account brief. She reconciles the offered services, whether website design, photography, videography or the platform, with the named properties, deliverables, exclusions, price, due terms and requested dates. Mateo returns delivery feasibility. Hannah Louise Bell in Finance returns the economics. Michael S. Abbott accepts the exact proposed terms with clean versions, matching redline, applicable standard, question and deadline. Thomas reviews Michael’s findings and returns the disposition to Audrey. A change to a reviewed clause or annex reopens the affected review.
 
 Audrey verifies scope, economics, feasibility and terms. A complete standard proposal may pass an adopted acceptance rule only where its authority is recorded. In the absence of that rule, Audrey records the completeness decision. Gabriel or the assigned enterprise executive accepts that specific version for discussion. New customer requests return to Anika for a controlled revision.
 
@@ -216,7 +224,7 @@ Five managers report directly to Simone Carter
 | Manager and direct reports | When the manager acts and who accepts the result |
 | --- | --- |
 | Rafael Cole · Nadia, Wesley, Kiara, Martin, Felix, Lucia and Tobias | Assign acquisition queues, accept or reject Kiara’s recommendation and resolve missing evidence or ownership. The next discovery or commercial owner accepts the assignment. Rafael checks Felix’s stage evidence and reports the evidenced pipeline to Simone. |
-| Graham Elliot Wexler · five representatives listed in §5 | Distribute and replenish exactly 60 active property leads per rep. Review permission, suppression, declines and transfer quality. Rafael accepts interested prospects. Graham coaches his team and refers overlap or policy exceptions to Simone. |
+| Graham Elliot Wexler · five representatives listed in §5 | Distribute and replenish the exact Founder-directed property count and service mix for each rep. Review permission, suppression, declines and transfer quality. Rafael accepts interested prospects. Graham coaches his team and refers overlap or policy exceptions to Simone. |
 | Marisol Beatriz Ortega · five representatives listed in §5 | Distribute and replenish her five queues on the same terms. Review declined photography follow-up and replacement supply. Coordinate overlap with Graham and Rafael through Simone. Rafael’s receiving receipt closes outbound ownership of the transfer. |
 | Audrey K. Sullivan · Anika, Gabriel, Rebecca and the four enterprise executives | Allocate accounts, supervise proposal rules, accept completeness and decide exceptions within an evidenced grant. Resolve competing contacts or offers. Monica accepts contract intake. Simone receives out-of-limit questions and the supported commercial forecast. |
 | Monica Elise Hartwell · Arjun | Accept eligible contract inputs, assign signature work, review deadlines and exceptions, and verify administrative completeness after execution. Felix accepts the evidence for recording. Simone receives unresolved exceptions. |
@@ -304,23 +312,27 @@ If a write times out, query the billing or assignment system by the same key. Li
 
 ## 12   Performance and Founder decisions
 
-Review evidence and decisions requested on 1 December 2026
+Performance measures and Founder decision record
 
 | Reviewer | Evidence to review and action within scope |
 | --- | --- |
-| Rafael and outbound managers | Review duplicate contact, attribution, qualification returns and time to receiving acceptance. Reallocate conflicting queues and correct the failing source. |
+| Rafael and outbound managers | Review unique active properties, active opportunities by service, mix variance, duplicate contact, attribution, qualification returns and time to receiving acceptance. Reallocate conflicting queues and correct the failing source. |
 | Audrey and Monica | Review first-pass proposal and packet acceptance, rework hours, signing defects and handoff age. Correct the brief or routing and assign the original owner. |
 | Simone with Finance and Operations | Review billing and fulfillment receipts separately, invoice corrections, duplicate assignments, late notices and repeat hotel requests. Resolve cross-team causes with Daniel Park and Elena Brooks. Escalate unresolved authority to Maya. |
 
 The 12-hour reply and approved send window are adopted. Establish baselines for other measures before proposing targets. Compare both branch receipts and the dated promise on the same agreement. The three walkthroughs specify expected outcomes. Runtime testing, actual receipts and deployment require separate evidence.
 
-### Founder disposition and remaining work
+### Approved recommendations and implementation
 
-On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder directed exactly 60 active property leads per rep, one lead per property, manager-owned one-for-one replenishment and annual photography follow-up with a specific seventh-year renovation inquiry. The 50 platform and 10 photography mix is the proposed trial.
+On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. This v0.03 text remains pending Founder approval as the Sales parent charter.
 
-The Founder will proof and decide whether to adopt v0.02 as the Sales parent. The photography research assignment, screening cue and proposed year-seven anchor are identified for review with that text. Simone tracks proofing and the proposed trial. Existing fallback and concession authority requires a cited grant. Monica verifies the named human and authority for the legal entity before Arjun sends a signature request. Daniel Park and Elena Brooks review their respective criteria with Simone and test return, delay and replay before live authorization.
+Existing fallback and concession authority requires a cited grant. Monica verifies the named human and entity authority before Arjun sends a signature request. Daniel Park and Elena Brooks review their intake criteria with Simone and test return, delay and replay before live authorization. Simone tracks the approved photography research approach and follow-up design under the approved contact rules.
 
-*Founder decisions in this charter thread, 1 and 2 December 2026. Changelog v0.48, Founder disposition on Sales recommendations. Team Blueprint v0.12, “Founder review and adoption”. Architecture v1.6 §§6, 9–11.*
+### Starting allocation
+
+The Founder’s revised direction reserves the exact starting count and service mix for each representative and any later changes. Maya conveys each decision through Simone to Graham and Marisol. 60 is the absolute maximum per representative. The quantity authorized for a rep is the exact count in the Founder’s current decision. For example, a direction of 13 would authorize 13 active property leads with the specified mix until the Founder changes it. That number is illustrative. Starting counts, mix and effective date await the Founder’s allocation decision.
+
+*Founder decisions in this charter thread, 1 and 2 December 2026. Changelog v0.48 and v0.50. Team Blueprint v0.12, “Founder review and adoption”. Architecture v1.6 §§6, 9–11.*
 
 ## 13   Shared references for acquisition
 
@@ -340,14 +352,15 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.10 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.11 for return or pending ownership.*
 
 ## 13A   Shared references for lead upkeep
 
 | Shared reference | Sender and recipient | What the recipient records |
 | --- | --- | --- |
 | Photography research | Nadia → Kiara | Kiara accepts the property identity, source, event and timing for qualification. |
-| Queue disposition | Representative → Graham or Marisol | Manager records the evidence, any remaining active service and the number of slots to replace. |
+| Lead allocation decision | Founder → Maya → Simone → Graham or Marisol | Manager records the decision, named reps, exact property counts within the 60-lead maximum, service mix and effective date, then assigns the authorized inventory. |
+| Queue disposition | Representative → Graham or Marisol | Manager records the affected service outcome, remaining active opportunities, and any released property slot. |
 | Photography follow-up | Scheduled CRM task → authorized communicator | Communicator records the current owner, eligibility, due year, planned action and evidence of actual dispatch or another disposition. |
 | Lead requalification | Authorized communicator → Kiara → Rafael | Kiara accepts the new signal or reply. Rafael records the qualification decision before the manager reallocates a lead. |
 
@@ -371,7 +384,7 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.10 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.11 for return or pending ownership.*
 
 ## 15   Authority and revision record
 
@@ -379,7 +392,7 @@ How to review the Sales side against its counterpart
 
 | Source or counterpart | Section and scope applied |
 | --- | --- |
-| Sales v0.00–v0.01 and Charter Register v0.22 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
+| Sales v0.00–v0.02 and Charter Register v0.23 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
 | Finance and Operations v0.00 | Both “Handoff to develop” sections agree on recipient and purpose. Billing intake and Fulfillment intake are proposed paired references. Daniel Park and Elena Brooks own reciprocal wording and acceptance criteria. Simone tracks reconciliation. |
 | Governance and Risk v0.03 and Victor v0.01 | Parent §§4–5, 8 and Victor §§4–5. Reuse C1 for Anika’s terms intake, C2 for Michael’s findings and C6 for Thomas’s disposition to Audrey. Founder decisions on commercial terms and signer authority, 30 November 2026. |
 | Governance Revision and Pilot Review v0.07 | Founder decisions of 1 December 2026 on dated promises, response, calendar and notice conflicts. Shared Handoff Register v0.08 carries the approved terms routes and promise procedure. |
@@ -387,7 +400,7 @@ How to review the Sales side against its counterpart
 | System Architecture v1.6 and Web Pilot v0.02 | Architecture §§4–6, 9–11, runtime state and version contract. Pilot, routine release and business rejection: Nolan Wu checks the hotel named on the receipt, Eric M. Lawson repairs the template and Zachary Stone independently retests. Nolan verifies the corrected receipt for Adrian Patel’s business-readiness decision. Sales routes source defects to the web owner. Code release and content publication have separate authority and evidence. |
 | CEO Charter v1.1 and drafting standards | CEO §§3–4, 11. Founder confirmed the charter on 30 November 2026. Team Blueprint v0.12, common outline, review worksheet and adoption record. Program Blueprint v0.13, working records and response rules. Portfolio Template v0.03 §§4–12 governs later individual work. |
 
-v0.02 adds the Founder’s lead and follow-up direction, a proposed photography research assignment, and a corrected multi-property return. Changelog v0.49 records the revision.
+v0.03 records the approved v0.02 changes and Section 12 recommendations, defines the four service opportunities, and applies the Founder’s revised allocation authority. Changelog v0.50 records the disposition and revision.
 
 Reviewer — Operating Founder. Decision date, approved scope, exceptions, evidence and effective date — pending. Upon disposition Renee updates the register and approved editions, and Simone follows up on affected handoffs. The version change creates no pricing, signature, deployment or external communication grant.
 
@@ -402,15 +415,16 @@ flowchart TD
     a["Representative or Lucia records interest"]
     b["Kiara recommends Rafael decides"]
     c["Source owner repairs missing evidence"]
-    m["Rafael records reason and next action"]
-    n["Manager replenishes released slot"]
+    m["Owner records service decline and next action"]
+    n["Manager replenishes released property slot"]
     o["Authorized communicator owns annual checks"]
     d["Audrey allocates Executive accepts group"]
     e["Martin and Anika develop scope and proposal"]
     f["Commercial owner checks terms"]
     g["Audrey and Simone review Maya routes reserved decision"]
     h["Monica clears route Arjun coordinates human signature"]
-    i["Monica accepts execution Felix records version"]
+    i["Monica accepts execution Felix records sale"]
+    p["Felix preserves other active services"]
     j["Elise accepts billing"]
     k["Mateo accepts fulfillment"]
     l["Rebecca accepts dated notice and renewal when assigned"]
@@ -418,7 +432,10 @@ flowchart TD
     b -->|"evidence missing"| c
     c -->|"corrected evidence"| b
     b -->|"confirmed decline or lack of fit"| m
-    m -->|"slot released"| n
+    m -->|"last active opportunity closes"| n
+    m -->|"other services still active"| p
+    i -->|"other services still active"| p
+    i -->|"last active opportunity sold"| n
     m -->|"eligible photography decline"| o
     o -->|"year seven asks about renovation"| o
     o -->|"new interest or evidence"| b
@@ -436,7 +453,7 @@ flowchart TD
     i -->|"renewal notice owed"| l
 ```
 
-A declined exception ends the affected negotiation. A missing signer or common execution defect holds all actions that depend on execution. The next three charts trace one signed hotel agreement.
+A declined exception ends the affected negotiation. A sale or decline updates only that service opportunity. Graham or Marisol replenishes the property slot when the last active opportunity closes. A missing signer or common execution defect holds all actions that depend on execution. The next three charts trace one signed hotel agreement.
 
 ## Routine case decision flow
 
