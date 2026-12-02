@@ -1,8 +1,8 @@
 # SiteSee charter repository guide
 
-Version **v0.41**
+Version **v0.42**
 
-The [Stage 1 charter register](SiteSee_SiteSee_Charter_Register_v0.22.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_SiteSee_Charter_Register_v0.22.docx).
+The [Stage 1 charter register](SiteSee_SiteSee_Charter_Register_v0.23.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_SiteSee_Charter_Register_v0.23.docx).
 
 The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
 
@@ -12,16 +12,16 @@ Use the branch for the employee’s home department. Record work for other depar
 | --- | --- |
 | Corporate Leadership | [00_Corporate_Leadership_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/corporate-leadership/00_Corporate_Leadership_Charter_v0.00.md) |
 | Marketing | [00_Marketing_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/marketing/00_Marketing_Charter_v0.00.md) |
-| Sales | [00_Sales_Charter_v0.02.md](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.02.md) |
+| Sales | [00_Sales_Charter_v0.03.md](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.03.md) |
 | Finance | [00_Finance_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/00_Finance_Charter_v0.00.md) |
 | Operations | [00_Operations_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/00_Operations_Charter_v0.00.md) |
 | Product | [00_Product_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) |
 | Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
 | Governance and Risk | [00_Governance_and_Risk_Charter_v0.03.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) |
 
-The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.10.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design, with Victor’s v0.01 role design approved by the Operating Founder on 1 December 2026. The register also carries the Founder’s 1 December 2026 instruction to assign each dated contractual promise to a named owner in the existing task. It specifies the immediate escalation route for notices due before the next permitted dispatch. The coverage rule identifies who can independently review a finding when a substitute is needed. Its counsel invoice procedure assigns fee reconciliation to Finance and routes a breach of the engagement ceiling through Victor and Maya. The vendor intake to Michael and Leila’s policy finding to Thomas now have individual rows for the transfers approved in the Governance revision packet, page 4. Record counterpart acceptance against the exact task and version.
+The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.11.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design, with Victor’s v0.01 role design approved by the Operating Founder on 1 December 2026. The register also carries the Founder’s 1 December 2026 instruction to assign each dated contractual promise to a named owner in the existing task. It specifies the immediate escalation route for notices due before the next permitted dispatch. The coverage rule identifies who can independently review a finding when a substitute is needed. Its counsel invoice procedure assigns fee reconciliation to Finance and routes a breach of the engagement ceiling through Victor and Maya. The vendor intake to Michael and Leila’s policy finding to Thomas now have individual rows for the transfers approved in the Governance revision packet, page 4. Record counterpart acceptance against the exact task and version.
 
-Sales v0.02 is Pending Founder Approval. Its proposed billing and fulfillment references await Finance and Operations counterpart review. [Editable Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.02.docx).
+Sales v0.03 is Pending Founder Approval. The Founder accepted the earlier revisions and Section 12 recommendations, and reserved the exact lead count and mix for each rep, subject to a 60-property maximum. Its proposed billing and fulfillment references await Finance and Operations counterpart review. [Editable Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.03.docx).
 
 ## Project Sources for charter drafting and review
 
