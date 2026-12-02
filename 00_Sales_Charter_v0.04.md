@@ -1,6 +1,6 @@
 # SiteSee Sales Department Charter
 
-v0.03   ·   Pending Founder Approval   ·   2 December 2026
+v0.04   ·   Pending Founder Approval   ·   2 December 2026
 
 A hotel has signed for two properties. It needs one correct bill when payment comes due and a delivery assignment that identifies what SiteSee owes at each property. Arjun Mehta returns the executed agreement. Monica Elise Hartwell verifies it. Felix Kim records that version once, then tracks separate receipts from Finance and Operations.
 
@@ -12,7 +12,7 @@ Sales owns the evidenced transition from interest to an accepted commercial agre
 | --- | --- |
 | Accountable executive | Simone Carter, Chief Sales Officer, reports to Maya Bennett, Chief Executive Officer. The Operating Founder decides adoption. |
 | Scope | 31 Sales positions across acquisition, commercial and enterprise sales, contract administration and two outbound teams. Hospitality is the growth priority. Real Estate is the first implementation workflow. |
-| Review basis | Revision of Sales v0.02 following the Founder’s approval of its changes and Section 12 recommendations, with revised service counting and lead allocation. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
+| Review basis | Revision of Sales v0.03 to record the Founder’s 50% deposit requirement and the Finance-to-Operations scheduling handoff. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
 | Status and authority | Design submitted 2 December 2026. The revised charter and its effective date await Founder disposition. Section 12 records the approved recommendations and outstanding implementation evidence. |
 | Reading order | Follow the signed record and its three possible outcomes first. Then follow the work from representatives to Simone, review the Founder’s decisions, and use the four closing flowcharts. |
 
@@ -40,35 +40,49 @@ Monica records her name, acceptance time, exact version and evidence. Felix acce
 
 ## 2   What Finance and Operations accept
 
-Two tasks from one signed agreement
+Two intake tasks from one signed agreement
 
 ### Billing intake   ·   Felix Kim to Elise Warren
 
 Felix sends the agreement and execution receipt by reference, legal customer and payer, bill-to contact, currency, agreed amount and allocation, tax or purchase-order details where required, due terms, the clause defining the billing trigger and evidence of its current state. Master and property work orders must identify which charge belongs to which obligation.
 
-Elise matches those facts to the signed version, checks the customer balance, prior invoice or credit and the milestone. She records her name, billing task, accepted input version, trigger status, time and next Finance action. A complete instruction for a later milestone may be accepted for tracking. Issuance waits for evidence that payment is due. Elise returns a missing or conflicting payer, amount, trigger or required support to Felix. Helen Marshall supervises Elise. For Real Estate, the Manual specifies 50% down and the final balance at completion of all fieldwork. The hotel example below uses its own signed trigger. Elise registers any authorized invoice and hands the evidenced balance to Anthony Mercer for collections when applicable.
+Elise matches those facts to the signed version, checks the customer balance, prior invoice or credit and the milestone. She records her name, billing task, accepted input version, trigger status, time and next Finance action. A complete instruction for a later milestone may be accepted for tracking. Issuance waits for evidence that payment is due. Elise returns a missing or conflicting payer, amount, trigger or required support to Felix. Helen Marshall supervises Elise. The Manual specifies 50% down for Real Estate and the final balance at completion of all fieldwork. The Founder’s 2 December direction requires receipt of the 50% deposit on the invoice total before field scheduling or work commencement. Elise registers any authorized invoice and hands the evidenced balance to Anthony Mercer for collections when applicable.
 
 ### Fulfillment intake   ·   Felix Kim to Mateo Alvarez
 
 Felix sends the same execution reference with the covered properties and work-order links, agreed deliverables and exclusions by property, access contact and constraints, dates or dependencies, accepted feasibility and relevant customer promises. Mateo checks whether each location can be assigned under the signed scope, available capacity, product criteria and existing authority.
 
-Mateo records his name, fulfillment task, accepted version, property scope, time and named next owner or readiness gate. He returns a missing property schedule, conflicting date or unsupported assignment to Felix with the exact failed criterion. Elena Brooks supervises Mateo. A receipt allows the authorized planning step. Vendor appointment, field dispatch, quality acceptance and delivery each require their own evidence and authority.
+Mateo records his name, fulfillment task, accepted version, property scope, time and named next owner or readiness gate. He returns a missing property schedule, conflicting date or unsupported assignment to Felix with the exact failed criterion. Elena Brooks supervises Mateo. Mateo may review and accept the intake and identify what is missing while payment is pending. He holds scheduling and work commencement until Finance confirms receipt of the deposit. Vendor appointment, field dispatch, quality acceptance and delivery each require their own evidence and authority.
 
 Felix owns each transfer until its recipient accepts it. One return reopens only the affected task unless the defect reaches the common signed basis or the other task’s trigger. A receiver may accept a separately scoped work order only if the agreement allows it and the receipt names that property and scope.
 
 *Finance v0.00 and Operations v0.00, “Handoff to develop” and “Next drafting decision”. Manual v1.8, billing specialist and vendor and service delivery manager profiles. Structure v2.4, “Register and fulfill”. Governance and Risk v0.03 §5. Packet detail and receipt fields are proposed Sales-side design.*
 
+## 2A   Deposit confirmation and field scheduling
+
+### Deposit confirmation from Finance to Operations
+
+Elise Warren, or the authorized Finance owner covering her billing task, confirms receipt of the required 50% deposit based on the full invoice total for the work in scope. Finance records the invoice reference, total, required deposit, amount received, date, payment evidence, and agreement and work orders covered. Finance sends that confirmation to Mateo Alvarez and records delivery. An issued invoice, a promise to pay or a partial deposit below 50% leaves the hold in place.
+
+### Operations receives the confirmation
+
+Mateo matches the payment confirmation to the accepted fulfillment scope and work orders, records his acknowledgment and links the confirmation to the work order. Once both the scope and payment are confirmed, he routes the authorized scheduling assignment. Until then, Operations holds all field scheduling and work commencement. If the confirmation is missing, short, disputed or tied to a different invoice or scope, Mateo returns the issue to Finance. The payment owner reconciles the discrepancy before confirming release. An acknowledgment of the earlier fulfillment packet never serves as payment evidence.
+
+Apply the existing 12-hour internal response rule to the Finance-to-Operations handoff. For separate property work orders, Mateo releases only the accepted work orders covered by the paid deposit. For a joint scope, the required fulfillment acceptance and deposit cover the joint work. If a later payment correction puts the deposit below the required amount before work begins, Finance updates Mateo and Operations restores the hold.
+
+*Founder direction of 2 December 2026 in the Sales charter thread. Employee Manual v1.8, billing specialist and vendor and service delivery manager profiles. Program Blueprint v0.13 p.3. Shared Handoff Register v0.12, Deposit confirmation.*
+
 ## 3   One agreement and three outcomes
 
 Worked cases   ·   Alternative walkthroughs of the same fictional hotel agreement
 
-For all three cases, Harbor House Hotel Group signs revision 4 for immersive property experiences at Harbor House and Cedar Court. Its executed property schedule specifies both models and permits separate property work orders. The group owes a fixed USD 3,000 portfolio setup charge upon full execution, independent of fieldwork. The signed notice clause requires SiteSee to send a renewal notice by 20 April 2027 at 17:00 CST to the named buyer and retain receipt. These terms belong only to this example.
+For all three cases, Harbor House Hotel Group signs revision 4 for immersive property experiences at Harbor House and Cedar Court. Its executed property schedule specifies both models and permits separate property work orders. The group receives a USD 3,000 invoice upon full execution. The USD 1,500 deposit covers both work orders and must be paid before field scheduling or work commencement. The signed notice clause requires SiteSee to send a renewal notice by 20 April 2027 at 17:00 CST to the named buyer and retain receipt. These terms belong only to this example.
 
 ### Routine   ·   Both recipients accept
 
 Arjun — I return the signed revision, incorporated schedule and completed envelope audit. Monica — I match them to the cleared terms and signer grant, confirm both signatures and the notice clause, and record my administrative acceptance. Felix — I link both properties to the master, accept Monica’s record and send one billing task and one fulfillment task. I link the notice to Rebecca’s existing renewal task.
 
-Elise — I match the payer and fixed charge to the execution clause, verify full execution and check for an existing invoice. I accept billing, issue under Finance’s controls and record the invoice identifier and balance. Mateo — I match both property work orders to the schedule and capacity evidence. I accept fulfillment, name the scheduling owner and record the prerequisites for any field dispatch. Felix can close each transfer against our separate receipts.
+Elise — I verify execution, record the USD 3,000 invoice and wait for payment evidence. When the USD 1,500 deposit is received, I record it and send the confirmation for both work orders to Mateo. Mateo — I accept the fulfillment scope and match the separate payment confirmation to both work orders before assigning scheduling. Felix closes his two intake transfers against their separate receipts.
 
 Rebecca — I accept the notice task against revision 4, confirm the recipient, deadline, required channel and receipt condition, and schedule it under the controlled calendar. I own it through completion. I link the authorized communicator’s actual dispatch, content version, timestamp and the buyer’s required receipt. If receipt is missing, I follow up under the clause and keep the promise open.
 
@@ -80,19 +94,19 @@ Michael S. Abbott flags the clause, trigger and due date or calculation in his f
 
 ## 4   When one task cannot close
 
-Return and pending cases   ·   Same revision, properties, charge and notice
+Return and pending cases   ·   Same revision, properties, invoice and notice
 
 ### Return   ·   Cedar Court is missing from the fulfillment packet
 
-Mateo — I receive packet 1, but its Cedar Court work order has no deliverable. I record the failed property-level scope check, the expected model, the empty field, the signed revision and the packet I inspected. I return Cedar Court to Felix and hold its assignment. For this walkthrough the signed schedule permits separate work orders. I accept Harbor House against its own version, record the scheduling owner and let that work proceed. If the agreement requires joint delivery, I hold both property assignments and record the dependency. Elise — I verify that revision 4 and its incorporated schedule are complete. Full execution triggered the fixed charge. I accept my billing task and can issue once under its own authority. The missing work-order field does not change the amount or its trigger.
+Mateo — I receive packet 1, but its Cedar Court work order has no deliverable. I record the failed property-level scope check, the expected model, the empty field, the signed revision and the packet I inspected. I return Cedar Court to Felix and hold its assignment. For this walkthrough the signed schedule permits separate work orders. I accept Harbor House against its own version. Once Elise confirms the USD 1,500 deposit covering both properties, Harbor House can proceed to scheduling and Cedar Court stays on hold. If the agreement requires joint delivery, I hold both property assignments and record the dependency. Elise — I verify that revision 4 and its incorporated schedule are complete. Full execution triggered invoice issuance. I issue once under Finance’s authority. The missing work-order field leaves the invoice and deposit amounts unchanged.
 
-Felix — I produced the incomplete work-order link. I restore the scope from the executed schedule, preserve packet 1 and attach corrected packet 2 to the same Cedar Court task. I preserve Harbor House’s acceptance. Signed revision 4 stays intact. Mateo — I independently compare packet 2 with the schedule and original finding. I record acceptance and the next assignment only after Cedar Court is identifiable. Rebecca’s notice task continues on its own clock.
+Felix — I produced the incomplete work-order link. I restore the scope from the executed schedule, preserve packet 1 and attach corrected packet 2 to the same Cedar Court task. I preserve Harbor House’s acceptance. Signed revision 4 stays intact. Mateo — I independently compare packet 2 with the schedule and original finding. I accept Cedar Court once its scope is identifiable and assign scheduling only when the Finance confirmation covers that work order. Rebecca’s notice task continues on its own clock.
 
 Monica — If the executed source itself is defective, I hold both transfers and flag any prior Finance action to Elise for reconciliation. If the signed term instead makes billing conditional on accepted property scope, Elise holds that invoice until the condition is evidenced. If customer input really is missing, I send the precise gap to the account’s one recorded commercial communicator. In this example Darius Malcolm Whitaker owns the group relationship. He asks the hotel once, at the permitted time. A new commercial commitment goes through review, authority and signature. If the new fact clarifies operations within the signed terms, Felix corrects that packet. If it changes a commitment, Monica verifies the newly executed version. Felix records the new version, then Elise and Mateo each recheck and accept the tasks affected by the change.
 
 ### Pending   ·   Operations has yet to accept
 
-Felix — Both tasks reach their designated queues Saturday at 09:00 CST. Elise accepts billing and may act on the evidenced execution trigger. Mateo acknowledges receipt at 10:00. I keep fulfillment open. If a capacity decision is pending, Mateo must identify its owner and next update within 12 elapsed hours. I follow up at that update. If he misses it, I escalate to Elena. If he only acknowledged and no valid disposition arrives by 21:00 Saturday, I escalate to Elena then. Urgent customer or cash exposure goes immediately. I record disposition, follow-up and the next owner. I close delivery of the task only on Mateo’s exact-version acceptance. The hotel receives no duplicate inquiry, and Rebecca retains the notice.
+Felix — Both tasks reach their designated queues Saturday at 09:00 CST. Elise accepts billing and can issue the invoice. The deposit is still unpaid. Field scheduling and work remain on hold even if Mateo later accepts the scope. Mateo acknowledges receipt at 10:00. I keep fulfillment open. If a capacity decision is pending, Mateo must identify its owner and next update within 12 elapsed hours. I follow up at that update. If he misses it, I escalate to Elena. If he only acknowledged and no valid disposition arrives by 21:00 Saturday, I escalate to Elena then. Urgent customer or cash exposure goes immediately. I record disposition, follow-up and the next owner. I close delivery of the task only on Mateo’s exact-version acceptance. The hotel receives no duplicate inquiry, and Rebecca retains the notice.
 
 *Program Blueprint v0.13, p.3. Team Blueprint v0.12, handoff worksheet. Governance Revision and Pilot Review v0.07, response rule, dated promises and corrected hotel case. Structure v2.4, “Executed return”. Times and packet versions illustrate the rule.*
 
@@ -304,7 +318,7 @@ The religious observances are Christmas, Passover, Maundy Thursday, Good Friday,
 
 ### Proposed event and retry check
 
-Felix’s durable record of Monica’s accepted execution starts two task events. Store agreement, obligation or property work order, task purpose, input version, recipient, timestamp and receipt. Use a distinct stable business key for each billable milestone or fulfillment assignment. Atomically claim that key and check current version, authority and prior outcome before any write. A duplicate returns the original task, invoice or assignment identifier. Packet corrections update the same obligation. A newly signed amendment requires a reviewed change or adjustment to an existing action.
+Felix’s durable record of Monica’s accepted execution starts two intake events. Finance’s verified deposit confirmation is a separate event. Link it to the invoice and covered work orders. Only release scheduling after both the matching confirmation and accepted fulfillment scope are recorded. Use the same invoice and covered work-order reference on retries so a repeated payment event cannot create another scheduling assignment. Store agreement, obligation or property work order, task purpose, input version, recipient, timestamp and receipt. Use a distinct stable business key for each billable milestone or fulfillment assignment. Atomically claim that key and check current version, authority and prior outcome before any write. A duplicate returns the original task, invoice or assignment identifier. Packet corrections update the same obligation. A newly signed amendment requires a reviewed change or adjustment to an existing action.
 
 If a write times out, query the billing or assignment system by the same key. Link confirmed results or hold the uncertain action for reconciliation before retry. Record external dispatch and its provider identifier separately. A queued task or a replayed signature event proves neither acceptance nor issuance.
 
@@ -318,13 +332,13 @@ Performance measures and Founder decision record
 | --- | --- |
 | Rafael and outbound managers | Review unique active properties, active opportunities by service, mix variance, duplicate contact, attribution, qualification returns and time to receiving acceptance. Reallocate conflicting queues and correct the failing source. |
 | Audrey and Monica | Review first-pass proposal and packet acceptance, rework hours, signing defects and handoff age. Correct the brief or routing and assign the original owner. |
-| Simone with Finance and Operations | Review billing and fulfillment receipts separately, invoice corrections, duplicate assignments, late notices and repeat hotel requests. Resolve cross-team causes with Daniel Park and Elena Brooks. Escalate unresolved authority to Maya. |
+| Simone with Finance and Operations | Review billing and fulfillment receipts separately. Verify each field assignment against the linked deposit confirmation. Review invoice corrections, duplicate assignments, late notices and repeat hotel requests. Resolve cross-team causes with Daniel Park and Elena Brooks. Escalate unresolved authority to Maya. |
 
 The 12-hour reply and approved send window are adopted. Establish baselines for other measures before proposing targets. Compare both branch receipts and the dated promise on the same agreement. The three walkthroughs specify expected outcomes. Runtime testing, actual receipts and deployment require separate evidence.
 
 ### Approved recommendations and implementation
 
-On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. This v0.03 text remains pending Founder approval as the Sales parent charter.
+On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. The Founder also directed that Operations wait for Finance to confirm the 50% invoice deposit before scheduling field personnel or starting work. This v0.04 text remains pending Founder approval as the Sales parent charter.
 
 Existing fallback and concession authority requires a cited grant. Monica verifies the named human and entity authority before Arjun sends a signature request. Daniel Park and Elena Brooks review their intake criteria with Simone and test return, delay and replay before live authorization. Simone tracks the approved photography research approach and follow-up design under the approved contact rules.
 
@@ -352,7 +366,7 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.11 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.12 for return or pending ownership.*
 
 ## 13A   Shared references for lead upkeep
 
@@ -384,7 +398,7 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See proposed Shared Handoff Register v0.11 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.12 for return or pending ownership.*
 
 ## 15   Authority and revision record
 
@@ -392,15 +406,15 @@ How to review the Sales side against its counterpart
 
 | Source or counterpart | Section and scope applied |
 | --- | --- |
-| Sales v0.00–v0.02 and Charter Register v0.23 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
-| Finance and Operations v0.00 | Both “Handoff to develop” sections agree on recipient and purpose. Billing intake and Fulfillment intake are proposed paired references. Daniel Park and Elena Brooks own reciprocal wording and acceptance criteria. Simone tracks reconciliation. |
+| Sales v0.00–v0.03 and Charter Register v0.24 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
+| Finance and Operations v0.00 | Both “Handoff to develop” sections agree on recipient and purpose. Billing intake, Fulfillment intake and Deposit confirmation are paired references. The latter records the Founder’s 50% pre-work requirement. Daniel Park and Elena Brooks own reciprocal wording and acceptance criteria. Simone tracks reconciliation. |
 | Governance and Risk v0.03 and Victor v0.01 | Parent §§4–5, 8 and Victor §§4–5. Reuse C1 for Anika’s terms intake, C2 for Michael’s findings and C6 for Thomas’s disposition to Audrey. Founder decisions on commercial terms and signer authority, 30 November 2026. |
 | Governance Revision and Pilot Review v0.07 | Founder decisions of 1 December 2026 on dated promises, response, calendar and notice conflicts. Shared Handoff Register v0.08 carries the approved terms routes and promise procedure. |
 | Manual v1.8 and Structure v2.4 | Sales roster, named profiles, “Enterprise sales and accepted opportunity ownership” and “Department acceptance and handoffs”. Finance and Operations profiles define the receiver’s authority. |
 | System Architecture v1.6 and Web Pilot v0.02 | Architecture §§4–6, 9–11, runtime state and version contract. Pilot, routine release and business rejection: Nolan Wu checks the hotel named on the receipt, Eric M. Lawson repairs the template and Zachary Stone independently retests. Nolan verifies the corrected receipt for Adrian Patel’s business-readiness decision. Sales routes source defects to the web owner. Code release and content publication have separate authority and evidence. |
 | CEO Charter v1.1 and drafting standards | CEO §§3–4, 11. Founder confirmed the charter on 30 November 2026. Team Blueprint v0.12, common outline, review worksheet and adoption record. Program Blueprint v0.13, working records and response rules. Portfolio Template v0.03 §§4–12 governs later individual work. |
 
-v0.03 records the approved v0.02 changes and Section 12 recommendations, defines the four service opportunities, and applies the Founder’s revised allocation authority. Changelog v0.50 records the disposition and revision.
+v0.03 records the approved v0.02 changes and Section 12 recommendations, defines the four service opportunities, and applies the Founder’s revised allocation authority. Changelog v0.50 records the disposition and revision. v0.04 adds the Finance-to-Operations deposit confirmation and field scheduling hold. Changelog v0.51 records the Founder’s direction.
 
 Reviewer — Operating Founder. Decision date, approved scope, exceptions, evidence and effective date — pending. Upon disposition Renee updates the register and approved editions, and Simone follows up on affected handoffs. The version change creates no pricing, signature, deployment or external communication grant.
 
@@ -426,7 +440,9 @@ flowchart TD
     i["Monica accepts execution Felix records sale"]
     p["Felix preserves other active services"]
     j["Elise accepts billing"]
-    k["Mateo accepts fulfillment"]
+    k["Mateo accepts fulfillment scope"]
+    q["Finance confirms 50% deposit"]
+    r["Mateo matches both then releases field scheduling"]
     l["Rebecca accepts dated notice and renewal when assigned"]
     a -->|"intake"| b
     b -->|"evidence missing"| c
@@ -450,6 +466,9 @@ flowchart TD
     h -->|"complete signed return"| i
     i -->|"billing packet"| j
     i -->|"property scope"| k
+    j -->|"50% deposit received"| q
+    q -->|"payment evidence"| r
+    k -->|"accepted scope also required"| r
     i -->|"renewal notice owed"| l
 ```
 
@@ -467,15 +486,16 @@ flowchart TD
     d["Elise checks payer, amount and execution trigger"]
     e["Mateo checks both scopes and capacity"]
     f["Rebecca accepts notice and receipt requirement"]
-    g["Elise records receipt and invoice identifier"]
-    h["Mateo records receipt and scheduling owner"]
+    g["Elise confirms USD 1,500 deposit to Mateo"]
+    h["Mateo matches accepted scope and deposit then schedules"]
     i["Authorized communicator sends Rebecca links buyer receipt"]
     a -->|"executed original"| b
     b -->|"administratively accepted"| c
     c -->|"billing"| d
     c -->|"fulfillment"| e
     c -->|"dated clause"| f
-    d -->|"due and unique"| g
+    d -->|"invoice issued and deposit paid"| g
+    g -->|"coverage confirmed"| h
     e -->|"both properties actionable"| h
     f -->|"authorized window"| i
 ```
@@ -501,7 +521,9 @@ flowchart TD
     k["Monica verifies authority and execution"]
     l["Felix records resulting signed version"]
     m["Elise and Mateo recheck affected tasks"]
-    n["Mateo accepts Harbor House for scheduling"]
+    n["Mateo accepts Harbor House scope"]
+    o["Finance confirms 50% deposit"]
+    p["Mateo releases covered accepted work orders"]
     a -->|"inspect common source"| b
     b -->|"execution defective"| c
     c -->|"customer input necessary"| j
@@ -514,11 +536,15 @@ flowchart TD
     b -->|"billing basis valid"| e
     d -->|"same fulfillment task"| f
     f -->|"property check passes"| i
-    e -->|"fixed charge due at execution"| g
+    e -->|"invoice due at execution"| g
+    g -->|"50% deposit received"| o
+    o -->|"payment required"| p
+    n -->|"Harbor House scope ready"| p
+    i -->|"Cedar Court scope corrected"| p
     e -->|"scope-dependent trigger unmet"| h
 ```
 
-The signed source is complete, the setup charge is due at execution, and Harbor House can proceed separately. A jointly gated assignment waits for the missing property scope. A new signed version reopens each affected acceptance.
+The invoice can issue at execution. After Finance confirms the deposit, Harbor House can proceed separately and Cedar Court waits for corrected scope. A jointly gated assignment waits for both scopes. A new signed version reopens each affected acceptance.
 
 ## Pending case decision flow
 
@@ -527,7 +553,8 @@ Operations has yet to accept   ·   Saturday queue receipt at 09:00 CST
 ```mermaid
 flowchart TD
     a["Felix opens separate tasks"]
-    b["Elise accepts billing and acts on due charge"]
+    b["Elise accepts billing and issues invoice"]
+    i["Mateo holds scheduling and work"]
     c["Mateo acknowledges receipt Felix tracks open fulfillment"]
     d["Felix checks disposition and promised update"]
     e["Mateo records owner and next update"]
@@ -535,6 +562,8 @@ flowchart TD
     g["Mateo accepts exact version Felix closes transfer"]
     h["Rebecca retains notice through proof of receipt"]
     a -->|"Finance ready"| b
+    b -->|"deposit unpaid"| i
+    g -->|"scope accepted deposit still due"| i
     a -->|"Operations pending"| c
     a -->|"dated obligation"| h
     c -->|"no acceptance"| d
