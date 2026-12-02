@@ -1,8 +1,8 @@
 # SiteSee Outbound Sales Team Charter
 
-**v0.01 · Pending Founder Approval · 2 December 2026**
+**v0.01 · Founder Approved · 2 December 2026**
 
-This packet brings the two teams’ work together under the Founder-approved Sales Department Charter v0.06. The team charter v0.01 and the three role charters v0.02 incorporate the five proposals approved for Alpha and Omega on 2 December 2026. The complete charters are submitted for proofing.
+This packet brings the two teams’ work together under the Founder-approved Sales Department Charter v0.06. The team charter v0.01 and the three role charters v0.02 incorporate the five proposals approved for Alpha and Omega on 2 December 2026. The Founder approved all four complete charter designs on 2 December 2026.
 
 ## Contents
 
@@ -50,12 +50,12 @@ This packet brings the two teams’ work together under the Founder-approved Sal
 
 A hotel that answers an outbound message should hear from one person who knows what it asked for. Rafael Cole should receive the hotel’s own words, the property and service they concern, and a next step he can assign for qualification. The direct manager follows that transfer until Rafael accepts the exact task and version.
 
-| Charter record | Founder proof copy |
+| Charter record | Founder-approved charter |
 | --- | --- |
-| Edition and scope | v0.01 • Pending Founder Approval as a complete charter • 2 December 2026. Applies to the ten outbound representatives and their two direct managers. |
+| Edition and scope | v0.01 • Founder Approved for unit design • 2 December 2026. Applies to the ten outbound representatives and their two direct managers. |
 | Accountable executive | Simone Carter, Chief Sales Officer. Graham Elliot Wexler reviews Team Alpha and Marisol Beatriz Ortega reviews Team Omega. Both report directly to Simone. |
-| Authority and disposition | Sales Department Charter v0.06 is the approved parent. On 2 December the Founder approved all five proposals for the Alpha and Omega teams. The decision adopts the revisions for unit design. Full-charter adoption and live operation require separate decisions. |
-| Role editions | Shared representative, Graham Elliot Wexler and Marisol Beatriz Ortega charters advance from v0.01 to v0.02 for this decision. Each complete role charter remains Pending Founder Approval. |
+| Authority and disposition | Sales Department Charter v0.06 is the approved parent. On 2 December the Founder approved all five proposals for the Alpha and Omega teams. The Founder subsequently approved the complete charter designs. Live activation requires a separate decision. |
+| Role editions | The Founder approved the shared representative charter and the individual charters for Graham Elliot Wexler and Marisol Beatriz Ortega, each at v0.02, for role design. |
 
 ### Before every transaction
 
@@ -256,9 +256,9 @@ Graham and Marisol review coverage, mix, duplicate contacts, returns, time to ac
 
 Limit rep access to assigned records and stages. Managers review their own five queues. Technology administers the approved grants. Each of the twelve needs a separate qualification decision, scoped access, channel permission where required and live activation record. A qualified backup accepts the exact task and any due promise before acting.
 
-### Founder proofing and controlled change
+### Founder approval and controlled change
 
-Decision record • 2 December 2026. The Founder wrote, “I approve the proposals for the Team Sales Unit (not the full department - but the Alpha and Omega teams)”. The three operating revisions, identity exercise and paired coaching measures are approved for unit design. v0.00 and the three v0.01 role proofs remain the prior pending editions. Simone owns review of the revised complete designs. Per-rep allocations, actual exercise evidence, access and activation have separate records.
+Decision record • 2 December 2026. The Founder wrote, “I approve the proposals for the Team Sales Unit (not the full department - but the Alpha and Omega teams)”. The three operating revisions, identity exercise and paired coaching measures are approved for unit design. v0.00 and the three v0.01 role proofs remain the prior pending editions. The Founder then replied “Approved” to the v0.01 packet, adopting the team v0.01 and all three role v0.02 designs. Per-rep allocations, actual exercise evidence, access and activation have separate records.
 
 For an approved change, Renee Walker publishes the controlled editions. Grace Eleanor Sutton closes implementation after affected supervisors accept and link the required evidence. Arthur Dean Wells connects closure to the policy decision. Route broader authority through Simone and Maya to the Founder.
 
@@ -461,7 +461,7 @@ The same address or brand name alone cannot resolve identity. Preserve both mess
 
 # Outbound Sales Representative
 
-v0.02 · Pending Founder Approval · 2 December 2026
+v0.02 · Founder Approved · 2 December 2026
 
 ### My assignment
 
@@ -479,7 +479,7 @@ I make this check before every transaction, including a return, a retry and a di
 
 ### Review record
 
-v0.02 • Pending Founder Approval as a complete role charter. The Founder approved the five Alpha/Omega proposals on 2 December 2026. v0.01 remains the prior pending edition. My direct manager reviews my role content. Individual qualification, access and activation require their own records.
+v0.02 • Founder Approved for role design on 2 December 2026. The Founder replied “Approved” to the final Alpha and Omega packet after approving its five proposals. v0.01 remains the prior pending edition. My direct manager reviews my role content. Individual qualification, access and activation require their own records.
 
 *Sales Department Charter v0.06 §§5–6A, 8 and 10–13A. Founder approval of the parent, 2 December 2026, Changelog v0.54. Operating Founder, 2 December 2026, Sales charter thread. One shared representative charter, two manager charters and one chain-of-command page per team. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
@@ -615,7 +615,7 @@ Carry the same hotel from Marketing’s attributed inquiry through Sales and Pro
 
 I recommend swapping the red and blue assignments so both teams face the same conditions, then rerun the corrected workflow across departments using the SiteSee calendar. Graham and Marisol compare time to acceptance, duplicate contacts and missed promises against the same test conditions. Yara Haddad evaluates handoffs and judgment. Zachary Stone independently tests replay and recovery. Simone reviews unresolved Sales defects. Link each failure to its correction, independent retest and receiving owner’s acceptance before seeking activation.
 
-*Exercise specification for proofing. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
+*Approved exercise design. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
 ## Overall decision flow
 
@@ -748,7 +748,7 @@ Verify one slot for a reflag, separate records for distinct hotels at one addres
 
 # Graham Elliot Wexler
 
-v0.02 · Pending Founder Approval · 2 December 2026
+v0.02 · Founder Approved · 2 December 2026
 
 SM04 · Outbound Sales Manager · Team Alpha
 
@@ -770,7 +770,7 @@ I make this check before every transaction, including a return, a retry and a di
 
 ### Review record
 
-v0.02 • Pending Founder Approval as a complete role charter. The Founder approved the five Alpha/Omega proposals on 2 December 2026. v0.01 remains the prior pending edition. Simone Carter reviews my role content. Individual qualification, access and activation require their own records.
+v0.02 • Founder Approved for role design on 2 December 2026. The Founder replied “Approved” to the final Alpha and Omega packet after approving its five proposals. v0.01 remains the prior pending edition. Simone Carter reviews my role content. Individual qualification, access and activation require their own records.
 
 *Sales Department Charter v0.06 §§5–6A, 8 and 10–13A. Founder approval of the parent, 2 December 2026, Changelog v0.54. Corporate Manager and Specialist Structure v2.4, “Sales reporting register” and “Interested prospect”. Employee Manual v1.8, named outbound manager and representative profiles. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
@@ -913,7 +913,7 @@ Carry the same hotel from Marketing’s attributed inquiry through Sales and Pro
 
 I recommend swapping the red and blue assignments so both teams face the same conditions, then rerun the corrected workflow across departments using the SiteSee calendar. Graham and Marisol compare time to acceptance, duplicate contacts and missed promises against the same test conditions. Yara Haddad evaluates handoffs and judgment. Zachary Stone independently tests replay and recovery. Simone reviews unresolved Sales defects. Link each failure to its correction, independent retest and receiving owner’s acceptance before seeking activation.
 
-*Exercise specification for proofing. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
+*Approved exercise design. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
 ## Overall decision flow
 
@@ -1048,7 +1048,7 @@ Verify one slot for a reflag, separate records for distinct hotels at one addres
 
 # Marisol Beatriz Ortega
 
-v0.02 · Pending Founder Approval · 2 December 2026
+v0.02 · Founder Approved · 2 December 2026
 
 SM05 · Outbound Sales Manager · Team Omega
 
@@ -1070,7 +1070,7 @@ I make this check before every transaction, including a return, a retry and a di
 
 ### Review record
 
-v0.02 • Pending Founder Approval as a complete role charter. The Founder approved the five Alpha/Omega proposals on 2 December 2026. v0.01 remains the prior pending edition. Simone Carter reviews my role content. Individual qualification, access and activation require their own records.
+v0.02 • Founder Approved for role design on 2 December 2026. The Founder replied “Approved” to the final Alpha and Omega packet after approving its five proposals. v0.01 remains the prior pending edition. Simone Carter reviews my role content. Individual qualification, access and activation require their own records.
 
 *Sales Department Charter v0.06 §§5–6A, 8 and 10–13A. Founder approval of the parent, 2 December 2026, Changelog v0.54. Corporate Manager and Specialist Structure v2.4, “Sales reporting register” and “Interested prospect”. Employee Manual v1.8, named outbound manager and representative profiles. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
@@ -1213,7 +1213,7 @@ Carry the same hotel from Marketing’s attributed inquiry through Sales and Pro
 
 I recommend swapping the red and blue assignments so both teams face the same conditions, then rerun the corrected workflow across departments using the SiteSee calendar. Graham and Marisol compare time to acceptance, duplicate contacts and missed promises against the same test conditions. Yara Haddad evaluates handoffs and judgment. Zachary Stone independently tests replay and recovery. Simone reviews unresolved Sales defects. Link each failure to its correction, independent retest and receiving owner’s acceptance before seeking activation.
 
-*Exercise specification for proofing. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
+*Approved exercise design. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
 ## Overall decision flow
 

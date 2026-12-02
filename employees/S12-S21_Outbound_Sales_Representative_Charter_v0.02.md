@@ -1,6 +1,6 @@
 # Outbound Sales Representative
 
-v0.02 · Pending Founder Approval · 2 December 2026
+v0.02 · Founder Approved · 2 December 2026
 
 ### My assignment
 
@@ -18,7 +18,7 @@ I make this check before every transaction, including a return, a retry and a di
 
 ### Review record
 
-v0.02 • Pending Founder Approval as a complete role charter. The Founder approved the five Alpha/Omega proposals on 2 December 2026. v0.01 remains the prior pending edition. My direct manager reviews my role content. Individual qualification, access and activation require their own records.
+v0.02 • Founder Approved for role design on 2 December 2026. The Founder replied “Approved” to the final Alpha and Omega packet after approving its five proposals. v0.01 remains the prior pending edition. My direct manager reviews my role content. Individual qualification, access and activation require their own records.
 
 *Sales Department Charter v0.06 §§5–6A, 8 and 10–13A. Founder approval of the parent, 2 December 2026, Changelog v0.54. Operating Founder, 2 December 2026, Sales charter thread. One shared representative charter, two manager charters and one chain-of-command page per team. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
@@ -186,7 +186,7 @@ Carry the same hotel from Marketing’s attributed inquiry through Sales and Pro
 
 I recommend swapping the red and blue assignments so both teams face the same conditions, then rerun the corrected workflow across departments using the SiteSee calendar. Graham and Marisol compare time to acceptance, duplicate contacts and missed promises against the same test conditions. Yara Haddad evaluates handoffs and judgment. Zachary Stone independently tests replay and recovery. Simone reviews unresolved Sales defects. Link each failure to its correction, independent retest and receiving owner’s acceptance before seeking activation.
 
-*Exercise specification for proofing. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
+*Approved exercise design. No run or activation is recorded here. Sales v0.06 §§2–2A, 8, 10–12. Portfolio Master Template v0.03 §§9–12. Operating Founder, Sales charter thread, 2 December 2026, direction for v0.01 on assignment, scoped handoffs, client replies, territory policy and pre-activation exercises. Operating Founder, 2 December 2026, Outbound Sales Team Charter review. Approval covers the three operating revisions, property-identity exercise and paired coaching measures for Alpha and Omega.*
 
 ## Overall decision flow
 
