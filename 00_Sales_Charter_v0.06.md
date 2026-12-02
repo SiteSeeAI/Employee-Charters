@@ -1,6 +1,6 @@
 # SiteSee Sales Department Charter
 
-v0.05   ·   Pending Founder Approval   ·   2 December 2026
+v0.06   ·   Pending Founder Approval   ·   2 December 2026
 
 A hotel has signed for two properties. It needs one correct bill when payment comes due and a delivery assignment that identifies what SiteSee owes at each property. Arjun Mehta returns the executed agreement. Monica Elise Hartwell verifies it. Felix Kim records that version once, then tracks separate receipts from Finance and Operations.
 
@@ -12,7 +12,7 @@ Sales owns the evidenced transition from interest to an accepted commercial agre
 | --- | --- |
 | Accountable executive | Simone Carter, Chief Sales Officer, reports to Maya Bennett, Chief Executive Officer. The Operating Founder decides adoption. |
 | Scope | 31 Sales positions across acquisition, commercial and enterprise sales, contract administration and two outbound teams. Hospitality is the growth priority. Real Estate is the first implementation workflow. |
-| Review basis | Revision of Sales v0.04 to add the company-wide pre-execution policy check and apply it to the Finance-to-Operations scheduling handoff. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
+| Review basis | Revision of Sales v0.05 to show the required policy repository check in the overall flow and each worked case. Finance and Operations v0.00 each describe the transfer in principle. Their detailed acceptance criteria still need reciprocal review. |
 | Status and authority | Design submitted 2 December 2026. The revised charter and its effective date await Founder disposition. Section 12 records the approved recommendations and outstanding implementation evidence. |
 | Reading order | Follow the signed record and its three possible outcomes first. Then follow the work from representatives to Simone, review the Founder’s decisions, and use the four closing flowcharts. |
 
@@ -78,7 +78,7 @@ Apply the existing 12-hour internal response rule to the Finance-to-Operations h
 
 Until the approved deposit policy is published in the repository, use the Founder’s direction of 2 December 2026 as the controlling approval record. Finance confirms receipt of 50% of the invoice total to Operations before field scheduling or any work starts. Record that decision as the authority used. Once the approved deposit policy is available, check the version in effect and record its ID and version. Sandwich owns implementation of the repository under the Founder’s direction.
 
-*Founder direction of 2 December 2026 in the Sales charter thread. Employee Manual v1.8, billing specialist and vendor and service delivery manager profiles. Program Blueprint v0.13 p.3. Shared Handoff Register v0.13, Deposit confirmation.*
+*Founder direction of 2 December 2026 in the Sales charter thread. Employee Manual v1.8, billing specialist and vendor and service delivery manager profiles. Program Blueprint v0.13 p.3. Shared Handoff Register v0.14, Deposit confirmation.*
 
 ## 3   One agreement and three outcomes
 
@@ -346,7 +346,7 @@ The 12-hour reply and approved send window are adopted. Establish baselines for 
 
 ### Approved recommendations and implementation
 
-On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. The Founder directed that every charter require a check of the central policy repository before execution. This v0.05 text remains pending Founder approval as the Sales parent charter.
+On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. The Founder directed that every charter require a check of the central policy repository before execution. This v0.06 text remains pending Founder approval as the Sales parent charter.
 
 Existing fallback and concession authority requires a cited grant. Monica verifies the named human and entity authority before Arjun sends a signature request. Daniel Park and Elena Brooks review their intake criteria with Simone and test return, delay and replay before live authorization. Simone tracks the approved photography research approach and follow-up design under the approved contact rules.
 
@@ -374,7 +374,7 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.13 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.14 for return or pending ownership.*
 
 ## 13A   Shared references for lead upkeep
 
@@ -406,7 +406,7 @@ Proposed Sales references   ·   Use the same label in both teams’ records
 
 For each transfer record the task, source and output versions, recipient, queue receipt, response due time, decision, evidence and next owner. On return, record the expected and observed result and the source owner’s correction. On resubmission the recipient rechecks the replacement and links the original finding.
 
-*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.13 for return or pending ownership.*
+*Manual v1.8, corresponding Sales role profiles. Structure v2.4, “Department acceptance and handoffs” and “Enterprise sales and accepted opportunity ownership”. See Shared Handoff Register v0.14 for return or pending ownership.*
 
 ## 15   Authority and revision record
 
@@ -414,7 +414,7 @@ How to review the Sales side against its counterpart
 
 | Source or counterpart | Section and scope applied |
 | --- | --- |
-| Sales v0.00–v0.04 and Charter Register v0.25 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
+| Sales v0.00–v0.05 and Charter Register v0.26 | “Handoff to develop” and “Sales”. Expanded the signed-agreement boundary to cover all 31 current positions. No reporting changes requested. |
 | Finance and Operations v0.00 | Both “Handoff to develop” sections agree on recipient and purpose. Billing intake, Fulfillment intake and Deposit confirmation are paired references. The latter applies the deposit policy before work can start, with the Founder’s direction controlling during repository rollout. Daniel Park and Elena Brooks own reciprocal wording and acceptance criteria. Simone tracks reconciliation. |
 | Governance and Risk v0.03 and Victor v0.01 | Parent §§4–5, 8 and Victor §§4–5. Reuse C1 for Anika’s terms intake, C2 for Michael’s findings and C6 for Thomas’s disposition to Audrey. Founder decisions on commercial terms and signer authority, 30 November 2026. |
 | Governance Revision and Pilot Review v0.07 | Founder decisions of 1 December 2026 on dated promises, response, calendar and notice conflicts. Shared Handoff Register v0.08 carries the approved terms routes and promise procedure. |
@@ -422,7 +422,7 @@ How to review the Sales side against its counterpart
 | System Architecture v1.6 and Web Pilot v0.02 | Architecture §§4–6, 9–11, runtime state and version contract. Pilot, routine release and business rejection: Nolan Wu checks the hotel named on the receipt, Eric M. Lawson repairs the template and Zachary Stone independently retests. Nolan verifies the corrected receipt for Adrian Patel’s business-readiness decision. Sales routes source defects to the web owner. Code release and content publication have separate authority and evidence. |
 | CEO Charter v1.1 and drafting standards | CEO §§3–4, 11. Founder confirmed the charter on 30 November 2026. Team Blueprint v0.12, common outline, review worksheet and adoption record. Program Blueprint v0.13, working records and response rules. Portfolio Template v0.03 §§4–12 governs later individual work. |
 
-v0.03 records the approved v0.02 changes and Section 12 recommendations, defines the four service opportunities, and applies the Founder’s revised allocation authority. Changelog v0.50 records the disposition and revision. v0.04 adds the Finance-to-Operations deposit confirmation and field scheduling hold. Changelog v0.51 records the Founder’s direction. v0.05 adds the pre-execution policy check and moves the deposit requirement out of the operating workflow into the governing policy reference and the interim decision record. See Changelog v0.52.
+v0.03 records the approved v0.02 changes and Section 12 recommendations, defines the four service opportunities, and applies the Founder’s revised allocation authority. Changelog v0.50 records the disposition and revision. v0.04 adds the Finance-to-Operations deposit confirmation and field scheduling hold. Changelog v0.51 records the Founder’s direction. v0.05 adds the pre-execution policy check and moves the deposit requirement out of the operating workflow into the governing policy reference and the interim decision record. See Changelog v0.52. v0.06 diagrams the central policy repository and the check required before every task. See Changelog v0.53.
 
 Reviewer — Operating Founder. Decision date, approved scope, exceptions, evidence and effective date — pending. Upon disposition Renee updates the register and approved editions, and Simone follows up on affected handoffs. The version change creates no pricing, signature, deployment or external communication grant.
 
@@ -434,6 +434,10 @@ Sales from prospect to accepted downstream work
 
 ```mermaid
 flowchart TD
+    repo[("Central policy repository")]
+    policy["Check applicable approved policies and record IDs and versions"]
+    repo -->|"approved policies in effect"| policy
+    policy -->|"before the first task"| a
     a["Representative or Lucia records interest"]
     b["Kiara recommends Rafael decides"]
     c["Source owner repairs missing evidence"]
@@ -480,6 +484,8 @@ flowchart TD
     i -->|"renewal notice owed"| l
 ```
 
+Repeat the repository check before every subsequent task shown. Record the policy IDs and versions used.
+
 A declined exception ends the affected negotiation. A sale or decline updates only that service opportunity. Graham or Marisol replenishes the property slot when the last active opportunity closes. A missing signer or common execution defect holds all actions that depend on execution. The next three charts trace one signed hotel agreement.
 
 ## Routine case decision flow
@@ -488,6 +494,10 @@ Both packets actionable   ·   Same signed hotel agreement
 
 ```mermaid
 flowchart TD
+    repo[("Central policy repository")]
+    policy["Check applicable approved policies and record IDs and versions"]
+    repo -->|"approved policies in effect"| policy
+    policy -->|"before the first task"| a
     a["Arjun returns signed revision 4 and envelope trail"]
     b["Monica verifies signed schedule and dated notice"]
     c["Felix records accepted version and links both properties"]
@@ -508,6 +518,8 @@ flowchart TD
     f -->|"authorized window"| i
 ```
 
+Repeat the repository check before every subsequent task shown. Record the policy IDs and versions used.
+
 Felix closes each handoff on its own acceptance. Rebecca’s task remains open until the clause’s completion evidence is linked.
 
 ## Return case decision flow
@@ -516,6 +528,10 @@ One property scope is missing   ·   Determine which action is affected
 
 ```mermaid
 flowchart TD
+    repo[("Central policy repository")]
+    policy["Check applicable approved policies and record IDs and versions"]
+    repo -->|"approved policies in effect"| policy
+    policy -->|"before the first task"| a
     a["Mateo returns Cedar Court gap Felix checks executed schedule"]
     b["Monica checks whether signed basis is valid"]
     c["Monica holds both tasks Commercial owner resolves terms"]
@@ -552,6 +568,8 @@ flowchart TD
     e -->|"scope-dependent trigger unmet"| h
 ```
 
+Repeat the repository check before every subsequent task shown. Record the policy IDs and versions used.
+
 The invoice can issue at execution. After Finance confirms the deposit, Harbor House can proceed separately and Cedar Court waits for corrected scope. A jointly gated assignment waits for both scopes. A new signed version reopens each affected acceptance.
 
 ## Pending case decision flow
@@ -560,6 +578,10 @@ Operations has yet to accept   ·   Saturday queue receipt at 09:00 CST
 
 ```mermaid
 flowchart TD
+    repo[("Central policy repository")]
+    policy["Check applicable approved policies and record IDs and versions"]
+    repo -->|"approved policies in effect"| policy
+    policy -->|"before the first task"| a
     a["Felix opens separate tasks"]
     b["Elise accepts billing and issues invoice"]
     i["Mateo holds scheduling and work"]
@@ -581,5 +603,7 @@ flowchart TD
     f -->|"scope and capacity confirmed"| g
     d -->|"exact task accepted"| g
 ```
+
+Repeat the repository check before every subsequent task shown. Record the policy IDs and versions used.
 
 Urgent exposure goes to the receiving supervisor immediately. A pending reply meets the response rule only when it identifies the decision owner and next update. The work remains open until acceptance.
