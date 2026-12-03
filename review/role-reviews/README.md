@@ -1,0 +1,50 @@
+# Sales charter verification and four-pass reviews
+
+3 December 2026 · Founder’s review order · 31 roles
+
+**Verification result.** Nineteen roles have charter coverage in GitHub. Seventeen have recorded Founder approval for role design. Lucia and Anika have filed drafts pending approval. No role charter was verified for the other twelve in the Sales branch, the current register and changelog, or the available project records. A role entry or new-thread prompt establishes scope. A charter and recorded decision establish approval.
+
+**Sales sources checked.** [Sales branch snapshot](https://github.com/SiteSeeAI/Employee-Charters/tree/cf7cca5e68a431ea45079ee30d821ee5013e6c54) · [Charter Register v0.49](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Charter_Register_v0.49.md) · [Shared Handoff Register v0.35](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Shared_Handoff_Register_v0.35.md) · [Changelog v0.83](https://github.com/SiteSeeAI/Employee-Charters/blob/909b1f7b1b40a381bed7644423c8f235151cb86d/Changelog_v0.83.md).
+
+## Research, outreach and inbound response
+
+| Employee | Verified charter status | Four-pass review |
+| --- | --- | --- |
+| Nadia Farouk (S01) | v0.03, Founder Approved for role design | [Review](S01_Nadia_Farouk_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Nadia_Farouk_S01_Four_Pass_Review_v0.00.docx) |
+| Wesley Price (S02) | v0.01, Founder Approved for role design | [Review](S02_Wesley_Price_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Wesley_Price_S02_Four_Pass_Review_v0.00.docx) |
+| Tobias Reed Caldwell (S10) | Handoff prompt issued. Charter unverified. | Next. Start v0.00 in its own project thread. |
+| Lucia Marisol Vega (S09) | v0.00, Pending Founder Approval | Awaiting this review |
+
+## Outbound representatives
+
+All ten are covered by one Founder-approved shared charter v0.02 for role design, with the Alpha and Omega team charter v0.01 as the unit record. Your review sequence starts with Desmond and Imani. Each representative’s four-pass review can reference the same charter and identify the person’s team, direct manager and assignment and handoff cases. [Approved team charter and shared role text](https://github.com/SiteSeeAI/Employee-Charters/blob/1ef03f85c954dd4246c68e4688d825f9f4e9f2b8/01_Outbound_Sales_Team_Charter_v0.01.md).
+
+| Review order | Representative | Direct manager |
+| --- | --- | --- |
+| 1 | Desmond Avery Clarke (S12) | Graham Elliot Wexler |
+| 2 | Imani Rochelle Hayes (S17) | Marisol Beatriz Ortega |
+| 3 | Saskia van der Meer (S13) | Graham Elliot Wexler |
+| 4 | Valentina Lucía Ríos (S14) | Graham Elliot Wexler |
+| 5 | Hugo Sebastian Almeida (S15) | Graham Elliot Wexler |
+| 6 | Keiko Tanaka (S16) | Graham Elliot Wexler |
+| 7 | Luca Matteo Moretti (S18) | Marisol Beatriz Ortega |
+| 8 | Alejandro Esteban Cruz (S19) | Marisol Beatriz Ortega |
+| 9 | Freya Ingrid Solberg (S20) | Marisol Beatriz Ortega |
+| 10 | Amina Zahra Hassan (S21) | Marisol Beatriz Ortega |
+
+## Qualification through Sales executive
+
+| Group | Work order | Verified charter status |
+| --- | --- | --- |
+| Qualification and discovery | Kiara J. Dawson (S03) → Martin Hale (S04) | Both v0.01, both Founder Approved for role design |
+| Proposals and negotiation | Anika Shah (S05) → Gabriel Ross (S06) | Anika v0.01 pending. Approval of recommendations and the first red-team test is recorded. Gabriel v0.02 Founder Approved for role design. |
+| Enterprise sales | Darius Malcolm Whitaker (S22) → Leena Priya Menon (S23) → Tomasz Aleksander Zielinski (S24) → Hana Seo (S25) | No filed charter verified for these four. Establish the ownership-group and management-company models in that order. |
+| Signature, close and renewal | Arjun Mehta (S11) → Felix Kim (S08) → Rebecca Lynn Foster (S07) | No filed charter verified for these three. |
+| Managers | Graham Elliot Wexler (SM04) → Marisol Beatriz Ortega (SM05) → Rafael Cole (S1) → Audrey K. Sullivan (S2) → Monica Elise Hartwell (S3) | Graham and Marisol v0.02, both Founder Approved for role design. No filed charter verified for Rafael, Audrey or Monica. |
+| Sales executive | Simone Carter (CSO) | Sales Department Charter v0.06 approved. Individual charter unverified. |
+
+Qualification, access and activation have separate records. Proposed changes in these reviews require the applicable decision. Test suggestions use [Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2) for the deferred full-team retest.
+
+## Handoff checkpoint
+
+Nadia and Wesley have completed the four-pass review. Open a dedicated Tobias thread for his first draft. Use Wesley’s accepted reply-attribution example and Shared Handoff Register v0.35, “Prospect reply”, to reconcile both roles before moving to Lucia. Verify that the late reply identifies whose outbound message it answered, stops the queued cadence, retains a named customer communicator and opens a single qualification task. Apply Standing Instructions v0.01 to the narrative and charts. After the Tobias charter is filed, record its own four-pass review before resuming the remainder of the queue.
