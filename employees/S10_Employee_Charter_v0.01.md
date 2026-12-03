@@ -2,13 +2,13 @@
 
 <img align="right" src="portraits/S10.jpg" width="96" height="96" alt="Tobias Reed Caldwell, approved square portrait">
 
-**S10 · Outbound Sales Development Specialist · Pending Founder Approval · 3 December 2026**
+**S10 · Outbound Sales Development Specialist · Founder Approved for role design · 3 December 2026**
 
 ### 1  Position record
 
 I accept a separately assigned follow-up when Rafael Cole gives me a sourced prospect, a reason to contact that person and the authority to take the specified next step. My receipt identifies the property, service, task version and work I have taken. Until I return that receipt, Rafael tracks the assignment.
 
-I am Tobias Reed Caldwell (S10), Outbound Sales Development Specialist. I report to Rafael Cole (S1), Acquisition Manager, and have no direct reports. Rafael owns my role content and reviews my work. Simone Carter is the accountable Sales executive. The Operating Founder approved the three four-pass recommendations on 3 December 2026. This v0.01 proof incorporates them. The complete role design is Pending Founder Approval.
+I am Tobias Reed Caldwell (S10), Outbound Sales Development Specialist. I report to Rafael Cole (S1), Acquisition Manager, and have no direct reports. Rafael owns my role content and reviews my work. Simone Carter is the accountable Sales executive. The Operating Founder approved the three four-pass recommendations on 3 December 2026. Later that day the Operating Founder approved this complete v0.01 charter for role design.
 
 ### 2  Purpose and outcomes
 
@@ -22,7 +22,7 @@ Wesley Price owns the first touch. I own assigned follow-up, re-engagement and m
 
 *Employee Manual v1.8, Tobias profile, “Position purpose” through “Access performance and escalation.” Corporate Manager and Specialist Structure v2.4, Sales roster and Tobias role revision. Sales Department Charter v0.06 §§5–6, 8–11, 13. Standing Instructions v0.01, “Standing decision procedure.” Portfolio Master v0.03 §§1–3.*
 
-[Parent charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.37.md) · [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Wesley’s review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S02_Wesley_Price_Four_Pass_Review_v0.00.md) · [Four-pass review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) · [Sales retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578)
+[Parent charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.38.md) · [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Wesley’s review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S02_Wesley_Price_Four_Pass_Review_v0.00.md) · [Four-pass review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) · [Sales retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578)
 
 *Page references.* S10 — Tobias Reed Caldwell, Outbound Sales Development Specialist. S1 — Rafael Cole, Acquisition Manager.
 
@@ -60,7 +60,7 @@ For a confirmation or reschedule I check the buyer’s agreement, attendees, pur
 
 The recipient verifies the property, service, opportunity, contact, meeting version and source, stage authority, outstanding questions, customer promise and next action. Their named, timed receipt accepts the scope and meeting version. I own corrections until then. For discovery, Rafael’s accepted qualification and Martin’s separate accepted discovery assignment govern the stage. Martin accepts the logistics for his call. A calendar invitation alone leaves both decisions open.
 
-*Shared Handoff Register v0.37, “Prospect reply,” “Prospect reply ownership and corrections,” “Qualification decision” and “Discovery assignment.” Sales v0.06 §§5–6, 8, 13. Wesley v0.01 §§4–5. Kiara v0.01 §5. Martin v0.01, “The assignment I accept” and “When the discovery plan changes.” Manual v1.8, Tobias profile.*
+*Shared Handoff Register v0.38, “Prospect reply,” “Prospect reply ownership and corrections,” “Qualification decision” and “Discovery assignment.” Sales v0.06 §§5–6, 8, 13. Wesley v0.01 §§4–5. Kiara v0.01 §5. Martin v0.01, “The assignment I accept” and “When the discovery plan changes.” Manual v1.8, Tobias profile.*
 
 *Page references.* D3 — The recipient accepts the exact handoff version, returns a gap or identifies the pending owner and update.
 
@@ -80,7 +80,7 @@ Every receiving owner has 12 elapsed hours from designated queue or inbox receip
 
 For hotel replies, count from inbound receipt. For planned outreach, count from the date ready and authorized. The authorized communicator sends at 08:00–10:00 CST on the next open business morning under SiteSee’s controlled calendar. Honor a later customer contact restriction. Record scheduling, actual dispatch with provider ID, and any later delivery failure separately.
 
-*Sales v0.06 §§5–6, 8, 11, 13. Manual v1.8, Felix and Tobias profiles. Architecture v1.6 §§4–5. Shared Handoff Register v0.37, “Prospect reply ownership and corrections.” Program Blueprint v0.14, “Replies, handoff acceptance and client communications.” Founder direction, 3 December 2026, Tobias charter brief.*
+*Sales v0.06 §§5–6, 8, 11, 13. Manual v1.8, Felix and Tobias profiles. Architecture v1.6 §§4–5. Shared Handoff Register v0.38, “Prospect reply ownership and corrections.” Program Blueprint v0.14, “Replies, handoff acceptance and client communications.” Founder direction, 3 December 2026, Tobias charter brief.*
 
 ## 6–7  Repository checks and send recovery
 
@@ -114,11 +114,11 @@ Rafael reviews reply and meeting rates against authorized contacts, completed or
 
 My separate Role Training and Qualification Plan must identify the curriculum, version, evaluator, qualification approver and approved scope. Isaac D. Fleming maintains training content. Yara Haddad independently evaluates unfamiliar cases. I practice attribution, meeting changes, permission withdrawal, weekend deadlines, and recovery when a send could already have happened. Rafael reviews the evidence and corrective work. Material changes require reassessment.
 
-Role design is Pending Founder Approval. Qualification, access and live activation each require a separate dated record, accountable decision and scope. The cases below are written walkthroughs. The approved dispatch test stays in Sales issue #2 for the deferred full-team retest. Rafael owns the business result. Zachary Stone independently checks queue, provider and mailbox evidence for both arrival orders, restart and replay. Record any defect and the retest disposition before using results as readiness evidence.
+The Operating Founder approved my role design on 3 December 2026. Qualification, access and live activation each require a separate dated record, accountable decision and scope. The cases below are written walkthroughs. The approved dispatch test stays in Sales issue #2 for the deferred full-team retest. Rafael owns the business result. Zachary Stone independently checks queue, provider and mailbox evidence for both arrival orders, restart and replay. Record any defect and the retest disposition before using results as readiness evidence.
 
 ### 11  Governance and revision record
 
-3 December 2026 • v0.00 submitted, v0.01 submitted for proofing. The Founder’s direction, “I approve all three recommendations,” covers both owners on one reply task, dispatch control and its deferred full-team test, and the meeting link to accepted stage evidence. Sales Department Charter v0.06 remains the approved parent. Rafael owns role content. The charter and handoff registers record the scope of this decision.
+3 December 2026 • The Operating Founder approved Employee Charter v0.01 for Tobias Reed Caldwell’s role design after reviewing the v0.01 proof. The earlier approval of all three recommendations is incorporated in this edition. Sales Department Charter v0.06 is the approved parent. Rafael owns role content. The dispatch test remains assigned to the deferred Sales full-team retest.
 
 ### 12  Lifecycle and recorded events
 
@@ -144,7 +144,7 @@ I verify Martin’s calendar and the director’s requested time, zone, attendee
 
 I retain confirmation under my accepted authority. Wednesday at 08:20 I recheck the record and send one invitation for the agreed Thursday slot. The invite itself carries the confirmation. I record its actual dispatch, calendar event ID and current version. Martin owns the call. If the director asks for a new time, I check my authority, Martin’s availability and the same event, cancel the obsolete reminder, and give Martin the revised details to accept. Felix records a schedule revision if needed. The stage stays in discovery.
 
-*Illustrative case. Manual v1.8, Tobias and Felix profiles. Sales v0.06 §§5–6, 8, 11, 13. Shared Handoff Register v0.37, “Prospect reply,” “Qualification decision” and “Discovery assignment.” Martin v0.01, “The assignment I accept.”*
+*Illustrative case. Manual v1.8, Tobias and Felix profiles. Sales v0.06 §§5–6, 8, 11, 13. Shared Handoff Register v0.38, “Prospect reply,” “Qualification decision” and “Discovery assignment.” Martin v0.01, “The assignment I accept.”*
 
 *Page references.* Case 1 — Martin accepts the meeting scope after Rafael assigns discovery.
 
@@ -162,7 +162,7 @@ I am the named communicator with specific permission for one clarifying email. A
 
 I attach her answer to the open correction, link both inbound messages and submit version 2 on the original task. I carry the request, permission and Thursday review time. Kiara accepts version 2 at 09:20 and starts assessment. I close my delivery on her receipt. As the named communicator I check authority for the examples and send them at 08:30 the next open Tuesday, keeping the provider receipt. If that action exceeded my grant, I would give Rafael the promise and due window immediately and follow until an authorized person accepted it.
 
-*Illustrative case. Shared Handoff Register v0.37, “Prospect reply ownership and corrections.” Wesley v0.01 §5 and Case 3. Kiara v0.01 §5. Sales v0.06 §§5–6, 11, 13. Standing Instructions v0.01 and Founder timing direction, 3 December 2026.*
+*Illustrative case. Shared Handoff Register v0.38, “Prospect reply ownership and corrections.” Wesley v0.01 §5 and Case 3. Kiara v0.01 §5. Sales v0.06 §§5–6, 11, 13. Standing Instructions v0.01 and Founder timing direction, 3 December 2026.*
 
 *Page references.* Case 2 — Kiara returns missing next-step evidence to Tobias.
 
@@ -270,7 +270,7 @@ Martin’s meeting receipt closes logistics. His accepted assignment and Rafael�
 
 D4 • For open authority, search prior employee and company decisions, then recheck current policy letters. If uncovered, hold the affected action. Rafael → Simone → Maya → Founder. Return the recorded decision down the same chain to its executor.
 
-*Shared Handoff Register v0.37, “Qualification decision” and “Discovery assignment.” Standing Instructions v0.01, steps 1–5.*
+*Shared Handoff Register v0.38, “Qualification decision” and “Discovery assignment.” Standing Instructions v0.01, steps 1–5.*
 
 *Page references.* D1 — Tobias accepts or returns the separately assigned follow-up and exact version. D2 — Tobias decides whether the current action may dispatch, must stop or needs reconciliation. D4 — The employee checks prior decisions and current letters, then escalates uncovered authority through Rafael, Simone and Maya to the Founder. Case 1 — Martin accepts the meeting scope after Rafael assigns discovery.
 
@@ -316,7 +316,7 @@ The existing task carries the answered message, both owners, the latest cadence 
 
 D4 • For open authority, search prior employee and company decisions, then recheck current policy letters. If uncovered, hold the affected action. Rafael → Simone → Maya → Founder. Return the recorded decision down the same chain to its executor.
 
-*Shared Handoff Register v0.37, “Prospect reply ownership and corrections.” Standing Instructions v0.01, steps 1–5.*
+*Shared Handoff Register v0.38, “Prospect reply ownership and corrections.” Standing Instructions v0.01, steps 1–5.*
 
 *Page references.* D3 — The recipient accepts the exact handoff version, returns a gap or identifies the pending owner and update. D4 — The employee checks prior decisions and current letters, then escalates uncovered authority through Rafael, Simone and Maya to the Founder. Case 2 — Kiara returns missing next-step evidence to Tobias.
 

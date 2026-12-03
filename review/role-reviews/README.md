@@ -2,11 +2,11 @@
 
 3 December 2026 · Founder’s review order · 31 roles
 
-**Verification result.** Twenty roles have charter coverage in GitHub. Seventeen have recorded Founder approval for role design. Lucia, Anika and Tobias have filed drafts pending approval. No role charter was verified for the other eleven in the Sales branch, the current register and changelog, or the available project records. A role entry or new-thread prompt establishes scope. A charter and recorded decision establish approval.
+**Verification result.** Twenty roles have charter coverage in GitHub. Eighteen have recorded Founder approval for role design. Lucia and Anika have filed drafts pending approval. No role charter was verified for the other eleven in the Sales branch, the current register and changelog, or the available project records. A role entry or new-thread prompt establishes scope. A charter and recorded decision establish approval.
 
 **Starting snapshots checked.** [Sales branch snapshot](https://github.com/SiteSeeAI/Employee-Charters/tree/cf7cca5e68a431ea45079ee30d821ee5013e6c54) · [Charter Register v0.49](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Charter_Register_v0.49.md) · [Shared Handoff Register v0.35](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Shared_Handoff_Register_v0.35.md) · [Changelog v0.83](https://github.com/SiteSeeAI/Employee-Charters/blob/909b1f7b1b40a381bed7644423c8f235151cb86d/Changelog_v0.83.md).
 
-Current filing · [Charter Register v0.51](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.51.md) · [Shared Handoff Register v0.37](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.37.md) · [Changelog v0.85](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.85.md).
+Current filing · [Charter Register v0.52](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.52.md) · [Shared Handoff Register v0.38](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.38.md) · [Changelog v0.86](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.86.md).
 
 ## Research, outreach and inbound response
 
@@ -14,7 +14,7 @@ Current filing · [Charter Register v0.51](https://github.com/SiteSeeAI/Employee
 | --- | --- | --- |
 | Nadia Farouk (S01) | v0.03, Founder Approved for role design | [Review](S01_Nadia_Farouk_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Nadia_Farouk_S01_Four_Pass_Review_v0.00.docx) |
 | Wesley Price (S02) | v0.01, Founder Approved for role design | [Review](S02_Wesley_Price_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Wesley_Price_S02_Four_Pass_Review_v0.00.docx) |
-| Tobias Reed Caldwell (S10) | [v0.01](../../employees/S10_Employee_Charter_v0.01.md), Pending Founder Approval. Three recommendations approved 3 December 2026. | [Review](S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Tobias_Reed_Caldwell_S10_Four_Pass_Review_v0.00.docx) |
+| Tobias Reed Caldwell (S10) | [v0.01](../../employees/S10_Employee_Charter_v0.01.md), Founder Approved for role design, 3 December 2026. | [Review](S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) · [Word](SiteSee_Tobias_Reed_Caldwell_S10_Four_Pass_Review_v0.00.docx) |
 | Lucia Marisol Vega (S09) | v0.00, Pending Founder Approval | Awaiting this review |
 
 ## Outbound representatives
@@ -49,4 +49,4 @@ Qualification, access and activation have separate records. Proposed changes in 
 
 ## Handoff checkpoint
 
-Nadia, Wesley and Tobias have completed four-pass reviews. The Founder approved all three Tobias recommendations on 3 December 2026. His v0.01 proof awaits a decision on the complete charter. The [concurrent-dispatch test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) stays with the deferred full-team retest. Lucia is next in the Founder’s review order.
+Nadia, Wesley and Tobias have completed four-pass reviews. The Founder approved all three Tobias recommendations on 3 December 2026. The Founder subsequently approved his complete v0.01 charter for role design on the same date. The [concurrent-dispatch test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) stays with the deferred full-team retest. Lucia is next in the Founder’s review order.
