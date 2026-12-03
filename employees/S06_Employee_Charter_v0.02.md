@@ -6,7 +6,7 @@
 
 Approved Sales parent v0.06
 
-**Pending Founder Approval · 3 December 2026**
+**Founder Approved for role design · 3 December 2026**
 
 ### 1  Position record
 
@@ -208,7 +208,7 @@ The three cases below are design walkthroughs. Before activation, test a stale b
 
 ### 11  Governance and change record
 
-3 December 2026. v0.00 submitted for proofing. v0.01 incorporated the standing decision-search instruction. v0.02 records the Founder’s case-by-case decision rights, seven-day quote validity, approved availability reference, communication requirement and latest-sent proposal rule. The complete charter is Pending Founder Approval. Qualification, access and live activation require separate evidence.
+3 December 2026. v0.00 submitted for proofing. v0.01 incorporated the standing decision-search instruction. v0.02 records the Founder’s case-by-case decision rights, seven-day quote validity, approved availability reference, communication requirement and latest-sent proposal rule. The Operating Founder approved this charter v0.02 for role design on 3 December 2026. Qualification, access and live activation require separate evidence.
 
 ### 12  Lifecycle, coverage and recovery
 
