@@ -2,15 +2,13 @@
 
 Version **v0.80**
 
-## Policy documents in every employee review prompt
+## Arjun Mehta (S11) · Signature Coordination Specialist
 
-Include the following text in Imani Rochelle Hayes’s review prompt and in every subsequent employee review prompt across all departments.
+4 December 2026. Employee Charter v0.00 is Pending Founder Approval for role design. Arjun reports to Monica Elise Hartwell (S3) and has no direct reports. Monica’s acceptance of the exact signed version closes his executed return. Felix Kim (S08) follows in the drafting order. Qualification is pending. Access and live activation are unverified. The integrated test is deferred.
 
-> After the four charter-review passes, spend 45 seconds on each of three additional policy passes. First, examine routine decisions the employee makes. Second, examine exceptions and handoffs from the recipient’s perspective. Third, compare the candidates with prior Founder decisions, current approved policy letters and existing drafts. Summarize the recommendations in one brief bullet list. For each, name the policy, whom it covers and the rule you propose.
->
-> Use the policy document provided in the **SiteSee-Corporate-Policies** project section to prepare separate, editable Word policy letters for the recommendations. Group recommendations that belong in one letter. Where a related policy already exists, prepare a draft amendment and identify the version it would revise. Mark each document **Draft — Pending Founder Approval** and file it on the **Drafts** branch of **SiteSeeAI/SiteSee-Corporate-Policy**. Return a direct GitHub Word link for each draft. If the existing policies cover every finding, cite them and report that no new draft is needed.
+[Charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S11_Employee_Charter_v0.00.md) · [Seven-pass review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Arjun_Mehta_S11_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S11_Arjun_Mehta_Seven_Pass_Review_v0.00.md) · [Proposed reminder policy — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-006_Signature_Envelope_Reminders_v0.00.docx)
 
-[Corporate policy drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Drafts)
+[Current charter register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.77.md) · [Current handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.62.md) · [Current changelog](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.114.md).
 
 The [Stage 1 charter register](SiteSee_Charter_Register_v0.55.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.04 and the six matching employee charter revisions on 2 December 2026. All seven require the central policy repository check before every task. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.55.docx).
 
