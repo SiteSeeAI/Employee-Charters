@@ -8,9 +8,9 @@ Individual employee review
 
 S13 · Team Alpha Outbound Sales Representative · Review v0.01
 
-Pending Founder Approval · 4 December 2026
+Founder Approved for role design · 4 December 2026
 
-## Position and decision requested
+## Position and approval record
 
 I report to Graham Elliot Wexler (SM04) and have no direct reports. I contact a hotel only after I accept its assigned outreach stage. When a buyer answers, I stop the cadence and give Graham evidence he can verify. Rafael Cole accepts the qualification task for Kiara J. Dawson. The hotel's next reply stays with its named, authorized communicator.
 
@@ -18,7 +18,7 @@ Before executing work under this charter, check the central policy repository, f
 
 ## Saskia’s individual record
 
-**Shared role design.** The Founder approved the shared representative charter v0.02, the Alpha and Omega team charter v0.01 and Graham’s charter v0.02 for design on 2 December 2026. I ask the Founder to approve my individual application of that design in review v0.01.
+**Shared role design.** The Founder approved the shared representative charter v0.02, the Alpha and Omega team charter v0.01 and Graham’s charter v0.02 for design on 2 December 2026. On 4 December 2026 the Operating Founder approved my individual role design under shared charter v0.02, stating “Her charter is approved.”
 
 **Qualification.** Pending. Graham owns role content, Isaac D. Fleming maintains training, Yara Haddad assesses judgment and Zachary Stone tests routing and replay. The qualification plan must identify the approver. The Founder agreed on 4 December to add a Harbor House permissions test. Using only the proposed representative access, I must find the conflicting owner, service, stage and source reference. Graham and Felix must verify the evidence without asking the hotel. The integrated test is pending.
 
@@ -192,9 +192,9 @@ Policy review · Three 45-second passes
 
 **Further policy advice, 4 December.** Prioritize existing draft Inbound Inquiry Handling items 10 (scope of a buyer’s stop request), 11 (sharing correspondence across buying decisions) and 12 (buyer access to promised examples). Items 10–12 remain proposals, each with its own decision. They are already grouped in the existing letter.
 
-## Decisions to record separately
+## Role approval and open policy decision
 
-1. Approve, amend or return Saskia’s individual review v0.01 under the approved shared role v0.02.
+1. Saskia’s individual review v0.01 was approved for role design on 4 December 2026.
 
 2. Adopt, amend or decline the proposed Sales Territory Assignment amendment. The Operating Founder sets any effective date and conditions. Until adoption, the approved letters and team charter govern. Qualification, personal access and activation each require their own evidence.
 
