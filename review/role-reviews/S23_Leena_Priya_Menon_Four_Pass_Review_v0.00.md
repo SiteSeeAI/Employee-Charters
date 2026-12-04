@@ -2,7 +2,7 @@
 
 *Four-pass role review v0.00 · 4 December 2026*
 
-**Pending Founder Approval · Enterprise Account Executive · Management companies**
+**Charter approved for role design on 4 December 2026 · Enterprise Account Executive · Management companies**
 
 ### Pass 1  Can the next owner act on the assignment?
 
@@ -76,15 +76,15 @@ Checked Approved, Drafts and Amendments-Incorporated. The approved multi-propert
 
 - Amend Multi-Property Sales Accounts v0.02 §§3–4. Check dated purchasing authority at actual offer release and buyer assent. Retain the existing signer verification, price-expiry rule, pending update and matched transfer receipt.
 
-Benefit: a queued offer cannot rely on an expired purchasing power, and timely assent can be reviewed on its original evidence. Cost: check a stated limit at two existing handoffs. Risk: unnecessary holds if staff invent an expiry or apply it retroactively. Audrey owns the Sales check, Monica the intake comparison and Felix the evidence link. The Founder is asked to adopt the separate v0.03 amendment and specify its effective date.
+Benefit: a queued offer cannot rely on an expired purchasing power, and timely assent can be reviewed on its original evidence. Cost: check a stated limit at two existing handoffs. Risk: unnecessary holds if staff invent an expiry or apply it retroactively. Audrey owns the Sales check, Monica the intake comparison and Felix the evidence link. The Founder approved amendment v0.03, effective 4 December 2026.
 
-Separate decision: approve Leena v0.00 and its four-pass review for role design and designate any effective date or conditions. Qualification, access and live activation await their own evidence. The proposed amendment and its test expectations take effect only on the applicable decision.
+The Founder approved Leena’s charter v0.00 for role design on 4 December 2026. Qualification, access and live activation require their own evidence. The full-team exercise remains deferred.
 
 **Page references and code definitions.** SAL-003 = Multi-Property Sales Accounts v0.02 §§3–4. SAL-004 = Scope Changes and Repricing v0.02. SAL-005 = Inbound Inquiry Handling v0.05 items 15–16. GOV-002 = Turning Founder Decisions into Policy v0.00, draft only. Policy branches checked 4 Dec 2026.
 
 ## Subsequent Founder disposition · 4 December 2026
 
-The Operating Founder approved SAL-003 amendment v0.03 on 4 December 2026. The full Multi-Property Sales Accounts policy v0.04 incorporates the new wording in §§3–4. The newly adopted provisions await the effective date reserved to the Founder. Leena’s v0.00 role design remains Pending Founder Approval. The separate Council recommendations have been submitted for decision.
+The Operating Founder approved SAL-003 amendment v0.03 on 4 December 2026. The full Multi-Property Sales Accounts policy v0.04 incorporates the new wording in §§3–4. The incorporated provisions took effect on 4 December 2026. The Founder approved Leena’s charter v0.00 for role design on 4 December 2026. The separate Council recommendations have been submitted for decision.
 
 [Consolidated policy — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.04.docx) · [Approved amendment — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Amendments-Incorporated/Approved/SiteSee_SAL-003_Mandate_Expiry_Before_Offer_or_Assent_Amendment_v0.03.docx) · [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S23_Leena_Priya_Menon_Council_Review_2026-12-04.md)
 

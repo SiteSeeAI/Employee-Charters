@@ -2,7 +2,7 @@
 
 <img align="right" src="../../employees/portraits/S22.jpg" width="96" height="96" alt="Darius Malcolm Whitaker">
 
-Four-pass role review v0.01 · 4 December 2026 · Pending Founder Approval
+Four-pass role review v0.01 · Charter approved for role design on 4 December 2026
 
 ## Pass 1  Who may take the group purchase?
 
@@ -66,7 +66,7 @@ At contract intake Monica compares the latest version actually sent with the buy
 
 ## Decisions requested
 
-The Founder authorized the four Council revisions for this v0.01 proof on 4 December 2026. Role design and effective date await a separate decision. The consolidated repricing letter v0.02 is approved and effective 4 December 2026. Its enterprise case provision is in force.
+The Founder authorized the four Council revisions for this v0.01 proof on 4 December 2026. The Founder subsequently approved Darius’s role design on 4 December 2026. The consolidated repricing letter v0.02 is approved and effective 4 December 2026. Its enterprise case provision is in force.
 
 ## Deferred full-team retest
 
