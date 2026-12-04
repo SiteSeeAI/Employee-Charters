@@ -1,6 +1,6 @@
 # SiteSee Sales Department Charter
 
-v0.06   ·   Pending Founder Approval   ·   2 December 2026
+v0.06   ·   Founder Approved   ·   2 December 2026
 
 A hotel has signed for two properties. It needs one correct bill when payment comes due and a delivery assignment that identifies what SiteSee owes at each property. Arjun Mehta returns the executed agreement. Monica Elise Hartwell verifies it. Felix Kim records that version once, then tracks separate receipts from Finance and Operations.
 
@@ -346,7 +346,7 @@ The 12-hour reply and approved send window are adopted. Establish baselines for 
 
 ### Approved recommendations and implementation
 
-On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. The Founder directed that every charter require a check of the central policy repository before execution. This v0.06 text remains pending Founder approval as the Sales parent charter.
+On 1 December 2026 the Founder accepted the recommendations to retain recorded commercial limits, verify the named human signer and entity authority, and bring the proposed Sales-side criteria to Finance and Operations for counterpart review. On 2 December the Founder approved the changes in v0.02 and the recommendations recorded in Section 12, and revised the lead-count and allocation direction. Preserve each approved recommendation in its recorded scope. The Founder directed that every charter require a check of the central policy repository before execution. The Operating Founder approved v0.06 as the Sales parent charter on 2 December 2026 (Changelog v0.54).
 
 Existing fallback and concession authority requires a cited grant. Monica verifies the named human and entity authority before Arjun sends a signature request. Daniel Park and Elena Brooks review their intake criteria with Simone and test return, delay and replay before live authorization. Simone tracks the approved photography research approach and follow-up design under the approved contact rules.
 
