@@ -8,7 +8,7 @@ Individual qualification review · 4 December 2026
 
 ### Approval record
 
-Employee Charter v0.01 was approved by the Operating Founder on 2 December 2026 for role design. This separate review is v0.00. Kiara is the Opportunity Qualifier in Sales Acquisition, reports to Rafael Cole and has no direct reports. Simone Carter owns the qualification criteria.
+Employee Charter v0.01 was approved by the Operating Founder on 2 December 2026 for role design. The Operating Founder approved this separate individual review v0.00 on 4 December 2026. Kiara is the Opportunity Qualifier in Sales Acquisition, reports to Rafael Cole and has no direct reports. Simone Carter owns the qualification criteria.
 
 ### What Rafael needs
 
@@ -18,13 +18,13 @@ One recommendation for each buying decision, identifying the property, service, 
 
 The 2 December decision covered combining sources for one purchase, limiting enterprise scope to supported purchases, assigning a monitor for buyer-requested deferral and tracking an unowned hotel reply until an authorized person accepts it.
 
-### Decision requested
+### Founder decision · 4 December 2026
 
-Approve, amend or decline the separate proposed policy provision for correcting a mistaken link after Sales has already relied on it. The approved charter supplies the role authority. The recommendation changes how recipients document recovery.
+The Founder approved item 16 for correcting a mistaken link after Sales has already relied on it. Effective date awaits Founder designation. The approved charter supplies the role authority. The recommendation changes how recipients document recovery.
 
 ### Readiness
 
-Role design — approved. Individual review — seven passes completed. Qualification — pending separate evidence and disposition. Personal access — no grant verified. Live activation — no authorization verified. The Cedar Court cases are design walkthroughs. Integrated tests are queued for the Sales department exercise.
+Role design — approved. Individual review — seven passes completed and Founder Approved on 4 December 2026. Qualification — pending separate evidence and disposition. Personal access — no grant verified. Live activation — no authorization verified. The Cedar Court cases are design walkthroughs. Integrated tests are queued for the Sales department exercise.
 
 *Authority.* Kiara v0.01 §§1–3, 8–12 and Founder decision, 2 Dec 2026. Charter Register v0.63, “Sales employee charter approval”. Employee Manual v1.8, Kiara, “Decisions and role boundaries”.
 
@@ -182,7 +182,7 @@ Pass 4 · Consulting findings against the current instructions and recipient cha
 
 ### Duplicate qualification
 
-The approved same-purchase rule already solves ordinary convergence. The gap appears when two photography purchases at one hotel were mistakenly linked and Martin has already accepted discovery using the combined evidence. Simply changing the source link would leave Martin acting on the wrong buyer or scope. Proposed item 16 requires the affected recipient to disposition the correction. One source link and one short receipt per affected task are the added work.
+The approved same-purchase rule already solves ordinary convergence. The gap appears when two photography purchases at one hotel were mistakenly linked and Martin has already accepted discovery using the combined evidence. Simply changing the source link would leave Martin acting on the wrong buyer or scope. Approved item 16 requires the affected recipient to disposition the correction. One source link and one short receipt per affected task are the added work.
 
 ### Unsupported routing
 
@@ -222,21 +222,21 @@ The 2 December Kiara decision governs correct linkage. Inbound Inquiry Handling 
 
 ### Policy recommendation
 
-- Inbound Inquiry Handling, proposed item 16. When a mistaken purchase link affects an accepted qualification, Kiara identifies the evidence and Rafael obtains a disposition from each affected downstream owner. Felix preserves the original receipts and records the corrected links. One communicator keeps each due promise.
+- Inbound Inquiry Handling, approved item 16. When a mistaken purchase link affects an accepted qualification, Kiara identifies the evidence and Rafael obtains a disposition from each affected downstream owner. Felix preserves the original receipts and records the corrected links. One communicator keeps each due promise.
 
 ### Decision, cost and risk
 
-Operating Founder to adopt, amend or decline item 16 and set its effective date. Simone owns the Sales procedure. Rafael owns case follow-through. Expected benefit is fewer decisions based on the wrong buyer or scope. Cost is one comparison and a receipt per affected recipient. Risk is reopening valid work or sharing one buyer’s evidence with another. Limit review to dependencies and permitted evidence. Rafael reviews time to corrected acceptance, rework and incorrect reopenings. He can correct intake instructions or refer recurring defects to Simone.
+Operating Founder approved item 16 on 4 December 2026. Effective date awaits Founder designation. Simone owns the Sales procedure. Rafael owns case follow-through. Expected benefit is fewer decisions based on the wrong buyer or scope. Cost is one comparison and a receipt per affected recipient. Risk is reopening valid work or sharing one buyer’s evidence with another. Limit review to dependencies and permitted evidence. Rafael reviews time to corrected acceptance, rework and incorrect reopenings. He can correct intake instructions or refer recurring defects to Simone.
 
 ### Charter disposition
 
-Retain Kiara v0.01 for role design. If adopted, index item 16 under the existing policy check and reconcile affected handoff instructions. The proposal requires a separate policy decision. No additional individual delegation is requested.
+Retain Kiara v0.01 for role design. The separate approval of item 16 is indexed under the existing policy check and shared handoff register. No additional individual delegation is requested.
 
 *Authority.* Sales v0.06 §§5–6, 11–13. Shared Handoff Register v0.48, “Kiara’s service qualification receipts”. Approved Inbound Inquiry Handling v0.02, current amendment to Multi-Property Sales Accounts and Coworker Review v0.01. Draft comparison dated 4 Dec 2026.
 
 *Page definitions.* S03 — Kiara J. Dawson, Opportunity Qualifier. CST — Central Standard Time under SiteSee’s business calendar.
 
-[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Policy amendment for decision](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Amendment_v0.03.docx) · [Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Approved policy amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Amendment_v0.03.docx) · [Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 
 ## Overall decision flow
 
