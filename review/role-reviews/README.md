@@ -6,7 +6,7 @@
 
 **Starting snapshots checked.** [Sales branch snapshot](https://github.com/SiteSeeAI/Employee-Charters/tree/cf7cca5e68a431ea45079ee30d821ee5013e6c54) · [Charter Register v0.49](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Charter_Register_v0.49.md) · [Shared Handoff Register v0.35](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Shared_Handoff_Register_v0.35.md) · [Changelog v0.83](https://github.com/SiteSeeAI/Employee-Charters/blob/909b1f7b1b40a381bed7644423c8f235151cb86d/Changelog_v0.83.md).
 
-Current filing · [Charter Register v0.56](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.56.md) · [Shared Handoff Register v0.41](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.41.md) · [Changelog v0.92](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.92.md).
+Current filing · [Charter Register v0.57](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.57.md) · [Shared Handoff Register v0.42](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.42.md) · [Changelog v0.93](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.93.md).
 
 ## Research, outreach and inbound response
 
@@ -24,7 +24,7 @@ All ten are covered by one Founder-approved shared charter v0.02 for role design
 | Review order | Representative and individual review | Direct manager |
 | --- | --- | --- |
 | 1 | Desmond Avery Clarke (S12) · **Founder Approved for role design, 3 December 2026** · [Completed four-pass review v0.00](S12_Desmond_Avery_Clarke_Four_Pass_Review_v0.00.md) · [Editable Word](SiteSee_Desmond_Avery_Clarke_S12_Four_Pass_Review_v0.00.docx) · [Draft policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.01.docx) | Graham Elliot Wexler |
-| 2 | Imani Rochelle Hayes (S17) · Shared role v0.02 approved. Individual confirmation pending. Four role and three policy passes complete, 3 December 2026. Qualification pending, access and activation unverified. [Review v0.00](S17_Imani_Rochelle_Hayes_Four_Pass_Review_v0.00.md) · [Editable Word](SiteSee_Imani_Rochelle_Hayes_S17_Four_Pass_Review_v0.00.docx) · [Draft amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Amendment_v0.02.docx) | Marisol Beatriz Ortega |
+| 2 | Imani Rochelle Hayes (S17) · Shared role v0.02 approved. Founder Approved for individual role design on 3 December 2026. Four role and three policy passes complete, 3 December 2026. Qualification pending, access and activation unverified. [Review v0.00](S17_Imani_Rochelle_Hayes_Four_Pass_Review_v0.00.md) · [Editable Word](SiteSee_Imani_Rochelle_Hayes_S17_Four_Pass_Review_v0.00.docx) · [Approved policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.02.docx) | Marisol Beatriz Ortega |
 | 3 | Saskia van der Meer (S13) | Graham Elliot Wexler |
 | 4 | Valentina Lucía Ríos (S14) | Graham Elliot Wexler |
 | 5 | Hugo Sebastian Almeida (S15) | Graham Elliot Wexler |
@@ -53,4 +53,4 @@ Nadia, Wesley, Tobias and Lucia have completed four-pass reviews. The Founder ap
 
 **Desmond Avery Clarke, 3 December 2026.** The Operating Founder approved Desmond’s role design under the shared representative charter v0.02 after his individual four-pass review. The six recommendations are filed for separate review in [Inbound Inquiry Handling, SAL-005 v0.01, Drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.01.docx). The [integrated test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7395892021) remains deferred. Imani followed Desmond in the Founder’s sequence.
 
-**Imani Rochelle Hayes, 3 December 2026.** Four role passes and three policy passes are complete. Her individual review and the proposed SAL-005 item 15 await separate Founder decisions. The Riverview integrated exercise remains in Sales issue #2. Saskia van der Meer follows Imani in the review sequence.
+**Imani Rochelle Hayes, 3 December 2026.** Four role passes and three policy passes are complete. On 3 December 2026 the Operating Founder approved Imani Rochelle Hayes’s individual application of the shared representative charter v0.02 and item 15 of Inbound Inquiry Handling (SAL-005 v0.02). The Riverview integrated exercise remains in Sales issue #2. Saskia van der Meer follows Imani in the review sequence.
