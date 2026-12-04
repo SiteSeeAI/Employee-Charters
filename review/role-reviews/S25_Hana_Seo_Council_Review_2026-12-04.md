@@ -1,5 +1,12 @@
 # Hana Seo · Council review before role-design approval
 
+**Final Founder disposition · 4 December 2026.** On 4 December 2026, the Operating Founder approved Hana Seo’s Employee Charter v0.01 for role design once the revisions were written into the charter. Cases 1–3 and their flowcharts in the reviewed Word and Markdown copies include the buyer’s two-order condition, Leena’s continuing ownership of the issued offer, and the source evidence for assent at mandate expiry. The condition is satisfied. Qualification is pending, personal access and live activation are unverified, and the full-team retest is deferred.
+
+[Approved Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Hana_Seo_S25_Employee_Charter_v0.01.docx) · [Approved Markdown charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S25_Employee_Charter_v0.01.md)
+
+### Review as submitted
+
+
 4 December 2026. The Operating Founder accepted the prior recommendation on the shared management-company duties and explicitly approved SAL-003 amendment v0.05. The policy took effect on the approval date and is incorporated into the full v0.06, §4. Hana’s revised charter v0.01 is Pending Founder Approval. Qualification, personal access and live activation require separate evidence. [Revised Word proof](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Hana_Seo_S25_Employee_Charter_v0.01.docx) · [Consolidated policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx) · [Approved amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Amendments-Incorporated/Approved/SiteSee_SAL-003_Outstanding_Offer_at_Partial_Reassignment_Amendment_v0.05.docx)
 
 ## 1. Who answers a buyer who replies to Leena’s original offer?

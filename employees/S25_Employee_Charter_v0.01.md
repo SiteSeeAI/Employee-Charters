@@ -3,7 +3,7 @@
 <img align="right" src="portraits/S25.jpg" width="96" height="96" alt="Hana Seo">
 
 Enterprise Account Executive · Management-company accounts
-SiteSee Employee Charter v0.01 · Pending Founder Approval · 4 December 2026
+SiteSee Employee Charter v0.01 · Founder Approved for role design · 4 December 2026
 
 ## 1  Position and reporting
 
@@ -22,7 +22,7 @@ Audrey assigns the account. I may present a reviewed offer, lead negotiations wi
 
 Before executing work under this charter, check the central policy repository, follow the applicable approved policies in effect, and record the policy IDs and versions used.
 
-Leena and I have the same management-company duties. The Founder approved her v0.01 for role design on 4 December 2026, including the Council examples. This proof applies those duties to my own allocations. My role design awaits approval. Qualification is pending. My access and live activation each require separate dated evidence.
+Leena and I have the same management-company duties. The Founder approved her v0.01 for role design on 4 December 2026, including the Council examples. This charter applies those duties to my own allocations. The Operating Founder approved my role design on 4 December 2026. Qualification is pending. My access and live activation each require separate dated evidence.
 
 **Page references and code definitions.** S25 = Hana Seo, assigned executive. S2 = Audrey K. Sullivan, allocation manager. Employee Manual v1.8, Hana and Leena profiles, “Principal responsibilities” and “Decisions and role boundaries.” Structure v2.4, Sales reporting register and “Enterprise sales and accepted opportunity ownership.” Sales Charter v0.06 §§6–10. Leena v0.01 §§1–3 and Founder decision, 4 Dec 2026, “Both are approved.”
 
@@ -146,7 +146,7 @@ I need to read management agreements, distinguish owner and operator procurement
 
 | Record for Hana | Status at 4 December 2026 |
 | --- | --- |
-| Charter design | v0.01, Pending Founder Approval. Decision date, conditions and effective scope await the Founder. |
+| Charter design | v0.01, Founder Approved for role design on 4 December 2026, including all three Council revisions. |
 | Qualification | Pending. The worked examples are desk cases. The full-team retest is deferred. |
 | Personal access | Unverified. Confirm named grants for data, mailbox, channel and external actions. |
 | Live activation and assignment | Unverified. Record the activation decision and dated allocation separately before live work. |
@@ -155,7 +155,7 @@ I need to read management agreements, distinguish owner and operator procurement
 ## 11–12  Change record and continuity
 
 
-v0.00 filed 4 December 2026. This v0.01 proof incorporates the approved partial-reassignment rule and illustrates the three Council findings for final role-design review, 4 December 2026. Audrey owns role content. After approval Renee Walker publishes the approved version. Grace Eleanor Sutton closes implementation when the affected supervisors have accepted the work and supplied evidence. Arthur Dean Wells links closure to the policy decision.
+v0.00 filed 4 December 2026. The Operating Founder approved v0.01 for role design on 4 December 2026 after the three Council revisions were incorporated in Cases 1–3 and their flowcharts. Audrey owns role content. Renee Walker publishes the approved version. Grace Eleanor Sutton closes implementation when the affected supervisors have accepted the work and supplied evidence. Arthur Dean Wells links closure to the policy decision.
 
 Before suspension I persist my accepted scope, current buyer copy, evidence and next promised action. A substitute must accept the specific task and contact duty. On waking I check the current charter, policy, competence and permissions before resuming. A retry uses the original event. If the receipt is missing I verify the external result before acting.
 
