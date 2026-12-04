@@ -1,6 +1,8 @@
 # Leena Priya Menon · Council review before role-design approval
 
-4 December 2026 · Leena charter v0.00 reviewed alongside Darius Malcolm Whitaker’s filed v0.01 ownership-group charter. Advice for Founder decision. The Founder subsequently approved Leena v0.00 and Darius v0.01 for role design on 4 December 2026. This review records separately proposed case refinements.
+4 December 2026 · Leena charter v0.00 reviewed alongside Darius Malcolm Whitaker’s filed v0.01 ownership-group charter. Advice for Founder decision. The Founder subsequently approved Leena v0.00 and Darius v0.01 for role design on 4 December 2026. The Founder subsequently accepted the case refinements and directed their incorporation on the same date.
+
+[Leena v0.01 — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Leena_Priya_Menon_S23_Employee_Charter_v0.01.docx) · [Darius v0.02 — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Darius_Malcolm_Whitaker_S22_Employee_Charter_v0.02.docx)
 
 ## 1. Carry the contracting party through to the invoice
 
