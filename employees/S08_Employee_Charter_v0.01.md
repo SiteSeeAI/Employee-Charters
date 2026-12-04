@@ -4,7 +4,7 @@
 
 Sales Record Administrator (S08) • Employee Charter v0.01
 
-Pending Founder Approval • 4 December 2026
+Founder Approved for role design • 4 December 2026
 
 ## Position and purpose
 
@@ -20,7 +20,7 @@ Qualification belongs to Rafael. Audrey K. Sullivan allocates enterprise work. M
 
 ## Status and ownership
 
-Rafael owns role content. The Operating Founder decides role design. Effective date awaits that decision. Qualification is pending. Personal access and live activation are separately unverified. Hospitality is the growth priority. Real Estate is the first implementation workflow.
+Rafael owns role content. The Operating Founder approved v0.01 for role design on 4 December 2026 in the Felix Kim charter thread, including both Council clarifications. Qualification is pending. Personal access and live activation are separately unverified. Hospitality is the growth priority. Real Estate is the first implementation workflow.
 
 **Authority and evidence.** Employee Manual v1.8, Felix Kim profile, “Decisions and role boundaries” and “Enterprise records” · Structure v2.4, Sales reporting register · Sales v0.06 §§1, 8–10, adoption recorded 2 December 2026 in Changelog v0.54 · Portfolio Master v0.03 §§1–3.
 
@@ -176,9 +176,9 @@ Recheck when a policy, buyer mandate, role grant, agreement version or workflow 
 
 ---
 
-# Council review • Two proposed clarifications
+# Council review • Two approved clarifications
 
-The Operating Founder adopted SAL-007 v0.00 on 4 December 2026 and accepted the earlier recommendations. The following clarifications are proposed for Felix’s role design. They reuse the existing decision owners and task records.
+The Operating Founder adopted SAL-007 v0.00 on 4 December 2026 and accepted the earlier recommendations. The Founder approved both clarifications for Felix’s role design on 4 December 2026. They reuse the existing decision owners and task records.
 
 ## A later signature can be a genuine amendment
 
@@ -192,7 +192,7 @@ In Case 2, if the disputed item reached the hotel, I attach the actual outbound 
 
 Cost and risk. Checking existing dispatch records avoids asking the hotel to explain a correction SiteSee can trace. An unresolved amount can delay a final answer. The communicator keeps the original promise, sends a supported status update in the authorized window and supplies the current direct link whenever action is requested. A correction task can be accepted internally while customer dispatch or required receipt is still outstanding. The communicator owns those final records.
 
-**Authority and evidence.** Sales v0.06 §§1–4, 11, 14, especially “Proposed event and retry check” · SAL-004 v0.02, “Release and record the result” · SAL-007 v0.00 §§1–3 · Standing Instructions v0.02, client action links · Shared Handoff Register v0.65, Accepted record and Dated promise. Proposed examples apply the existing authorities.
+**Authority and evidence.** Sales v0.06 §§1–4, 11, 14, especially “Proposed event and retry check” · SAL-004 v0.02, “Release and record the result” · SAL-007 v0.00 §§1–3 · Standing Instructions v0.02, client action links · Shared Handoff Register v0.65, Accepted record and Dated promise. Founder decision, 4 December 2026, Felix Kim charter thread.
 
 [Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
@@ -228,7 +228,7 @@ Mateo accepts the corrected Cedar Court packet with the work order, input versio
 
 ## If the annex is absent from the executed agreement
 
-I preserve the original and hold both dependent uses. I alert Monica and identify any invoice or assignment already created. Arjun repairs envelope evidence if the annex was incorporated and can be proved. If the deal requires a change to signed terms, Monica returns it to the commercial owner for review and fresh execution as required. Elise reconciles any issued invoice and Mateo reconciles scheduled or pending work. I record their separate dispositions. I resume only against Monica’s evidenced clearance and each affected owner’s reconciled status. Rebecca’s existing notice deadline stays visible while Monica and Governance establish its effect. Under the proposed Council clarification, if Elise already sent a bill, I trace what the hotel actually received and who owes its corrected update. Finance owns any adjustment. The communicator records actual dispatch and any proof due.
+I preserve the original and hold both dependent uses. I alert Monica and identify any invoice or assignment already created. Arjun repairs envelope evidence if the annex was incorporated and can be proved. If the deal requires a change to signed terms, Monica returns it to the commercial owner for review and fresh execution as required. Elise reconciles any issued invoice and Mateo reconciles scheduled or pending work. I record their separate dispositions. I resume only against Monica’s evidenced clearance and each affected owner’s reconciled status. Rebecca’s existing notice deadline stays visible while Monica and Governance establish its effect. Under the approved Council clarification, if Elise already sent a bill, I trace what the hotel actually received and who owes its corrected update. Finance owns any adjustment. The communicator records actual dispatch and any proof due.
 
 **Authority and evidence.** Sales v0.06 §§1–4, 11 · Shared Handoff Register v0.65, Executed return, Accepted record, Billing intake and Fulfillment intake · SAL-004 v0.02, “Release and record the result.” Illustrative walkthrough.
 
@@ -246,7 +246,7 @@ The fulfillment task reached Mateo’s queue Saturday at 09:00 CST. At 10:00 he 
 
 I open the signed notice clause while fulfillment is pending. Rebecca accepted the notice to the named buyer by the contract channel, due 20 April 2027 at 17:00 CST with receipt required. If the upcoming send window puts that deadline at risk, I alert Monica and Thomas immediately. Thomas brings the specific conflict through Victor to Maya. Rebecca verifies the authority and arranges dispatch with the authorized communicator. I link actual dispatch and the required receipt. If receipt is missing, Rebecca owns follow-up under the clause. Neither the replay nor fulfillment’s pending status postpones it.
 
-If Monica instead accepts a genuine later amendment, the proposed Council clarification links the two versions and sends only affected obligations for adjustment. If the repeated event carries conflicting signed contents, I preserve both versions and use the executed-source procedure in Case 2. Monica resolves the signed basis. Elise and Mateo reconcile affected actions before release. I keep the original deadline and executing owner visible throughout.
+If Monica instead accepts a genuine later amendment, the approved Council clarification links the two versions and sends only affected obligations for adjustment. If the repeated event carries conflicting signed contents, I preserve both versions and use the executed-source procedure in Case 2. Monica resolves the signed basis. Elise and Mateo reconcile affected actions before release. I keep the original deadline and executing owner visible throughout.
 
 **Authority and evidence.** Sales v0.06 §§3–4, 11 · Shared Handoff Register v0.65, Dated promise and Deposit confirmation · Architecture v1.6 §§4–5, 9, 11 · Founder dated-promise decision, 1 December 2026. Illustrative walkthrough.
 
@@ -364,7 +364,7 @@ flowchart TD
     q -->|"Hotel received affected item"| z
 ```
 
-Harbor House can proceed separately only where the contract permits and Finance confirms its deposit coverage. A joint scope waits. Under SAL-007 Felix obtains each affected owner’s disposition, including an accepted correction task if needed. The proposed hotel correction follows actual dispatch. Rebecca’s dated obligation stays open.
+Harbor House can proceed separately only where the contract permits and Finance confirms its deposit coverage. A joint scope waits. Under SAL-007 Felix obtains each affected owner’s disposition, including an accepted correction task if needed. The approved hotel correction follows actual dispatch. Rebecca’s dated obligation stays open.
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
@@ -408,7 +408,7 @@ flowchart TD
     s -->|"Obtain required proof"| x
 ```
 
-An acknowledgment alone leaves fulfillment open. For the proposed amendment route, Elise reviews only the affected billing, Mateo the affected work, and Rebecca any changed notice. Finance reconciles an uncertain invoice before any retry. If delivery proof is missing, Rebecca follows the signed clause and retains responsibility.
+An acknowledgment alone leaves fulfillment open. For the approved amendment route, Elise reviews only the affected billing, Mateo the affected work, and Rebecca any changed notice. Finance reconciles an uncertain invoice before any retry. If delivery proof is missing, Rebecca follows the signed clause and retains responsibility.
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
