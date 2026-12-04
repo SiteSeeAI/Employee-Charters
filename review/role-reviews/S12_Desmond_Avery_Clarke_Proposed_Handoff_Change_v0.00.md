@@ -4,6 +4,8 @@
 
 Desmond Avery Clarke, Team Alpha · Individual four-pass review v0.00 · 3 December 2026
 
+**Current filing, 3 December 2026.** The Founder approved Desmond’s charter for role design. This proposal is item 9 of [Inbound Inquiry Handling, SAL-005 v0.01, Drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.01.docx). The policy decision is pending.
+
 ## Decision requested
 
 Approve, amend or decline one addition to the Enterprise allocation handoff. The Operating Founder owns the decision. Graham Elliot Wexler sends it through Simone Carter and Maya Bennett. The decision date, disposition and any conditions are open. Simone coordinates the affected Sales roles if adopted.

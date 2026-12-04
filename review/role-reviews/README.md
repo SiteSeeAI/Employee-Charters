@@ -6,7 +6,7 @@
 
 **Starting snapshots checked.** [Sales branch snapshot](https://github.com/SiteSeeAI/Employee-Charters/tree/cf7cca5e68a431ea45079ee30d821ee5013e6c54) · [Charter Register v0.49](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Charter_Register_v0.49.md) · [Shared Handoff Register v0.35](https://github.com/SiteSeeAI/Employee-Charters/blob/c37034cdb5429c3cd27a0e303734dd10c81f74e2/SiteSee_Shared_Handoff_Register_v0.35.md) · [Changelog v0.83](https://github.com/SiteSeeAI/Employee-Charters/blob/909b1f7b1b40a381bed7644423c8f235151cb86d/Changelog_v0.83.md).
 
-Current filing · [Charter Register v0.54](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.54.md) · [Shared Handoff Register v0.40](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.40.md) · [Changelog v0.89](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.89.md).
+Current filing · [Charter Register v0.55](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.55.md) · [Shared Handoff Register v0.40](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.40.md) · [Changelog v0.90](https://github.com/SiteSeeAI/Employee-Charters/blob/changelog/Changelog_v0.90.md).
 
 ## Research, outreach and inbound response
 
@@ -23,7 +23,7 @@ All ten are covered by one Founder-approved shared charter v0.02 for role design
 
 | Review order | Representative and individual review | Direct manager |
 | --- | --- | --- |
-| 1 | Desmond Avery Clarke (S12) · [Completed four-pass review v0.00](S12_Desmond_Avery_Clarke_Four_Pass_Review_v0.00.md) · [Editable Word](SiteSee_Desmond_Avery_Clarke_S12_Four_Pass_Review_v0.00.docx) · [Proposed handoff wording](S12_Desmond_Avery_Clarke_Proposed_Handoff_Change_v0.00.md) | Graham Elliot Wexler |
+| 1 | Desmond Avery Clarke (S12) · **Founder Approved for role design, 3 December 2026** · [Completed four-pass review v0.00](S12_Desmond_Avery_Clarke_Four_Pass_Review_v0.00.md) · [Editable Word](SiteSee_Desmond_Avery_Clarke_S12_Four_Pass_Review_v0.00.docx) · [Draft policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.01.docx) | Graham Elliot Wexler |
 | 2 | Imani Rochelle Hayes (S17) | Marisol Beatriz Ortega |
 | 3 | Saskia van der Meer (S13) | Graham Elliot Wexler |
 | 4 | Valentina Lucía Ríos (S14) | Graham Elliot Wexler |
@@ -51,4 +51,4 @@ Qualification, access and activation have separate records. Proposed changes in 
 
 Nadia, Wesley, Tobias and Lucia have completed four-pass reviews. The Founder approved all three Tobias recommendations on 3 December 2026. The Founder subsequently approved his complete v0.01 charter for role design on the same date. The [concurrent-dispatch test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) stays with the deferred full-team retest. The Founder approved Lucia’s v0.01 role design and pre-approved all eight provisions for the separate policy letter on 3 December 2026.
 
-**Desmond Avery Clarke, 3 December 2026.** Completed all four individual review passes against the approved shared representative charter v0.02. Desmond’s review records one proposed change to the enterprise promise handoff pending a Founder decision. The timing of the hotel send and enterprise acceptance is recorded for the deferred [full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2). This follows Lucia’s completed four-pass review. Imani Rochelle Hayes is the next outbound representative in the Founder’s sequence.
+**Desmond Avery Clarke, 3 December 2026.** The Operating Founder approved Desmond’s role design under the shared representative charter v0.02 after his individual four-pass review. The six recommendations are filed for separate review in [Inbound Inquiry Handling, SAL-005 v0.01, Drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.01.docx). The [integrated test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7395892021) remains deferred. Imani Rochelle Hayes is the next outbound representative in the Founder’s sequence.
