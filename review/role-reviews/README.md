@@ -2,11 +2,17 @@
 
 3 December 2026 · Founder’s review order · 31 roles
 
+## Simone Carter • Territory policy adopted; executive role decision pending
+
+4 December 2026. The Founder approved SAL-002 v0.05 §3. The Founder sets each representative’s exact active-property count and primary service mix; Graham or Marisol accepts and verifies the dated allocation. Simone’s charter v0.00 remains Pending Founder Approval. The Council proposed three clarifications covering a forecast already used by Maya, expired evidence when a concession decision returns, and Maya’s coverage route during Simone’s absence.
+
+[Approved territory policy — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.05.docx) · [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/CSO_Simone_Carter_Preapproval_Council_Review_2026-12-04.md)
+
 ## Simone Carter • Executive charter v0.00
 
 4 December 2026. Pending Founder Approval for role design. The Chief Sales Officer reports to Maya Bennett and supervises Rafael Cole, Graham Elliot Wexler, Marisol Beatriz Ortega, Audrey K. Sullivan and Monica Elise Hartwell. All 31 Sales positions now have written coverage, including ten representatives under the shared v0.02 charter. Qualification is pending. Personal access and live activation require separate evidence.
 
-[Charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Simone_Carter_CSO_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/CSO_Employee_Charter_v0.00.md) · [Review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Simone_Carter_CSO_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/CSO_Simone_Carter_Seven_Pass_Review_v0.00.md) · [Proposed territory amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-002_Sales_Territory_Assignment_v0.05.docx) · [Deferred full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+[Charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Simone_Carter_CSO_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/CSO_Employee_Charter_v0.00.md) · [Review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Simone_Carter_CSO_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/CSO_Simone_Carter_Seven_Pass_Review_v0.00.md) · [Territory amendment as submitted](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/cb553109a9f47af5f0a0288b0dc10e8c23d90424/SiteSee_SAL-002_Sales_Territory_Assignment_v0.05.docx) · [Deferred full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 
 ## Monica Elise Hartwell • Founder Approved for role design
 
