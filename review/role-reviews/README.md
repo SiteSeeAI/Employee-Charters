@@ -1,5 +1,13 @@
 # Sales charter verification and four-pass reviews
 
+## Sales operating decision of 5 December 2026
+
+The Operating Founder approved the corrections following the 31-position Sales exercise. Sales v0.10 governs the four handoffs and recovery of overdue ordinary email. Read the indexed role editions with that dated instruction. The v0.09 signing directions continue under the separate 4 December decision. The simulation does not confer employee qualification, personal access or live activation. The full-team retest remains deferred.
+
+[Editable Word dossier v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.03.docx) · [Sales Department v0.10](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.10.md) · [Department charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.10.docx) · [Reconciliation v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.03.md) · [Scored recovery exercise](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-05/approved-recovery/README.md)
+
+Nadia and Wesley use the same sourced research version as Kiara. Marisol tracks each incumbent. Hugo and Graham track qualification and commercial review separately. Gabriel and Audrey verify the signed-notice executor. The ordinary-closure rule applies across Sales. The 31 individual design review records retain their distinct approval scopes.
+
 3 December 2026 · Founder’s review order · 31 roles
 
 
@@ -11,7 +19,7 @@ Record the agreement and version, signer, notice or reminder due time, dispatch 
 
 [Standing Instructions v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md) · [Arjun v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.04.docx) · [Editable dossier v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.02.docx)
 
-## Current Sales dossier v0.02 · 4 December 2026
+## Prior Sales dossier v0.02 · 4 December 2026
 
 4 December 2026. All 31 positions have approved role-design coverage. Twenty-five have individual approval evidence. Six outbound representatives rely on the approved shared design and have no separately filed individual review. The ten representatives share one charter and four have named reviews on file. Rafael Cole, Anika Shah, Arjun Mehta and Tomasz Aleksander Zielinski now have explicit complete-design approval. Qualification, access and live activation are tracked separately for all 31.
 
@@ -199,5 +207,3 @@ Nadia, Wesley, Tobias and Lucia have completed four-pass reviews. The Founder ap
 4 December 2026. Employee Charter v0.00 is Pending Founder Approval for role design. Arjun reports to Monica Elise Hartwell (S3) and has no direct reports. Monica’s acceptance of the exact signed version closes his executed return. Felix Kim (S08) follows in the drafting order. Qualification is pending. Access and live activation are unverified. The integrated test is deferred.
 
 [Charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S11_Employee_Charter_v0.00.md) · [Seven-pass review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Arjun_Mehta_S11_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S11_Arjun_Mehta_Seven_Pass_Review_v0.00.md) · [Proposed reminder policy — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-006_Signature_Envelope_Reminders_v0.00.docx)
-
-
