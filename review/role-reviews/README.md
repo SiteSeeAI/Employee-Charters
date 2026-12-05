@@ -3,5 +3,6 @@
 | Role | Current charter | Editable Word | Approval scope |
 | --- | --- | --- | --- |
 | F05 · Hannah Louise Bell | [v0.01](../../employees/F05_Employee_Charter_v0.01.md) | [Word](../SiteSee_Hannah_Louise_Bell_F05_Employee_Charter_v0.01.docx) | Founder Approved for Role Design, 5 December 2026 |
+| F03 · Elise Warren | [v0.00](../../employees/F03_Employee_Charter_v0.00.md) | [Word](../SiteSee_Elise_Warren_F03_Employee_Charter_v0.00.docx) | Pending Founder Approval for role design, submitted 5 December 2026. [Council review](../SiteSee_Elise_Warren_F03_Council_Review_v0.00.md). |
 
 The publishing owner updates this register when a Finance employee charter is filed. Keep approval, qualification, access and live activation as separate records. [Department review tracker](../README.md) · [Archive inventory](https://github.com/SiteSeeAI/Employee-Charters/blob/finance-Archived/file-register.tsv)
