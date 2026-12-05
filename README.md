@@ -170,3 +170,14 @@ The [active Sales branch](https://github.com/SiteSeeAI/Employee-Charters/tree/sa
 | review/SiteSee_Leena_Priya_Menon_S23_Employee_Charter_v0.00.docx | [Open](revisions/dbb830b83760/review/SiteSee_Leena_Priya_Menon_S23_Employee_Charter_v0.00.docx) | [Source](https://github.com/SiteSeeAI/Employee-Charters/blob/dbb830b837603ecd8ac0ff52e92cc02aa8389668/review/SiteSee_Leena_Priya_Menon_S23_Employee_Charter_v0.00.docx) |
 | 00_Sales_Charter_v0.06.md | [Open](revisions/dd0db87fdfff/00_Sales_Charter_v0.06.md) | [Source](https://github.com/SiteSeeAI/Employee-Charters/blob/dd0db87fdfff7c0f5781411539673a59bbb94ea9/00_Sales_Charter_v0.06.md) |
 | review/SiteSee_Sales_Department_Charter_v0.06.docx | [Open](revisions/dd0db87fdfff/review/SiteSee_Sales_Department_Charter_v0.06.docx) | [Source](https://github.com/SiteSeeAI/Employee-Charters/blob/dd0db87fdfff7c0f5781411539673a59bbb94ea9/review/SiteSee_Sales_Department_Charter_v0.06.docx) |
+
+## Reading copies before archive links were updated
+
+These six files preserve the original citations in the current charter and dossier reading copies. Only the destinations of historical links changed on the active branch.
+
+- [employees/S08_Employee_Charter_v0.03.md](revisions/c5b453b6e4d3/employees/S08_Employee_Charter_v0.03.md)
+- [employees/S10_Employee_Charter_v0.01.md](revisions/c5b453b6e4d3/employees/S10_Employee_Charter_v0.01.md)
+- [employees/S11_Employee_Charter_v0.04.md](revisions/c5b453b6e4d3/employees/S11_Employee_Charter_v0.04.md)
+- [employees/S1_Employee_Charter_v0.02.md](revisions/c5b453b6e4d3/employees/S1_Employee_Charter_v0.02.md)
+- [employees/S3_Employee_Charter_v0.02.md](revisions/c5b453b6e4d3/employees/S3_Employee_Charter_v0.02.md)
+- [review/Sales_Dossier_Reconciliation_v0.04.md](revisions/c5b453b6e4d3/review/Sales_Dossier_Reconciliation_v0.04.md)
