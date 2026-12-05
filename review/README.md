@@ -8,6 +8,12 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Audrey K. Sullivan (S2) — commercial and enterprise sales management
+
+4 December 2026. Employee Charter v0.00 and seven-pass review v0.00 are Pending Founder Approval for role design. Audrey reports to Simone Carter and supervises seven employees. The draft traces accepted allocations, version-specific proposal completeness, Founder-reserved concessions, ordinary renewal coverage and independent notice performance. Qualification is pending. Personal access and live activation are unverified. The separate coverage letter transcribes the Founder’s 4 December decision for written approval. The team retest is deferred.
+
+[Charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Audrey_K_Sullivan_S2_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S2_Employee_Charter_v0.00.md) · [Review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Audrey_K_Sullivan_S2_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S2_Audrey_K_Sullivan_Seven_Pass_Review_v0.00.md) · [Coverage letter — draft Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-008_Existing_Account_Assignment_and_Renewal_Coverage_v0.00.docx) · [Deferred team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7429527947)
+
 ## Rafael Cole (S1) — revised proof
 
 4 December 2026. The Operating Founder accepted the four Council revisions. Rafael Cole’s revised v0.01 proof is Pending Founder Approval for role design. It corrects the Harbor House platform branch, adds photography requalification, specifies how Simone verifies temporary qualification-decision coverage, and protects issued group offers at intake. Qualification, access and live activation require separate evidence.
