@@ -1,0 +1,60 @@
+# SiteSee charter repository guide
+
+Version **v0.36**
+
+The [Stage 1 charter register](SiteSee_Charter_Register_v0.20.md) maps the 100 roles to their home units and supervisors and records the current parent-charter status. The Founder approved Governance and Risk v0.03 as the parent for all six of its employee charters on 30 November 2026. The Founder confirmed Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. [Download the Word register](review/SiteSee_Charter_Register_v0.20.docx).
+
+The [Stage 2 web workflow pilot](SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.md) traces a hotel inquiry form through routine release and business rejection. The Founder reserved each routine web-code authorization through Maya pending written delegation. The Founder approved the four shared-outline revisions and their applicability instruction. Both Stage 2 decisions are recorded. The Operating Founder adopted the complete Team Charter Blueprint v0.12 on 30 November 2026 as the shared drafting standard for all SiteSee departments. [Download the editable pilot](review/SiteSee_Stage_2_Web_Workflow_Pilot_v0.02.docx).
+
+Use the branch for the employee’s home department. Record work for other departments as handoffs or shared assignments within the same employee charter. Corporate Leadership holds the CEO overview and portfolio.
+
+| Home branch | First document |
+| --- | --- |
+| Corporate Leadership | [00_Corporate_Leadership_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/corporate-leadership/00_Corporate_Leadership_Charter_v0.00.md) |
+| Marketing | [00_Marketing_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/marketing/00_Marketing_Charter_v0.00.md) |
+| Sales | [00_Sales_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.00.md) |
+| Finance | [00_Finance_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/00_Finance_Charter_v0.00.md) |
+| Operations | [00_Operations_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/00_Operations_Charter_v0.00.md) |
+| Product | [00_Product_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) |
+| Technology | [00_Technology_Charter_v0.00.md](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) |
+| Governance and Risk | [00_Governance_and_Risk_Charter_v0.03.md](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) |
+
+The [shared handoff register](SiteSee_Shared_Handoff_Register_v0.05.md) indexes the Governance review transfers against the approved parent and Thomas’s approved role design, with Victor’s v0.01 role design approved by the Operating Founder on 1 December 2026. The register also carries the Founder’s 1 December 2026 instruction to assign each dated contractual promise to a named owner in the existing task. It specifies the immediate escalation route for notices due before the next permitted dispatch. Record counterpart acceptance against the exact task and version.
+
+## Project Sources for charter drafting and review
+
+Use the project sources together. Consult Maya Bennett’s CEO Charter v1.1 for executive authority questions and verify the applicable adoption record. Cite each by its published version and relevant section when drafting or revising a charter.
+
+| Source | Use |
+| --- | --- |
+| [SiteSee Charter Program Blueprint v0.13](SiteSee_Charter_Program_Blueprint_v0.13.md) · [Word copy](review/SiteSee_Charter_Program_Blueprint_v0.13.docx) | Map charter scope and approval. Apply the company-wide 12-hour reply and handoff rule and the next-business-morning prospect and client sending rule. |
+| [SiteSee Team Charter Blueprint v0.12](SiteSee_Team_Charter_Blueprint_v0.12.md) · [Word copy](review/SiteSee_Team_Charter_Blueprint_v0.12.docx) | Draft each department charter using the common outline. Check decision limits, handoff acceptance, exception handling and employee charter boundaries. |
+| SiteSee Corporate Manager and Specialist Structure v2.4 | Verify reporting lines and named handoff routes. |
+| SiteSee Employee Manual v1.8 | Verify role IDs and individual responsibilities. |
+| SiteSee AI First Company System Architecture v1.6 | Trace operational events, records, acceptance and escalation. |
+| SiteSee AI Employee Portfolio Charter Master Template v0.03 | Structure individual portfolios within the approved department scope. |
+
+## Word copies for Founder review
+
+Provide an editable Word (.docx) download with every department and individual employee charter submitted for Founder review. Match the charter text, version and approval status to the Markdown source. Save the Word copy under `review/` on its home branch and include a direct download in the handoff to the Founder.
+
+**Standing Founder direction, 30 November 2026.** In every new or revised charter, explain case, evidence, build, account, workflow and decision labels in the footer of each page where they appear. Give the reader the specific item or event behind the label and the question it helps the named owner decide. Repeat the explanation when a label recurs on another page. Carry the same explanations beside the corresponding section in Markdown. Check their placement in the paginated Word copy and in a compiled dossier.
+
+## Decision flowcharts for team and employee charters
+
+The Founder requires decision flowcharts for every position and every team charter. Put them on dedicated pages at the end of the individual charter. Start with the overall decision process and its handoffs. Then illustrate each worked case in the order it appears in that charter. Use the same titles or case numbers so a reader can find the corresponding narrative.
+
+Connect actions and decision points with arrows. Label each branch with the condition or observed result that selects it. Name who decides, who acts next, and where a returned item, correction or escalation re-enters the process. Use everyday wording and repeat the applicable reference explanations in each page footer. Keep the diagrams consistent with the approved authority and the worked examples. Include matching diagrams in the Markdown copy.
+
+## Department dossier
+
+When the department charter and every employee charter for its home roster are complete, provide one downloadable, editable Word dossier. Place a contents page first, followed by the full department charter and the full charter for each employee. Identify each employee by name and role ID and retain the version and approval status of each included charter. Check the contents against the charter register so every role in the department appears once. Save the dossier under `review/` on the department branch and give the Founder one download link. Continue providing the individual Word review copies during drafting. When assembling the dossier, retain the decision and case pages immediately after their own team or employee charter. Apply the rule to previously completed charters as well. Check each roster entry, case order, chart legibility and same-page footer in the compiled Word document before delivery.
+
+## File order and revision history
+
+Keep the department charter at the root with the prefix `00_`. Place subsequent employee charters under `employees/` on that branch. For example, the first Sales employee charter for role S05 would use `employees/S05_Employee_Charter_v0.00.md`. Create an employee charter after its parent charter is approved.
+
+Start every new document at `v0.00` in its filename and text. Increment the hundredths for successive drafts, such as `v0.01` and `v0.02`. Rename the current file and update references when revising it. Git preserves prior versions. Record the approval state explicitly. A version increment alone conveys no approval.
+
+Record revisions on the [changelog branch](https://github.com/SiteSeeAI/Employee-Charters/tree/changelog) with the document, branch, previous and new versions, reason, status and commit link. Keep governing source citations at their published version numbers.
+

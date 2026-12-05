@@ -1,0 +1,198 @@
+# SiteSee Charter Register v0.16
+
+Stage 1 · Company-wide map · 1 December 2026
+
+## Coverage and approval record
+
+The register covers Corporate Leadership and seven departments. Each of the 100 role IDs has one home and one direct supervisor. All 99 reporting paths beneath Maya Bennett reach her CEO role. Maya reports to the Operating Founder, who sits outside the 100. The structure records 8 executives, 18 managers and 74 specialists.
+
+| Home unit and current charter | Accountable executive | Roles | Department or corporate overview status |
+| --- | --- | ---: | --- |
+| [Corporate leadership](https://github.com/SiteSeeAI/Employee-Charters/blob/corporate-leadership/00_Corporate_Leadership_Charter_v0.00.md) | Maya Bennett (CEO) | 1 | v0.00. Initial working draft. |
+| [Marketing](https://github.com/SiteSeeAI/Employee-Charters/blob/marketing/00_Marketing_Charter_v0.00.md) | Julian Torres (CMO) | 13 | v0.00. Initial working draft. |
+| [Sales](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.00.md) | Simone Carter (CSO) | 31 | v0.00. Initial working draft. |
+| [Finance](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/00_Finance_Charter_v0.00.md) | Daniel Park (CFO) | 11 | v0.00. Initial working draft. |
+| [Operations](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/00_Operations_Charter_v0.00.md) | Elena Brooks (COO) | 17 | v0.00. Initial working draft. |
+| [Product](https://github.com/SiteSeeAI/Employee-Charters/blob/product/00_Product_Charter_v0.00.md) | Adrian Patel (CPO) | 6 | v0.00. Initial working draft. |
+| [Technology](https://github.com/SiteSeeAI/Employee-Charters/blob/technology/00_Technology_Charter_v0.00.md) | Leah Morgan (CTO) | 15 | v0.00. Initial working draft. |
+| [Governance and Risk](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/00_Governance_and_Risk_Charter_v0.03.md) | Victor Chen (CGR) | 6 | v0.03 approved on 30 November 2026 as the parent for CGR, G1, G01, G02, G03 and G04. F1–F6 accepted. |
+
+**Existing employee approval.** On 30 November 2026 the Operating Founder confirmed that Maya Bennett’s Chief Executive Officer Charter v1.1, dated 13 November 2026, is approved and remains in effect until the Founder approves a superseding revision. This confirmation resolves the earlier “Draft for Founder review” label in the supplied copy. Future revision needs will be recorded as they arise.
+
+**Individual charter submitted.** Victor Chen (CGR), Chief Governance and Risk Officer. v0.00 · Draft for Founder review, submitted 30 November 2026. Home and accountable owner are Governance and Risk and Victor Chen. Maya Bennett (CEO) is the executive reviewer. The draft derives from approved parent v0.03 and F1–F6. Individual approval, qualification and activation await their respective records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/CGR_Employee_Charter_v0.00.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Victor_Chen_CGR_Employee_Charter_v0.00.docx).
+
+**Individual charter approved.** Cora Nakamura (G04), Counsel Coordination Specialist. v0.02 · Approved by the Operating Founder on 30 November 2026. Governance and Risk is the home department. Thomas Adrian Blake (G1) owns role content and reviews the work. Victor Chen (CGR) is the accountable executive. The charter applies approved parent v0.03, C4–C5 and F4. The counsel-facing copy and the hold on a queued send when a newer agreement arrives are explicit. Reference footnotes define the labels in both hotel examples. The decision covers the full G04 charter. Qualification sign-off and live counsel communication require separate authority. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G04_Employee_Charter_v0.02.md) · [Word review copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Cora_Nakamura_G04_Employee_Charter_v0.02.docx).
+
+**Individual charter approved.** Michael S. Abbott (G01), Contract Review Specialist. The Founder approved v0.01 for role design on 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews Michael’s findings. Victor Chen (CGR) is the accountable executive. The approved revision records Victor’s assessment before C6 and quotes the corrected vendor clause used in the O1-V retest. Qualification and activation require separate decisions. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G01_Employee_Charter_v0.01.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Michael_S_Abbott_G01_Employee_Charter_v0.01.docx).
+
+**Individual charter approved.** Leila Mansour (G02), Compliance Evidence Analyst. The Operating Founder approved v0.01 for role design on 30 November 2026. Thomas Adrian Blake (G1) owns role content and reviews Leila’s findings. Victor Chen (CGR) is the accountable executive. Both worked cases name the evidence, the decision Thomas faces and the next owner. The editable charter explains case labels in the footer of each page where they appear. The Founder directed the addition of decision flowcharts. Illustrated edition v0.02 places the overall process and handoffs first, followed by the access-claim and changed-recipient cases. Qualification and activation require separate decisions. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G02_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Leila_Mansour_G02_Employee_Charter_v0.02.docx).
+
+**Individual charter approved.** Arthur Dean Wells (G03), Policy and Risk Registrar. On 1 December 2026 the Operating Founder approved v0.02 for role design under the Governance and Risk Department Charter v0.03. Thomas Adrian Blake (G1) owns role content and reviews the entries. Victor Chen (CGR) is the accountable executive. The effective date, qualification, access and live activation require separate records. [Employee charter](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/employees/G03_Employee_Charter_v0.02.md) · [Editable Word copy](https://github.com/SiteSeeAI/Employee-Charters/blob/governance-and-risk/review/SiteSee_Arthur_Dean_Wells_G03_Employee_Charter_v0.02.docx).
+
+## Dependencies and open boundaries
+
+| Home unit | What to resolve or verify in the next stages |
+| --- | --- |
+| Corporate leadership | Use Maya’s approved CEO charter v1.1 when reconciling the corporate overview and its Founder-reserved decisions. |
+| Marketing | Marketing owns the web request and content publication. Agree with Technology on deferred requests, capacity and revised scope. |
+| Sales | Verify commercial limits and the two accepted transfers from the executed agreement into Finance billing and Operations fulfillment. |
+| Finance | Define the billing packet that Finance accepts from Sales and who returns incomplete evidence for correction. |
+| Operations | Set acceptance evidence for fulfillment and release. Carry the Governance upkeep and closure decisions into the Operations charter. |
+| Product | Specify business acceptance, ownership of returned defects and retest evidence for the shared web workflow. |
+| Technology | Identify who accepts technical delivery and who may release or grant access. Keep technical testing separate from Product’s business acceptance. |
+| Governance and Risk | Founder accepted F1–F6. Use approved parent v0.03 for all six employee charters. Carry the corresponding responsibilities into receiving charters. Record the named signer, approved fallbacks and counsel mandate before use. |
+
+## Role and supervisor register
+
+Each role inherits the home unit and parent-charter status above its table. The supervisor column uses the source IDs exactly. Shared work across departments does not change the reporting line.
+
+### Corporate leadership
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CEO | Maya Bennett | Chief Executive Officer | Operating Founder |
+
+### Marketing
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CMO | Julian Torres | Chief Marketing Officer | Maya Bennett (CEO) |
+| M1 | Clara Whitfield | Brand and creative manager | Julian Torres (CMO) |
+| M2 | Marcus J. Reed | Channel and communications manager | Julian Torres (CMO) |
+| M3 | Nina Elise Navarro | Demand performance manager | Julian Torres (CMO) |
+| M01 | Isabel Moore | Message writer | Clara Whitfield (M1) |
+| M02 | Jonah Lee | Visual designer | Clara Whitfield (M1) |
+| M03 | Tessa R. Monroe | Portrait producer | Clara Whitfield (M1) |
+| M04 | Connor Bennett | LinkedIn publisher | Marcus J. Reed (M2) |
+| M05 | Amara King | Website content publisher | Marcus J. Reed (M2) |
+| M06 | Peter Lang | Media relations coordinator | Marcus J. Reed (M2) |
+| M07 | Sofia Camille Reyes | Campaign operator | Nina Elise Navarro (M3) |
+| M08 | Lucas Grant | Marketing analyst | Nina Elise Navarro (M3) |
+| M09 | Celia Maren Duarte | Web experience designer | Clara Whitfield (M1) |
+
+### Sales
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CSO | Simone Carter | Chief Sales Officer | Maya Bennett (CEO) |
+| S1 | Rafael Cole | Acquisition manager | Simone Carter (CSO) |
+| S2 | Audrey K. Sullivan | Commercial and enterprise sales manager | Simone Carter (CSO) |
+| S3 | Monica Elise Hartwell | Contract administration manager | Simone Carter (CSO) |
+| SM04 | Graham Elliot Wexler | Outbound sales manager | Simone Carter (CSO) |
+| SM05 | Marisol Beatriz Ortega | Outbound sales manager | Simone Carter (CSO) |
+| S01 | Nadia Farouk | Account researcher | Rafael Cole (S1) |
+| S02 | Wesley Price | Prospect outreach specialist | Rafael Cole (S1) |
+| S03 | Kiara J. Dawson | Opportunity qualifier | Rafael Cole (S1) |
+| S04 | Martin Hale | Discovery specialist | Rafael Cole (S1) |
+| S05 | Anika Shah | Proposal specialist | Audrey K. Sullivan (S2) |
+| S06 | Gabriel Ross | Commercial negotiator | Audrey K. Sullivan (S2) |
+| S07 | Rebecca Lynn Foster | Renewal and expansion specialist | Audrey K. Sullivan (S2) |
+| S08 | Felix Kim | Sales record administrator | Rafael Cole (S1) |
+| S09 | Lucia Marisol Vega | Inbound sales response specialist | Rafael Cole (S1) |
+| S10 | Tobias Reed Caldwell | Outbound Sales Development Specialist | Rafael Cole (S1) |
+| S11 | Arjun Mehta | Signature coordination specialist | Monica Elise Hartwell (S3) |
+| S12 | Desmond Avery Clarke | Outbound sales representative | Graham Elliot Wexler (SM04) |
+| S13 | Saskia van der Meer | Outbound sales representative | Graham Elliot Wexler (SM04) |
+| S14 | Valentina Lucía Ríos | Outbound sales representative | Graham Elliot Wexler (SM04) |
+| S15 | Hugo Sebastian Almeida | Outbound sales representative | Graham Elliot Wexler (SM04) |
+| S16 | Keiko Tanaka | Outbound sales representative | Graham Elliot Wexler (SM04) |
+| S17 | Imani Rochelle Hayes | Outbound sales representative | Marisol Beatriz Ortega (SM05) |
+| S18 | Luca Matteo Moretti | Outbound sales representative | Marisol Beatriz Ortega (SM05) |
+| S19 | Alejandro Esteban Cruz | Outbound sales representative | Marisol Beatriz Ortega (SM05) |
+| S20 | Freya Ingrid Solberg | Outbound sales representative | Marisol Beatriz Ortega (SM05) |
+| S21 | Amina Zahra Hassan | Outbound sales representative | Marisol Beatriz Ortega (SM05) |
+| S22 | Darius Malcolm Whitaker | Enterprise account executive | Audrey K. Sullivan (S2) |
+| S23 | Leena Priya Menon | Enterprise account executive | Audrey K. Sullivan (S2) |
+| S24 | Tomasz Aleksander Zielinski | Enterprise account executive | Audrey K. Sullivan (S2) |
+| S25 | Hana Seo | Enterprise account executive | Audrey K. Sullivan (S2) |
+
+### Finance
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CFO | Daniel Park | Chief Financial Officer | Maya Bennett (CEO) |
+| F1 | Helen Marshall | Accounting and revenue manager | Daniel Park (CFO) |
+| F2 | Owen T. Fischer | Financial planning and payments manager | Daniel Park (CFO) |
+| F01 | Irene Castillo | Ledger specialist | Helen Marshall (F1) |
+| F02 | Samuel R. Turner | Reconciliation specialist | Helen Marshall (F1) |
+| F03 | Elise Warren | Billing specialist | Helen Marshall (F1) |
+| F04 | Anthony Mercer | Collections specialist | Helen Marshall (F1) |
+| F05 | Hannah Louise Bell | Pricing and cash analyst | Owen T. Fischer (F2) |
+| F06 | David Okafor | Payable and refund validator | Owen T. Fischer (F2) |
+| F07 | Lydia Tran | Transaction processor | Owen T. Fischer (F2) |
+| F08 | Miles Atkinson | Financial reporting analyst | Owen T. Fischer (F2) |
+
+### Operations
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| COO | Elena Brooks | Chief Operating Officer | Maya Bennett (CEO) |
+| O1 | Mateo Alvarez | Vendor and service delivery manager | Elena Brooks (COO) |
+| O2 | Priya N. Desai | Production and quality manager | Elena Brooks (COO) |
+| O3 | Grace Eleanor Sutton | Personnel and workflow manager | Elena Brooks (COO) |
+| O01 | Camille Laurent | Vendor sourcing specialist | Mateo Alvarez (O1) |
+| O02 | Aaron M. Hughes | Scheduling specialist | Mateo Alvarez (O1) |
+| O03 | Beatrice James | Field coordination specialist | Mateo Alvarez (O1) |
+| O04 | Malcolm Reid | Capture inspection specialist | Priya N. Desai (O2) |
+| O05 | Vivian Cho | Photo production specialist | Priya N. Desai (O2) |
+| O06 | Devin Alexander Scott | Video production specialist | Priya N. Desai (O2) |
+| O07 | Farah Rahman | Experience configuration specialist | Priya N. Desai (O2) |
+| O08 | Nathan Cross | Deliverable packaging specialist | Priya N. Desai (O2) |
+| O09 | Judith Mae Collins | Final delivery inspector | Priya N. Desai (O2) |
+| O10 | Oliver Santos | Customer service specialist | Mateo Alvarez (O1) |
+| O11 | Renee Walker | Role and task registrar | Grace Eleanor Sutton (O3) |
+| O12 | Isaac D. Fleming | Training content specialist | Grace Eleanor Sutton (O3) |
+| O13 | Yara Haddad | Role evaluation specialist | Grace Eleanor Sutton (O3) |
+
+### Product
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CPO | Adrian Patel | Chief Product Officer | Maya Bennett (CEO) |
+| P1 | Ethan Rowe | Product program manager | Adrian Patel (CPO) |
+| P01 | Linnea Berg | Customer research specialist | Ethan Rowe (P1) |
+| P02 | Dominic Pierce | Feedback analyst | Ethan Rowe (P1) |
+| P03 | Aisha Marie Coleman | Requirements specialist | Ethan Rowe (P1) |
+| P04 | Nolan Wu | Business acceptance tester | Ethan Rowe (P1) |
+
+### Technology
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CTO | Leah Morgan | Chief Technology Officer | Maya Bennett (CEO) |
+| T1 | Naomi Ellis | Engineering delivery manager | Leah Morgan (CTO) |
+| T2 | Benjamin A. Walsh | Agent platform and access manager | Leah Morgan (CTO) |
+| T3 | Celeste Quinn | Reliability and release manager | Leah Morgan (CTO) |
+| T01 | Eric M. Lawson | Application engineer and web technical lead | Naomi Ellis (T1) |
+| T02 | Meera Kapoor | Integration engineer | Naomi Ellis (T1) |
+| T03 | Zachary Stone | Technical test specialist | Naomi Ellis (T1) |
+| T04 | Sienna Hart | Release operator | Celeste Quinn (T3) |
+| T05 | Caleb James Whitman | Agent configuration specialist | Benjamin A. Walsh (T2) |
+| T06 | Alina Petrova | Access administrator | Benjamin A. Walsh (T2) |
+| T07 | Jasper Green | Reliability operator | Celeste Quinn (T3) |
+| T08 | Rachel I. Levin | Security control specialist | Benjamin A. Walsh (T2) |
+| T09 | Minh Quang Nguyen | Data engineering and integration specialist | Naomi Ellis (T1) |
+| T10 | Zoe Alexandra Campbell | Data quality and master record specialist | Naomi Ellis (T1) |
+| T11 | Henrik Lars Andersen | Database administration and recovery specialist | Celeste Quinn (T3) |
+
+### Governance and Risk
+
+| Role ID | Employee | Position | Direct supervisor |
+| --- | --- | --- | --- |
+| CGR | Victor Chen | Chief Governance and Risk Officer | Maya Bennett (CEO) |
+| G1 | Thomas Adrian Blake | Governance review manager | Victor Chen (CGR) |
+| G01 | Michael S. Abbott | Contract review specialist | Thomas Adrian Blake (G1) |
+| G02 | Leila Mansour | Compliance evidence analyst | Thomas Adrian Blake (G1) |
+| G03 | Arthur Dean Wells | Policy and risk registrar | Thomas Adrian Blake (G1) |
+| G04 | Cora Nakamura | Counsel coordination specialist | Thomas Adrian Blake (G1) |
+
+## Sources and next stage
+
+- *SiteSee Charter Program Blueprint v0.1*, “Coverage baseline,” “Development and approval sequence” and “Keep three working records.” Defines the eight units, the Stage 1 register and the approved CEO-charter reference.
+- *SiteSee Corporate Manager and Specialist Structure v2.4*, organization summary and current departmental reporting registers. Governs home unit, supervisor and coverage counts.
+- *SiteSee Employee Manual v1.8*, eight department directories and CEO profile. Confirms the names, job titles, IDs and direct supervisors.
+- *SiteSee Team Charter Blueprint v0.1*, “Handoff and review worksheet” and “Review each draft.” Defines the checks for receiving teams.
+- *SiteSee AI First Company System Architecture v1.6*, §§4–5 and “Runtime state and version contract.” Distinguishes role assignment from operational authority and readiness.
+- *SiteSee AI Employee Portfolio Charter Master Template v0.03*, §§1, 4 and 9–12. Records the parent scope, workflow, qualification and activation dependencies of each future employee charter.
+
+**Program status.** The Stage 2 pilot is complete. Individual charters follow approval of their parent scope.

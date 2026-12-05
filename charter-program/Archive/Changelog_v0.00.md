@@ -1,0 +1,17 @@
+# SiteSee charter changelog
+
+Version **v0.00**
+
+## Initial repository setup
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| corporate-leadership | 00_Corporate_Leadership_Charter_v0.00.md | — | v0.00 | Initial working draft | [87618f8](https://github.com/SiteSeeAI/Employee-Charters/commit/87618f8d33ef3db87781bc1dc50ddb2d38ba5d71) |
+| marketing | 00_Marketing_Charter_v0.00.md | — | v0.00 | Initial working draft | [e2a08cd](https://github.com/SiteSeeAI/Employee-Charters/commit/e2a08cd580352961dec3db476f9c4ba68a5b909d) |
+| sales | 00_Sales_Charter_v0.00.md | — | v0.00 | Initial working draft | [9fd6443](https://github.com/SiteSeeAI/Employee-Charters/commit/9fd644375bdbcb269d1179bd2fe5c4ac454da5bf) |
+| finance | 00_Finance_Charter_v0.00.md | — | v0.00 | Initial working draft | [44827b8](https://github.com/SiteSeeAI/Employee-Charters/commit/44827b8625b74199017f3a0385ae4d6ba949c4d1) |
+| operations | 00_Operations_Charter_v0.00.md | — | v0.00 | Initial working draft | [fec3bea](https://github.com/SiteSeeAI/Employee-Charters/commit/fec3beaf699de27adae05e7cca6f793ff6e3e2fe) |
+| product | 00_Product_Charter_v0.00.md | — | v0.00 | Initial working draft | [f9bee4d](https://github.com/SiteSeeAI/Employee-Charters/commit/f9bee4d7ceed03ebc95d0f12dad8f153a6aa20cf) |
+| technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
+| main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |

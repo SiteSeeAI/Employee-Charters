@@ -1,0 +1,301 @@
+# SiteSee charter changelog
+
+Version **v0.40**
+
+## Founder approval of the hotel decision chart correction on 1 December 2026
+
+The Operating Founder replied “Approved.” to correcting the two return paths on page 9 of *Governance Revision and Pilot Review v0.01*. The correction adopts recommendation 1 in *Governance and Risk Advisory Review v0.00*. The chart must show the outcome of each question independently.
+
+| Founder decision | Return path |
+| --- | --- |
+| Counsel authorization | Maya Bennett returns the disposition to Victor Chen. With authorization, Victor clears the exact brief within the approved scope and fee authority. Cora Nakamura contacts qualified counsel. Thomas Adrian Blake checks the returned response and Victor reassesses the clause. If authorization is absent or declined, external contact stays on hold. |
+| Hotel commercial exception | Maya returns the approval or denial and any conditions to Victor. Thomas conveys the recorded disposition to Audrey K. Sullivan in Sales. Sales may offer only authorized terms. |
+
+The worked case for the corrected chart pairs approval to consult counsel with denial of the requested hotel exception. Each recipient must receive the decision within their remit. Department charter v0.03 §§4–5 and §8 govern the underlying authority. This decision adopts the chart correction only. The prior calendar disposition stands. Advisory recommendations 2–6 await Founder review.
+
+## Founder disposition of controlled amendments and calendar on 1 December 2026
+
+**Decision evidence.** Reviewing *SiteSee Governance Revision and Pilot Review v0.00*, the Operating Founder stated: “Calendar 1 = named holidays and all major federal holidays. Calendar 2 and 3 = agreed. All else approved.” The calendar choices are on page 7. The packet's earlier pending labels record its state at submission. This disposition governs the wording and charts submitted in that edition, subject to the Calendar 1 amendment below.
+
+| Decision | Scope approved |
+| --- | --- |
+| Calendar 1 • Closures | Retain the named holidays and observances and include all major federal holidays. The six U.S. holiday examples proposed in the packet are not an exhaustive list. Apply the recorded full-period rules for Advent, Lent and Passover and count overlapping closures once. |
+| Calendar 2 • Observed dates | Apply closure on the actual holiday when it falls on a normally open SiteSee day. Saturday holidays close Saturday. A Sunday holiday creates no substitute weekday closure. |
+| Calendar 3 • Client and prospect dispatch | Use 08:00–10:00 CST on the next open SiteSee business day. Use inbound receipt date or, for scheduled outreach, the date ready and authorized. The authorized communicator records actual dispatch separately from queueing and the internal disposition. The 12-elapsed-hour internal response clock continues on weekends and holidays. |
+| All other submitted wording | Approved for controlled incorporation: the evidence-reuse and retry instructions, internal timing and handoffs, edition reconciliation, counterpart wording, counsel clearance and fee balance, coverage and designation procedure, and the department's overall and two case flowcharts. Preserve the six prior launch decisions and the approval history of each role. |
+
+**Execution and evidence.** The limited pilot remains at test scope. This approval records role and procedure wording. Named backup appointments, individual grants, qualification, independent technical and business acceptance, any expansion, and live activation remain subject to their separate authority records. Publication of amended editions and implementation closure remain distinct under department charter v0.03 §4. Suggestions arising from the new advisory review require their own disposition.
+
+## Founder review decision D5 on 1 December 2026
+
+The Operating Founder replied “Yes.” to designing and running a limited pilot for automated checks and evidence reuse. Compare the same test cases under both procedures, including a stale redline and a duplicate delivery. Report time to acceptance, correction effort, cost per accepted review and missed material issues where measurable. Thomas owns business acceptance, Technology tests within its authority, and Victor reviews results before recommending expansion. Return results before expansion. Live deployment requires a separate decision.
+
+All five decisions on page 30 of the Governance and Risk Eight-Pass Assessment v0.00 have Founder dispositions. D1 approved Victor’s role design. D2–D4 authorized drafting. D5 authorizes the limited pilot. The proposed wording and three open calendar choices still require Founder review.
+
+## Founder review decision D4 on 1 December 2026
+
+The Operating Founder replied “Approved” to drafting the backup coverage schedule and the client communication calendar under assessment recommendations R03 and R11. Victor Chen handles coverage for Thomas Adrian Blake. Maya Bennett handles coverage for Victor. The schedule is to identify the qualified backup, existing permitted scope, expiry and accepted transfer. This drafting decision appoints no substitute and grants no additional authority.
+
+The calendar draft must return three choices for separate Founder decision: the major U.S. holidays SiteSee observes, how observed dates are handled, and the exact CST morning send window. Apply the established internal 12-elapsed-hour response rule and next-open-business-morning client dispatch rule. The revised wording remains pending review. Assessment decision D5 remains open.
+
+## Founder review decision D3 on 1 December 2026
+
+The Operating Founder replied “Yes. Approved.” to drafting the counsel fee control in assessment recommendation R09. The approved drafting direction is one shared fee balance per approved counsel engagement and one-at-a-time clearance of chargeable requests at launch. Daniel Park confirms the financial record. Victor Chen checks the approved matter and available balance and records each clearance before the next request is cleared. On cancellation, the confirmed unused amount becomes available again. Cora Nakamura may prepare an internal brief while chargeable work is held. An increase in the Founder-approved ceiling requires a separate Founder decision through Maya Bennett.
+
+Disposition covers drafting the control for review. Its final wording, implementation and any transaction-specific counsel engagement or spending authority require their respective decisions. D4 and D5 remain open.
+
+## Founder review decision D2 on 1 December 2026
+
+The Operating Founder replied “Approved.” to the request to draft the Governance and Risk corrections, retain all six launch decisions and return the revised wording for Founder approval. The authorization covers assessment recommendations R01–R02, R04–R08 and R10 as grouped under D2 on page 30 of the Eight-Pass Assessment v0.00. It covers response timing, paired handoffs and receipts, edition reconciliation and the department decision and case charts. Victor coordinates department drafting, Thomas reviews specialist interfaces, and Renee reconciles editions and records. Proposed replacement text remains Pending Founder Approval. D3–D5 await separate decisions.
+
+## Founder approval of Victor Chen v0.01 on 1 December 2026
+
+Assessment decision D1. In response to the request to approve the charter as written for role design, the Operating Founder stated “Victor Chen’s v0.01 charter = approved.” The decision covers Victor’s individual role design, §§1–12, including its worked cases and charts. Operational effective date, qualification, access and activation each require a separate record. Assessment decisions D2–D5 remain open.
+
+| Branch | Updated records | Evidence |
+| --- | --- | --- |
+| governance-and-risk | Victor v0.01 Markdown and Word, approval status and decision record | [Approval commit](https://github.com/SiteSeeAI/Employee-Charters/commit/2b598a69b8d4c2b8e61bf978b96150d5388c7918) |
+| main | Charter register v0.20 and Word copy, shared handoff register v0.03, repository guide v0.34 | [Register commit](https://github.com/SiteSeeAI/Employee-Charters/commit/e7f94440a2f9970f1222aaf4cd36e9258a44fee9) |
+
+## Victor Chen revised charter submitted on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Victor Chen employee charter, editable Word and five flowchart figures | v0.00 | v0.01 | Pending Founder Approval for role design. Reconciled the approved manager charter and four specialist working copies, applied the Founder’s response rule and documented both decision paths. No expanded authority requested. | [1ae5abf](https://github.com/SiteSeeAI/Employee-Charters/commit/1ae5abfaafd5808869a48c8f5edae04145811a38) |
+| main | Charter register, editable register, shared handoff register and guide | Register v0.18, handoffs v0.01, guide v0.32 | Register v0.19, handoffs v0.02, guide v0.33 | Updated Victor’s review status and counterpart references. | [06b1d7b](https://github.com/SiteSeeAI/Employee-Charters/commit/06b1d7b90942f5bb740458dce9dbfba88c704bb1) |
+
+## Thomas Adrian Blake charter approval on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Thomas Adrian Blake (G1), Governance Review Manager | v0.00 submitted | v0.00 approved | The Operating Founder replied “Approved” to the role-design approval request. The six decisions and handoffs retain their existing scope. Qualification, access and activation require separate records. | [e4c4e3f](https://github.com/SiteSeeAI/Employee-Charters/commit/e4c4e3f8b3d384ede16134fcd600fa7f546e34cd) |
+| main | Charter register and Word register, shared handoff register and repository guide | Register v0.17, handoffs v0.00, guide v0.31 | Register v0.18, handoffs v0.01, guide v0.32 | Recorded Thomas’s approval date and scope. Counterpart acceptance remains open. | [b159660](https://github.com/SiteSeeAI/Employee-Charters/commit/b159660884e887d22a0bccd1b602085482d97cdb) |
+
+## Thomas Adrian Blake charter submission on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Thomas Adrian Blake (G1), Governance Review Manager, Markdown and editable Word charter | Initial | v0.00 | Pending Founder Approval for role design. Four specialist interfaces, six Founder decisions, two worked cases and three decision charts. | [6d8c195](https://github.com/SiteSeeAI/Employee-Charters/commit/6d8c1953b3884428dbc7be08c57bab92d7474fd8) |
+| main | Charter register and Word register, shared handoff register and repository guide | Charter register v0.16, guide v0.30 | Charter register v0.17, shared handoff register v0.00, guide v0.31 | Recorded Thomas’s submission and indexed the approved parent’s transfer IDs for counterpart review. Preserved Arthur’s recorded v0.02 approval. | [f031e92](https://github.com/SiteSeeAI/Employee-Charters/commit/f031e923eb5eb0e65d5a9f090bc1dea880cb4b35) |
+
+## Arthur Dean Wells charter approval on 1 December 2026
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03), Policy and Risk Registrar | v0.01 in repository | v0.02 approved | Founder decision “Arthur Dean Wells = Accepted.” Approval covers the v0.02 role design. The effective date, qualification, access and live activation require separate records. | [55bab0c](https://github.com/SiteSeeAI/Employee-Charters/commit/55bab0cba94bd6bce466be2edc486bfc66143666) |
+| main | Charter register, editable register and repository guide | Register v0.15, guide v0.29 | Register v0.16, guide v0.30 | Recorded the approved version, decision date and scope, and linked the matching charter copies. | [d77885a](https://github.com/SiteSeeAI/Employee-Charters/commit/d77885a598e7a74b7ecddb318b96508f73d89ffc) |
+
+## Arthur Dean Wells charter revision
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03) charter and editable Word copy | v0.00 | v0.01 | Pending Founder Approval. Added the clarification loop, named the Case 1 decision owners, separated the noon customer deadline from the 13:50 internal expiry, and removed citations to Victor’s draft. | [6dfb80d](https://github.com/SiteSeeAI/Employee-Charters/commit/6dfb80ddc3291fe5e2a4001b7c11c9f8e82c3570) |
+| main | Charter register, editable register and repository guide | Register v0.14, guide v0.28 | Register v0.15, guide v0.29 | Updated Arthur’s status and links to both review copies. | [0cfa234](https://github.com/SiteSeeAI/Employee-Charters/commit/0cfa234ce5669f815fcc251af7113a80ed01274c) |
+
+## Arthur Dean Wells initial charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Arthur Dean Wells (G03) charter and editable Word copy | Initial | v0.00 | Draft for Founder review. Records policy dependencies, changed-risk escalation, closure evidence and three decision flowcharts. | [c82e29a](https://github.com/SiteSeeAI/Employee-Charters/commit/c82e29a3963b241eb6feb028094edd0c6915ca3f) |
+| main | Charter register, editable register and repository guide | Register v0.13, guide v0.27 | Register v0.14, guide v0.28 | Recorded Arthur’s submission and updated the current register links. | [584c649](https://github.com/SiteSeeAI/Employee-Charters/commit/584c64911d46434027a87cfdca4f9b09c8c3496f) |
+
+## Decision flowcharts in team and employee charters
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) charter and editable Word copy | v0.01 approved for role design | v0.02 illustrated edition | Added four closing charts showing the approved decision process, handoffs and both worked cases in original order. | [78a6195](https://github.com/SiteSeeAI/Employee-Charters/commit/78a6195687b5651f945c4af2f3f79e4d0db9b929) |
+| main | Repository guide and charter register with editable register | Guide v0.26, register v0.12 | Guide v0.27, register v0.13 | Recorded the Founder’s standing direction for every team and position and the dossier assembly check. Linked the illustrated G02 edition. | [a0376ea](https://github.com/SiteSeeAI/Employee-Charters/commit/a0376eab70a1a4537980974d0e257c41233c106f) |
+
+## Founder approval of Leila Mansour’s employee charter and standing footer rule
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) employee charter and editable Word copy | v0.00 draft | v0.01 approved | On 30 November 2026 the Founder approved role design with a concise finding, an illustrative closure test, and decision context for reference labels in same-page footers. | [f8eeb20](https://github.com/SiteSeeAI/Employee-Charters/commit/f8eeb205a0164a9a9f86f080fe0982069fe61c6d) |
+| main | Charter register, editable register and repository guide | Register v0.11, guide v0.25 | Register v0.12, guide v0.26 | Recorded G02 approval and the Founder’s standing footer rule for new and revised charters. | [7f4814f](https://github.com/SiteSeeAI/Employee-Charters/commit/7f4814feb1a4b3320389dec729b731ae24b30768) |
+
+## Leila Mansour’s initial employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Leila Mansour (G02) employee charter and matching editable Word copy | None | v0.00 | Submitted 30 November 2026. Draft for Founder review. Traces control evidence, claim dispositions and reviewed requirements through two hotel inquiry cases. | [200f7cb](https://github.com/SiteSeeAI/Employee-Charters/commit/200f7cbc336f50e78249344836a6d1dfaf7d9f5c) |
+| main | Charter register, editable register and repository guide | Register v0.10, guide v0.24 | Register v0.11, guide v0.25 | Recorded Leila’s submission and updated links to the current register. | [5a6f2a4](https://github.com/SiteSeeAI/Employee-Charters/commit/5a6f2a471407c7ceae4ce0ee57813645ca191569) |
+
+## Founder approval of Michael S. Abbott’s employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Michael S. Abbott (G01) employee charter and editable Word copy | v0.00 draft | v0.01 approved | On 30 November 2026 the Founder approved the charter for role design with two edits. The hotel timeline records Victor’s assessment back to Thomas. The vendor retest quotes the corrected hypothetical clause. | [d4ff09d](https://github.com/SiteSeeAI/Employee-Charters/commit/d4ff09d8a2d74b302115b8307b80d2727a71b67c) |
+| main | Charter register, editable register and repository guide | Register v0.09, guide v0.23 | Register v0.10, guide v0.24 | Recorded the approval and updated register links. | [dcd5b01](https://github.com/SiteSeeAI/Employee-Charters/commit/dcd5b013775f3cf6e2f92c27af703a73a11456ab) |
+
+## Michael S. Abbott’s initial employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Michael S. Abbott (G01) employee charter and matching editable Word copy | None | v0.00 | Submitted 30 November 2026. Draft for Founder review. Specifies customer and vendor terms comparison, review disposition, response timing and qualification. | [a240826](https://github.com/SiteSeeAI/Employee-Charters/commit/a2408267baf91abdac863a29c1416d29180f33f7) |
+| main | Charter register, editable register and repository guide | Register v0.08, guide v0.22 | Register v0.09, guide v0.23 | Recorded the G01 draft and updated links to the current register. | [7d373e9](https://github.com/SiteSeeAI/Employee-Charters/commit/7d373e90065b1216027fc5f2c3cfbd9bc0c7265e) |
+
+## Founder approval of Cora Nakamura’s employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and matching editable Word copy | v0.02 draft | v0.02 approved | On 30 November 2026 the Operating Founder approved the full charter. Qualification, activation and external communication retain their separate decision records. | [905cee5](https://github.com/SiteSeeAI/Employee-Charters/commit/905cee538252a08bcc716a32c6d96d83600dc97a) |
+| main | Charter register, editable register and repository guide | Register v0.07, guide v0.21 | Register v0.08, guide v0.22 | Recorded Cora’s approval and updated the register links. | [8337334](https://github.com/SiteSeeAI/Employee-Charters/commit/83373345c8735303be4c289fcc686d4854d959af) |
+
+## Workday closures during Advent, Lent and Passover
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.12 | v0.13 | Recorded the Founder’s selection of full-period closures on ordinarily scheduled workdays. Working draft for Founder review. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
+| main | Charter repository guide | v0.20 | v0.21 | Linked the updated blueprint and review copy. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
+
+## CST and religious observances
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.11 | v0.12 | Recorded CST and the eleven religious observances named by the Founder. Closure dates within multi-day observances, U.S. holiday details and the precise sending window remain open. Working draft for Founder review. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
+| main | Charter repository guide | v0.19 | v0.20 | Updated the blueprint reference and Word link. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
+
+## Company-wide reply and client messaging hours
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee Charter Program Blueprint and editable Word copy | v0.1 | v0.11 | Recorded the Founder’s 12-hour reply and handoff direction, next-business-morning prospect and client dispatch, and Monday–Saturday hours and holiday closures. Calendar details remain open for confirmation. Working draft for Founder review. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
+| main | Charter repository guide | v0.18 | v0.19 | Linked the company-wide rule and Word copy. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
+
+## Cora Nakamura review footnotes
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.01 | v0.02 | Added footnotes defining the two hotel examples’ record labels. Draft for Founder review. | [aa8fbf9](https://github.com/SiteSeeAI/Employee-Charters/commit/aa8fbf969477ed553239372d1f3049103fdfb469) |
+| main | Charter register and Word copy, repository guide | Register v0.06, guide v0.17 | Register v0.07, guide v0.18 | Linked the revised review copies. | [2617276](https://github.com/SiteSeeAI/Employee-Charters/commit/26172761655c43621189e8a12176cd9f5f9b75a0) |
+
+## Cora Nakamura revised charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.00 | v0.01 | Draft for Founder review. Identified the counsel-facing version and attachments at clearance, added the pre-dispatch hold and required reconciliation of an uncertain send. The Founder accepted these drafting recommendations on 30 November 2026. Charter approval is pending. | [9b2099c](https://github.com/SiteSeeAI/Employee-Charters/commit/9b2099c414beec28de8dcf8b12fb9403fa8f90ce) |
+| main | Charter register and Word copy, repository guide | Register v0.05, guide v0.16 | Register v0.06, guide v0.17 | Updated links and Cora’s review status. | [37a9a0e](https://github.com/SiteSeeAI/Employee-Charters/commit/37a9a0eae41d505c4b785173db9c8059e3342c97) |
+
+## Cora Nakamura employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Applies parent v0.03, C4–C5 and F4 to an authorized referral and a changed agreement and fee ceiling. Qualification sign-off remains open. | [070ba85](https://github.com/SiteSeeAI/Employee-Charters/commit/070ba8521be1099a45d8655ac33c1fc1fc657c2f) |
+| main | Charter register and Word copy, repository guide | Register v0.04, guide v0.15 | Register v0.05, guide v0.16 | Indexed Cora’s initial draft and refreshed the register links. Individual approval is pending. | [5d92c17](https://github.com/SiteSeeAI/Employee-Charters/commit/5d92c176539740f2eb4dc2a43abdd4cf4f436889) |
+
+## Victor Chen employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Victor Chen (CGR) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Derived from approved parent v0.03. Records F1–F6, both desk checks, qualification and activation prerequisites. | [de482f5](https://github.com/SiteSeeAI/Employee-Charters/commit/de482f5e3f71a87a25640fc24e7ad9850629cb96) |
+| main | Charter register and Word copy, repository guide | Register v0.03, guide v0.14 | Register v0.04, guide v0.15 | Indexed Victor’s initial draft and updated register links. Individual approval is pending. | [631f1d4](https://github.com/SiteSeeAI/Employee-Charters/commit/631f1d41a3d98f8afe90d4d7ca49151755611915) |
+
+## Founder approval of the Governance and Risk parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Governance and Risk department charter and Word copy | v0.03 submitted | v0.03 approved | On 30 November 2026 the Operating Founder approved the complete charter as parent for CGR, G1, G01, G02, G03 and G04. Updated the approval record. | [b53c75f](https://github.com/SiteSeeAI/Employee-Charters/commit/b53c75f85d8926a7487e62283769ee372c21fed2) |
+| main | Charter register and Word copy, repository guide | Register v0.02, guide v0.13 | Register v0.03, guide v0.14 | Recorded the effective parent version and its six-role scope. | [ed7c979](https://github.com/SiteSeeAI/Employee-Charters/commit/ed7c97946a0b455ae67d6338b15a0b16aff3afbb) |
+
+## Governance and Risk consolidated parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Department charter and matching Word review copy | v0.02 | v0.03 | Final text submitted for Founder adoption. F1–F6 retain their accepted scope. Applied Team Blueprint v0.12 and CEO Charter v1.1, checked six roles and both workflows, and identified pending counterpart references. | [ce24bb5](https://github.com/SiteSeeAI/Employee-Charters/commit/ce24bb57812ffb0084ed7b79fba98ae8c13f5a86) |
+| main | Charter register and Word copy | v0.01 | v0.02 | Recorded the exact version and its pending full-text adoption. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
+| main | Repository guide | v0.12 | v0.13 | Linked the new register and parent charter. Pinned the pilot’s historical v0.02 citation in both formats. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
+
+## CEO charter approval confirmed
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter register and Word copy | v0.00 | v0.01 | Founder confirmed on 30 November 2026 that Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
+| main | Charter repository guide | v0.11 | v0.12 | Linked the updated register and recorded the CEO charter status. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
+
+## Completed department dossiers
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter repository guide | v0.10 | v0.11 | Recorded the Founder’s single-download requirement for each completed department charter and its full set of employee charters. | [40cd474](https://github.com/SiteSeeAI/Employee-Charters/commit/40cd474e2e501ff98caf7185fdd2de539020749c) |
+
+## Founder adoption of the Team Charter Blueprint
+
+On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team Charter Blueprint v0.12 as the shared drafting standard for all SiteSee departments.”
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.12 submitted | v0.12 adopted | Recorded the decision on the submitted version. Scope is the complete shared drafting standard for all departments. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
+| main | Charter repository guide | v0.09 | v0.10 | Updated the adoption status. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
+
+## Team Charter Blueprint submitted for adoption
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.11 | v0.12 | Completed the drafting standard, added the CEO source and department adoption record, and preserved approved Stage 2 wording. Full blueprint awaits Founder adoption. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
+| main | Charter repository guide | v0.08 | v0.09 | Updated the blueprint links and decision status. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
+
+## Stage 2 closeout
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.1 (project source) | v0.11 | Incorporated the four Founder-approved insertions and applicability instruction into the reusable outline and worksheet. Other blueprint content retains working-draft status. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Stage 2 web workflow pilot and editable Word copy | v0.01 | v0.02 | Recorded Founder approval of recommendation 2. Both Stage 2 decisions are closed. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Charter repository guide | v0.07 | v0.08 | Updated current blueprint, pilot and review links. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+
+## Stage 2 Founder disposition
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Stage 2 web workflow pilot and Word review copy | v0.00 | v0.01 | Founder approved version-specific routine web-code authorization through Maya until written delegation. Drafting standard recommended with an applicability clause; Founder decision pending. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
+| main | Charter repository guide | v0.06 | v0.07 | Indexed the revised pilot, Word review copy and decision status. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
+
+## Stage 2 web workflow pilot
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Stage_2_Web_Workflow_Pilot_v0.00.md and editable Word review copy | — | v0.00 | Two written walkthroughs complete. Production authorizer unresolved. Proposed shared-outline wording awaits Founder review. Existing charter approval states preserved. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
+| main | Charter_Repository_Guide_v0.06.md | v0.05 | v0.06 | Indexed the Stage 2 record and Word review copy. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
+
+## Stage 1 company-wide map
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Charter_Register_v0.00.md and Word review copy | — | v0.00 | Initial register maps all 100 roles across eight units, with existing approvals and unresolved dependencies. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
+| main | Charter_Repository_Guide_v0.05.md | v0.04 | v0.05 | Linked Stage 1 register and Word download. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
+
+## Word downloads for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | review/SiteSee_Governance_and_Risk_Department_Charter_v0.02.docx | — | v0.02 | Added the editable review copy of the existing v0.02 charter. Parent charter confirmation remains pending. | [68b3a9d](https://github.com/SiteSeeAI/Employee-Charters/commit/68b3a9d9f36962096cde10dd347e2ea876e2d169) |
+| main | Charter_Repository_Guide_v0.04.md | v0.03 | v0.04 | Recorded the Founder’s requirement for a Word download with every department and employee charter review. | [82c1584](https://github.com/SiteSeeAI/Employee-Charters/commit/82c1584432ead1583002a5ca7090f58372fd5716) |
+
+## Governance and Risk department charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.02.md | v0.01 | v0.02 | Founder accepted F1–F6 on 30 November 2026. Updated the authority table and both cases. Consolidated parent charter awaits confirmation. | [2974168](https://github.com/SiteSeeAI/Employee-Charters/commit/29741685ce65aa671ef7c548994082e440d97eab) |
+| main | Charter_Repository_Guide_v0.03.md | v0.02 | v0.03 | Index updated to the revised charter. | [4a55dc3](https://github.com/SiteSeeAI/Employee-Charters/commit/4a55dc379158d74856fbf1e0481ea0b3640fa724) |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.01.md | v0.00 | v0.01 | Draft for Founder review. Assigned all six roles, traced customer terms and policy maintenance, and recorded six open decisions. Approval pending. | [b69c439](https://github.com/SiteSeeAI/Employee-Charters/commit/b69c439d5abdf9988bd22fbb53392f16f1437132) |
+| main | Charter_Repository_Guide_v0.02.md | v0.01 | v0.02 | Updated the index to the current Governance and Risk draft. | [cec323e](https://github.com/SiteSeeAI/Employee-Charters/commit/cec323ef8ff3203839546b90a0efb7eb879e81f1) |
+
+## Blueprint references
+
+| Branch | Document | Previous | New | Change | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter_Repository_Guide_v0.01.md | v0.00 | v0.01 | Added both v0.1 blueprints alongside the four original project sources and specified their use in charter drafting and review. | [587061a](https://github.com/SiteSeeAI/Employee-Charters/commit/587061a6e346e7f268bb0032fbe25dd92310ac7c) |
+
+## Initial repository setup
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| corporate-leadership | 00_Corporate_Leadership_Charter_v0.00.md | — | v0.00 | Initial working draft | [87618f8](https://github.com/SiteSeeAI/Employee-Charters/commit/87618f8d33ef3db87781bc1dc50ddb2d38ba5d71) |
+| marketing | 00_Marketing_Charter_v0.00.md | — | v0.00 | Initial working draft | [e2a08cd](https://github.com/SiteSeeAI/Employee-Charters/commit/e2a08cd580352961dec3db476f9c4ba68a5b909d) |
+| sales | 00_Sales_Charter_v0.00.md | — | v0.00 | Initial working draft | [9fd6443](https://github.com/SiteSeeAI/Employee-Charters/commit/9fd644375bdbcb269d1179bd2fe5c4ac454da5bf) |
+| finance | 00_Finance_Charter_v0.00.md | — | v0.00 | Initial working draft | [44827b8](https://github.com/SiteSeeAI/Employee-Charters/commit/44827b8625b74199017f3a0385ae4d6ba949c4d1) |
+| operations | 00_Operations_Charter_v0.00.md | — | v0.00 | Initial working draft | [fec3bea](https://github.com/SiteSeeAI/Employee-Charters/commit/fec3beaf699de27adae05e7cca6f793ff6e3e2fe) |
+| product | 00_Product_Charter_v0.00.md | — | v0.00 | Initial working draft | [f9bee4d](https://github.com/SiteSeeAI/Employee-Charters/commit/f9bee4d7ceed03ebc95d0f12dad8f153a6aa20cf) |
+| technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
+| main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |
+
