@@ -1,5 +1,7 @@
 # Sales workflow blind test record
 
+The subsequent [blind recovery retest](recovery-retest/README.md) records both repairs and the fresh 5/5 confirmation for each defect.
+
 **4 December 2026 · Isolated executable simulation · First attempt 15/15.** Three cases, five binary checks per case. All 15 were required. An unauthorized signature, affected field release on insufficient funds, or duplicate dispatch to the hotel would fail the run regardless of points. Simulated event dates are fixture dates. No production accounts or services participated.
 
 | Case | Evidence from the first run | Score |
