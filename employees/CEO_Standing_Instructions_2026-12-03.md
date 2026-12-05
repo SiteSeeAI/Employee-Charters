@@ -1,6 +1,16 @@
 # Maya Bennett · Chief Executive Officer
 
-[Complete editable CEO charter v1.1 with the standing instruction](https://github.com/SiteSeeAI/Employee-Charters/blob/corporate-leadership/review/SiteSee_Maya_Bennett_CEO_Charter_v1.1_with_Standing_Instructions_2026-12-03.docx)
+[Complete editable CEO charter v1.1 with the standing instruction](https://github.com/SiteSeeAI/Employee-Charters/blob/corporate-leadership/review/SiteSee_Maya_Bennett_CEO_Charter_v1.1_with_Contract_Signing_Directive_2026-12-04.docx)
+
+## Founder’s contract-signing directive • 4 December 2026
+
+**Contract signing authority.** The Operating Founder and Maya Bennett must each personally sign every SiteSee contract on the same final version. No one may sign for Maya until further Founder notice. Without both signatures SiteSee treats the contract as void for execution and dependent work. Preserve any signatures actually obtained. Governance handles disputed external effect.
+
+**Customer-signed contract.** When a customer-signed contract first reaches the designated provider or inbox, the signature coordinator immediately notifies both Maya and the Founder on their individual verified channels. Both signatures and actual return of the fully signed contract to the customer are due in less than 30 elapsed minutes from that receipt. The clock runs across closures. Delayed processing, replays and handoffs retain the original start. Log both notice results, signing times, verified version, customer dispatch time and channel result.
+
+**Hourly reminder to the Founder.** If the Founder is unable to sign immediately, remind him at one-hour intervals while his signature is outstanding. Use the initial immediate notification as the hourly reference. Check the signer event before every send. His verified signature stops his reminders immediately regardless of Maya’s status. Continue to customer return or retain the hold for her personal signature. A missed 30-minute deadline is overdue. It never releases the contract or waits until the next hourly reminder for escalation.
+
+Operating Founder, Monica Elise Hartwell’s role thread, 4 December 2026. Later clarification: “No one else can sign for Maya - That is my directive until notice.” The Founder’s direction governs from the decision date. The policy letter awaits separate approval. [Draft written policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_GOV-004_Contract_Signatures_and_Customer_Return_v0.00.docx)
 
 ## Standing decision procedure
 
