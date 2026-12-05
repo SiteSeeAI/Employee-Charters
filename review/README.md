@@ -1,7 +1,9 @@
 # Governance & Risk dossier
 
-[Download the editable department dossier v0.04](SiteSee_Governance_and_Risk_Department_Dossier_v0.04.docx?raw=true) · [Previous dossier v0.03](SiteSee_Governance_and_Risk_Department_Dossier_v0.03.docx)
+[Download the editable department dossier v0.04](SiteSee_Governance_and_Risk_Department_Dossier_v0.04.docx?raw=true) · [Previous dossier v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/Archived/governance-and-risk/review/SiteSee_Governance_and_Risk_Department_Dossier_v0.03.docx)
 
 Assembled 5 December 2026. The dossier contains the [department charter v0.05](../00_Governance_and_Risk_Charter_v0.05.md) and all six employee charters, including their standing decision procedure effective 3 December. Employee role-design editions retain their recorded approval dates. The department signing directive took effect on 4 December.
 
 Track recommended tests, the deferred six-role retest and its evidence in [Governance & Risk issue #1](https://github.com/SiteSeeAI/Employee-Charters/issues/1).
+
+[Archived Governance & Risk charters and dossiers](https://github.com/SiteSeeAI/Employee-Charters/tree/Archived/governance-and-risk). Historical editions and their supporting figures are indexed by document and source revision.
