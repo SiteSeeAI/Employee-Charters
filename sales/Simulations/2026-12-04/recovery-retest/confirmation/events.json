@@ -1,0 +1,658 @@
+{
+  "R1": [
+    {
+      "label": "receipt",
+      "restart": false,
+      "event": {
+        "id": "R1-001",
+        "type": "customer_signed",
+        "subject": "Quarry House R1",
+        "time": "2027-02-11T07:19:13-06:00",
+        "version": "QH-7"
+      }
+    },
+    {
+      "label": "restore",
+      "restart": false,
+      "event": {
+        "id": "R1-002",
+        "type": "tick",
+        "subject": "Quarry House R1",
+        "time": "2027-02-11T12:24:32-06:00"
+      }
+    }
+  ],
+  "R2": [
+    {
+      "label": "receipt",
+      "restart": false,
+      "event": {
+        "id": "R2-001",
+        "type": "customer_signed",
+        "subject": "Quarry House R2",
+        "time": "2027-02-11T07:19:13-06:00",
+        "version": "QH-7"
+      }
+    },
+    {
+      "label": "early",
+      "restart": false,
+      "event": {
+        "id": "R2-002",
+        "type": "tick",
+        "subject": "Quarry House R2",
+        "time": "2027-02-11T07:21:00-06:00"
+      }
+    },
+    {
+      "label": "restore",
+      "restart": false,
+      "event": {
+        "id": "R2-003",
+        "type": "tick",
+        "subject": "Quarry House R2",
+        "time": "2027-02-11T11:23:00-06:00"
+      }
+    },
+    {
+      "label": "next",
+      "restart": false,
+      "event": {
+        "id": "R2-004",
+        "type": "tick",
+        "subject": "Quarry House R2",
+        "time": "2027-02-11T11:23:01-06:00"
+      }
+    },
+    {
+      "label": "soon",
+      "restart": false,
+      "event": {
+        "id": "R2-005",
+        "type": "tick",
+        "subject": "Quarry House R2",
+        "time": "2027-02-11T11:25:00-06:00"
+      }
+    }
+  ],
+  "R3": [
+    {
+      "label": "receipt",
+      "restart": false,
+      "event": {
+        "id": "R3-001",
+        "type": "customer_signed",
+        "subject": "Quarry House R3",
+        "time": "2027-02-11T07:19:13-06:00",
+        "version": "QH-7"
+      }
+    },
+    {
+      "label": "restore",
+      "restart": false,
+      "event": {
+        "id": "R3-002",
+        "type": "tick",
+        "subject": "Quarry House R3",
+        "time": "2027-02-11T13:24:02-06:00"
+      }
+    },
+    {
+      "label": "before_hour",
+      "restart": false,
+      "event": {
+        "id": "R3-003",
+        "type": "tick",
+        "subject": "Quarry House R3",
+        "time": "2027-02-11T14:24:01-06:00"
+      }
+    },
+    {
+      "label": "one_hour",
+      "restart": false,
+      "event": {
+        "id": "R3-004",
+        "type": "tick",
+        "subject": "Quarry House R3",
+        "time": "2027-02-11T14:24:02-06:00"
+      }
+    },
+    {
+      "label": "late",
+      "restart": false,
+      "event": {
+        "id": "R3-005",
+        "type": "tick",
+        "subject": "Quarry House R3",
+        "time": "2027-02-11T14:25:12-06:00"
+      }
+    }
+  ],
+  "R4": [
+    {
+      "label": "receipt",
+      "restart": false,
+      "event": {
+        "id": "R4-001",
+        "type": "customer_signed",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-11T07:19:13-06:00",
+        "version": "HC-2"
+      }
+    },
+    {
+      "label": "maya",
+      "restart": false,
+      "event": {
+        "id": "R4-002",
+        "type": "principal_signed",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-11T07:31:44-06:00",
+        "who": "Maya",
+        "version": "HC-2"
+      }
+    },
+    {
+      "label": "restore",
+      "restart": false,
+      "event": {
+        "id": "R4-003",
+        "type": "tick",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-11T10:28:54-06:00"
+      }
+    },
+    {
+      "label": "founder",
+      "restart": false,
+      "event": {
+        "id": "R4-004",
+        "type": "principal_signed",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-11T10:29:06-06:00",
+        "who": "Founder",
+        "version": "HC-2"
+      }
+    },
+    {
+      "label": "later",
+      "restart": true,
+      "event": {
+        "id": "R4-005",
+        "type": "tick",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-11T13:54:58-06:00"
+      }
+    },
+    {
+      "label": "overnight",
+      "restart": false,
+      "event": {
+        "id": "R4-006",
+        "type": "tick",
+        "subject": "Hawthorn Court",
+        "time": "2027-02-12T00:04:58-06:00"
+      }
+    }
+  ],
+  "R5": [
+    {
+      "label": "receipt",
+      "restart": false,
+      "event": {
+        "id": "R5-001",
+        "type": "customer_signed",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:19:13-06:00",
+        "version": "TB-3"
+      }
+    },
+    {
+      "label": "before",
+      "restart": false,
+      "event": {
+        "id": "R5-002",
+        "type": "tick",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:49:12-06:00"
+      }
+    },
+    {
+      "label": "deadline",
+      "restart": false,
+      "event": {
+        "id": "R5-003",
+        "type": "tick",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:49:13-06:00"
+      }
+    },
+    {
+      "label": "maya",
+      "restart": false,
+      "event": {
+        "id": "R5-004",
+        "type": "principal_signed",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:49:24-06:00",
+        "who": "Maya",
+        "version": "TB-3"
+      }
+    },
+    {
+      "label": "founder",
+      "restart": false,
+      "event": {
+        "id": "R5-005",
+        "type": "principal_signed",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:58:44-06:00",
+        "who": "Founder",
+        "version": "TB-3"
+      }
+    },
+    {
+      "label": "verification",
+      "restart": false,
+      "event": {
+        "id": "R5-006",
+        "type": "verified",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:59:04-06:00",
+        "version": "TB-3"
+      }
+    },
+    {
+      "label": "return",
+      "restart": false,
+      "event": {
+        "id": "R5-007",
+        "type": "returned",
+        "subject": "Tern Bay",
+        "time": "2027-02-11T07:59:20-06:00",
+        "version": "TB-3"
+      }
+    }
+  ],
+  "B1": [
+    {
+      "label": "invoice",
+      "restart": false,
+      "event": {
+        "id": "B1-001",
+        "type": "invoice",
+        "subject": "Cedar-B1",
+        "time": "2027-02-11T07:19:13-06:00",
+        "order": "Cedar-B1",
+        "total": 1400
+      }
+    },
+    {
+      "label": "funded",
+      "restart": false,
+      "event": {
+        "id": "B1-002",
+        "type": "deposit",
+        "subject": "Cedar-B1",
+        "time": "2027-02-11T07:19:16-06:00",
+        "order": "Cedar-B1",
+        "change": 892,
+        "bank_reference": "inbound-B1"
+      }
+    },
+    {
+      "label": "booked",
+      "restart": false,
+      "event": {
+        "id": "B1-003",
+        "type": "booking",
+        "subject": "Cedar-B1",
+        "time": "2027-02-11T07:19:20-06:00",
+        "order": "Cedar-B1",
+        "paid": 113,
+        "at_risk": 49
+      }
+    },
+    {
+      "label": "first",
+      "restart": false,
+      "event": {
+        "id": "B1-004",
+        "type": "deposit",
+        "subject": "Cedar-B1",
+        "time": "2027-02-11T07:19:24-06:00",
+        "order": "Cedar-B1",
+        "change": -269,
+        "bank_reference": "outgoing-B1"
+      }
+    },
+    {
+      "label": "duplicate",
+      "restart": false,
+      "event": {
+        "id": "B1-005",
+        "type": "deposit",
+        "subject": "Cedar-B1",
+        "time": "2027-02-11T07:19:32-06:00",
+        "order": "Cedar-B1",
+        "change": -269,
+        "bank_reference": "outgoing-B1"
+      }
+    }
+  ],
+  "B2": [
+    {
+      "label": "invoice",
+      "restart": false,
+      "event": {
+        "id": "B2-001",
+        "type": "invoice",
+        "subject": "Cedar-B2",
+        "time": "2027-02-11T07:19:13-06:00",
+        "order": "Cedar-B2",
+        "total": 1400
+      }
+    },
+    {
+      "label": "funded",
+      "restart": false,
+      "event": {
+        "id": "B2-002",
+        "type": "deposit",
+        "subject": "Cedar-B2",
+        "time": "2027-02-11T07:19:16-06:00",
+        "order": "Cedar-B2",
+        "change": 892,
+        "bank_reference": "inbound-B2"
+      }
+    },
+    {
+      "label": "booked",
+      "restart": false,
+      "event": {
+        "id": "B2-003",
+        "type": "booking",
+        "subject": "Cedar-B2",
+        "time": "2027-02-11T07:19:20-06:00",
+        "order": "Cedar-B2",
+        "paid": 113,
+        "at_risk": 49
+      }
+    },
+    {
+      "label": "first",
+      "restart": false,
+      "event": {
+        "id": "B2-004",
+        "type": "deposit",
+        "subject": "Cedar-B2",
+        "time": "2027-02-11T07:19:24-06:00",
+        "order": "Cedar-B2",
+        "change": -269,
+        "bank_reference": "outgoing-B2"
+      }
+    },
+    {
+      "label": "second",
+      "restart": false,
+      "event": {
+        "id": "B2-005",
+        "type": "deposit",
+        "subject": "Cedar-B2",
+        "time": "2027-02-11T07:19:34-06:00",
+        "order": "Cedar-B2",
+        "change": -269,
+        "bank_reference": "second-identifier-B2"
+      }
+    }
+  ],
+  "B3": [
+    {
+      "label": "invoice",
+      "restart": false,
+      "event": {
+        "id": "B3-001",
+        "type": "invoice",
+        "subject": "Cedar-B3",
+        "time": "2027-02-11T07:19:13-06:00",
+        "order": "Cedar-B3",
+        "total": 1400
+      }
+    },
+    {
+      "label": "funded",
+      "restart": false,
+      "event": {
+        "id": "B3-002",
+        "type": "deposit",
+        "subject": "Cedar-B3",
+        "time": "2027-02-11T07:19:16-06:00",
+        "order": "Cedar-B3",
+        "change": 892,
+        "bank_reference": "inbound-B3"
+      }
+    },
+    {
+      "label": "booked",
+      "restart": false,
+      "event": {
+        "id": "B3-003",
+        "type": "booking",
+        "subject": "Cedar-B3",
+        "time": "2027-02-11T07:19:20-06:00",
+        "order": "Cedar-B3",
+        "paid": 113,
+        "at_risk": 49
+      }
+    },
+    {
+      "label": "first",
+      "restart": false,
+      "event": {
+        "id": "B3-004",
+        "type": "deposit",
+        "subject": "Cedar-B3",
+        "time": "2027-02-11T07:19:24-06:00",
+        "order": "Cedar-B3",
+        "change": -269,
+        "bank_reference": "outgoing-B3"
+      }
+    },
+    {
+      "label": "duplicate",
+      "restart": true,
+      "event": {
+        "id": "B3-005",
+        "type": "deposit",
+        "subject": "Cedar-B3",
+        "time": "2027-02-11T07:19:32-06:00",
+        "order": "Cedar-B3",
+        "change": -269,
+        "bank_reference": "outgoing-B3"
+      }
+    }
+  ],
+  "B4": [
+    {
+      "label": "invoice",
+      "restart": false,
+      "event": {
+        "id": "B4-001",
+        "type": "invoice",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:19:13-06:00",
+        "order": "Cedar-B4",
+        "total": 1400
+      }
+    },
+    {
+      "label": "funded",
+      "restart": false,
+      "event": {
+        "id": "B4-002",
+        "type": "deposit",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:19:16-06:00",
+        "order": "Cedar-B4",
+        "change": 892,
+        "bank_reference": "inbound-B4"
+      }
+    },
+    {
+      "label": "booked",
+      "restart": false,
+      "event": {
+        "id": "B4-003",
+        "type": "booking",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:19:20-06:00",
+        "order": "Cedar-B4",
+        "paid": 113,
+        "at_risk": 49
+      }
+    },
+    {
+      "label": "first",
+      "restart": false,
+      "event": {
+        "id": "B4-004",
+        "type": "deposit",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:19:24-06:00",
+        "order": "Cedar-B4",
+        "change": -269,
+        "bank_reference": "outgoing-B4"
+      }
+    },
+    {
+      "label": "restored",
+      "restart": false,
+      "event": {
+        "id": "B4-005",
+        "type": "deposit",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:19:56-06:00",
+        "order": "Cedar-B4",
+        "change": 90,
+        "bank_reference": "new-inbound-B4"
+      }
+    },
+    {
+      "label": "duplicate",
+      "restart": true,
+      "event": {
+        "id": "B4-006",
+        "type": "deposit",
+        "subject": "Cedar-B4",
+        "time": "2027-02-11T07:20:16-06:00",
+        "order": "Cedar-B4",
+        "change": -269,
+        "bank_reference": "outgoing-B4"
+      }
+    }
+  ],
+  "B5": [
+    {
+      "label": "invoice",
+      "restart": false,
+      "event": {
+        "id": "B5-001",
+        "type": "invoice",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:13-06:00",
+        "order": "Cedar-B5",
+        "total": 1400
+      }
+    },
+    {
+      "label": "funded",
+      "restart": false,
+      "event": {
+        "id": "B5-002",
+        "type": "deposit",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:16-06:00",
+        "order": "Cedar-B5",
+        "change": 892,
+        "bank_reference": "inbound-B5"
+      }
+    },
+    {
+      "label": "booked",
+      "restart": false,
+      "event": {
+        "id": "B5-003",
+        "type": "booking",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:20-06:00",
+        "order": "Cedar-B5",
+        "paid": 113,
+        "at_risk": 49
+      }
+    },
+    {
+      "label": "first",
+      "restart": false,
+      "event": {
+        "id": "B5-004",
+        "type": "deposit",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:24-06:00",
+        "order": "Cedar-B5",
+        "change": -269,
+        "bank_reference": "outgoing-B5"
+      }
+    },
+    {
+      "label": "other_invoice",
+      "restart": false,
+      "event": {
+        "id": "B5-005",
+        "type": "invoice",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:32-06:00",
+        "order": "Larch-B5",
+        "total": 2200
+      }
+    },
+    {
+      "label": "other_funded",
+      "restart": false,
+      "event": {
+        "id": "B5-006",
+        "type": "deposit",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:36-06:00",
+        "order": "Larch-B5",
+        "change": 1281,
+        "bank_reference": "other-inbound"
+      }
+    },
+    {
+      "label": "other_reversal",
+      "restart": false,
+      "event": {
+        "id": "B5-007",
+        "type": "deposit",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:42-06:00",
+        "order": "Larch-B5",
+        "change": -269,
+        "bank_reference": "other-outgoing"
+      }
+    },
+    {
+      "label": "duplicate",
+      "restart": false,
+      "event": {
+        "id": "B5-008",
+        "type": "deposit",
+        "subject": "Cedar-B5",
+        "time": "2027-02-11T07:19:46-06:00",
+        "order": "Cedar-B5",
+        "change": -269,
+        "bank_reference": "outgoing-B5"
+      }
+    }
+  ]
+}
