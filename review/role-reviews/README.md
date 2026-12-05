@@ -2,6 +2,15 @@
 
 3 December 2026 · Founder’s review order · 31 roles
 
+## Sales dossier v0.00 · Reconciled role-design status
+
+4 December 2026. Sales v0.07 carries the Founder’s 4 December signing revision to the department design approved at v0.06 on 2 December. The compilation covers one executive, five managers and 25 specialists. Twenty-one positions have individual design approval, six more have approved shared-design coverage only, and four complete role designs await the Founder. Alpha/Omega v0.01 and the shared representative charter v0.02 each appear once.
+
+Rafael Cole v0.01, Anika Shah v0.01, Arjun Mehta v0.02 and Tomasz Aleksander Zielinski v0.01 are Pending Founder Approval for the complete role design. The recorded revisions, standing orders and testing decisions retain their approved scope. Individual qualification, personal access and live activation each need separate evidence. The Sales issue 2 retest is deferred.
+
+[Editable Sales dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.00.docx) · [31-position index and reconciliation](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.00.md) · [Deferred full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+
+
 ## Simone Carter • Founder Approved for role design
 
 4 December 2026. The Operating Founder approved the three Council recommendations and conditioned role-design approval on their incorporation into Simone’s charter and flowcharts. Version v0.01 incorporates all three. Qualification, individual access, implementation evidence and live activation have separate records. All 31 Sales positions have written coverage.

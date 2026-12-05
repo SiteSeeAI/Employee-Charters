@@ -8,6 +8,15 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Sales dossier v0.00 · Reconciled role-design status
+
+4 December 2026. Sales v0.07 carries the Founder’s 4 December signing revision to the department design approved at v0.06 on 2 December. The compilation covers one executive, five managers and 25 specialists. Twenty-one positions have individual design approval, six more have approved shared-design coverage only, and four complete role designs await the Founder. Alpha/Omega v0.01 and the shared representative charter v0.02 each appear once.
+
+Rafael Cole v0.01, Anika Shah v0.01, Arjun Mehta v0.02 and Tomasz Aleksander Zielinski v0.01 are Pending Founder Approval for the complete role design. The recorded revisions, standing orders and testing decisions retain their approved scope. Individual qualification, personal access and live activation each need separate evidence. The Sales issue 2 retest is deferred.
+
+[Editable Sales dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.00.docx) · [31-position index and reconciliation](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.00.md) · [Deferred full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+
+
 ## Monica Elise Hartwell • Founder Approved for role design
 
 4 December 2026. The Operating Founder approved both Council recommendations and approved Monica’s role design upon their incorporation. Employee Charter v0.02 incorporates both and the subsequent signing directive. The matching handoffs are in Arjun’s, Felix’s and Rebecca’s v0.02 charters. Qualification is pending. Personal access, live activation and successful operation of the notification and signing workflow require separate evidence.
