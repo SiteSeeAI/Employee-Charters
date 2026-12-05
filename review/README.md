@@ -1,5 +1,7 @@
 # Finance department review tracker
 
+[Employee charter register](role-reviews/README.md) · [Employee Markdown files](../employees) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
+
 5 December 2026 • Daniel Park, Chief Financial Officer • Two teams and 11 positions
 
 | Item | Edition and disposition | Next owner and evidence |
