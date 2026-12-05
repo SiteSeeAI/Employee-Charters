@@ -8,6 +8,12 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Audrey K. Sullivan (S2) — Founder Approved for role design
+
+4 December 2026. The Operating Founder replied “All are Approved” in Audrey’s charter thread. Employee Charter v0.01 incorporates the three final Council revisions. Operations clears all photography in writing before signature. Simone owns coverage if Audrey is unavailable. A renewal conditional on adding a property at the same price returns to Audrey for assignment, qualification and a Founder price decision. SAL-008 v0.01 incorporates the third case and is effective 4 December. Qualification is pending. Access and live activation remain unverified. The full-team retest is deferred.
+
+[Approved charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Audrey_K_Sullivan_S2_Employee_Charter_v0.01.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S2_Employee_Charter_v0.01.md) · [Review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Audrey_K_Sullivan_S2_Seven_Pass_Review_v0.01.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S2_Audrey_K_Sullivan_Seven_Pass_Review_v0.01.md) · [Approved SAL-008 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-008_Existing_Account_Assignment_and_Renewal_Coverage_v0.01.docx) · [Deferred retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7430678535)
+
 ## Audrey K. Sullivan (S2) — commercial and enterprise sales management
 
 4 December 2026. Employee Charter v0.00 and seven-pass review v0.00 are Pending Founder Approval for role design. Audrey reports to Simone Carter and supervises seven employees. The draft traces accepted allocations, version-specific proposal completeness, Founder-reserved concessions, ordinary renewal coverage and independent notice performance. Qualification is pending. Personal access and live activation are unverified. The separate coverage letter transcribes the Founder’s 4 December decision for written approval. The team retest is deferred.
