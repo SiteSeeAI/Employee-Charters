@@ -8,6 +8,12 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Monica Elise Hartwell • §2A adopted; role design pending
+
+4 December 2026. The Operating Founder approved §2A of Conflicting Execution Evidence v0.01, effective today. Monica’s employee charter v0.01 incorporates the adopted instruction and remains Pending Founder Approval. The Council’s two further recommendations remain proposed. Qualification, access and activation require separate evidence.
+
+[Approved policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx) · [Current Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Monica_Elise_Hartwell_S3_Employee_Charter_v0.01.docx) · [Council recommendations](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S3_Monica_Preapproval_Council_Review_v0.01.md)
+
 ## Monica Elise Hartwell (S3) — contract administration
 
 4 December 2026. Employee Charter v0.00 and seven-pass review v0.00 filed on Sales. Pending Founder Approval for role design. Monica reports to Simone Carter and supervises Arjun Mehta. Her clearance authorizes an exact signature assignment. Her separate administrative acceptance identifies the executed source for Felix Kim, who reports to Rafael Cole. A proposed amendment covers continuity of a disputed envelope before and after intake acceptance. The current approved conflicting-evidence policy remains v0.00. Qualification is pending. Personal access and live activation require separate evidence. Simone is the one Sales employee still awaiting a first draft.
