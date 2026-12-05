@@ -1,0 +1,5 @@
+One USD 3,000 invoice, USD 1,500 observed bank credit, two accepted scopes.
+Founder allocation decisions supplied: 0
+Expected released work orders: []
+Observed released work orders: ['Cedar', 'Harbor']
+Result: GAP

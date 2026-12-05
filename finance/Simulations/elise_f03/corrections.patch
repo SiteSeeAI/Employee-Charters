@@ -1,0 +1,86 @@
+--- model.py
++++ model.py
+@@ -76,13 +76,14 @@
+     amount: int
+     link: str
+     destination: str
++    balance_revision: int
+ 
+ 
+ class Billing:
+     def __init__(self):
+         self.invoices, self.orders, self.lines, self.statements = {}, {}, {}, {}
+-        self.effects, self.applied, self.reversals, self.allocations = {}, {}, {}, {}
+-        self.unattributed, self.grants, self.used_links = set(), set(), set()
++        self.applied, self.reversals, self.allocations = {}, {}, {}
++        self.unattributed, self.grants, self.bank_conflicts = set(), set(), set()
+         self.revisions, self.disputes = defaultdict(int), defaultdict(int)
+         self.bank_cash = self.company_fee = 0
+         self.links, self.last_delivery = {}, {}
+@@ -185,6 +186,17 @@
+         key = posting.account, posting.ref
+         if key in self.reversals:
+             if self.reversals[key] != posting:
++                original_event = self.reversals[key]
++                affected = {self.lines[original_event.original].invoice}
++                if posting.original in self.lines:
++                    affected.add(self.lines[posting.original].invoice)
++                for invoice in affected - self.bank_conflicts:
++                    self.bank_conflicts.add(invoice)
++                    self.revisions[invoice] += 1
++                    self.receive_coverage(self.coverage(invoice))
++                    self.notices.append({"ref": key, "invoice": invoice,
++                        "reason": "conflicting reversal; verify source before release",
++                        "to": {"Samuel", "Helen", "Mateo", "Felix", "Anthony"}})
+                 raise ValueError("conflicting bank facts require Samuel")
+             return
+         invoice = self.lines[posting.original].invoice
+@@ -205,7 +217,7 @@
+ 
+     def funded(self, invoice):
+         inv = self.invoices[invoice]
+-        if invoice in self.unattributed or self.credit(invoice) < inv.floor:
++        if invoice in self.bank_conflicts or invoice in self.unattributed or self.credit(invoice) < inv.floor:
+             return set()
+         alloc = self.allocations.get(invoice, {})
+         return {order for order, amount in inv.required.items()
+@@ -264,11 +276,11 @@
+     def missing_due(self):
+         return [m.key for contract,m in self.final_milestones.items()
+                 if self.field_evidence.get(contract,(False,False))[0] and m.key not in self.issued
+-                and self.billing.get(m.key) == "track future"]
++                and self.billing.get(m.key) in (None, "track future")]
+ 
+     def recover_missing(self):
+         for key in self.missing_due():
+-            self.intake(self.current[key],signed=True,due=True)
++            self.intake(self.final_milestones[key[0]],signed=True,due=True)
+             self.recoveries.append(key)
+ 
+     def slot_review(self, invoice, posted, observed):
+@@ -282,11 +294,15 @@
+ 
+     def valid_link(self, draft):
+         inv = self.invoices[draft.invoice]
++        if (draft.balance_revision != self.revisions[draft.invoice]
++                or draft.revision != inv.revision
++                or not 0 < draft.amount <= self.bill_due(draft.invoice, True)):
++            return False
+         return draft.payer == inv.payer and self.links.get(draft.link) == (
+             inv.payer, draft.invoice, inv.revision, draft.amount)
+ 
+     def send_bill(self, invoice, payer, amount, link):
+-        draft = Delivery(invoice,self.invoices[invoice].revision,payer,amount,link,"bill-to on file")
++        draft = Delivery(invoice,self.invoices[invoice].revision,payer,amount,link,"bill-to on file", self.revisions[invoice])
+         if not self.valid_link(draft):
+             return False
+         if draft not in self.outbox:
+@@ -307,7 +323,7 @@
+         if self.last_delivery.get(original) != "hard bounce" or not verified:
+             return False
+         new = Delivery(original.invoice,original.revision,original.payer,original.amount,
+-                       original.link,destination)
++                       original.link,destination,original.balance_revision)
+         if not self.valid_link(new):
+             return False
+         if new not in self.outbox:
