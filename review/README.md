@@ -8,7 +8,13 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
-## Monica Elise Hartwell • §2A adopted; role design pending
+## Monica Elise Hartwell • Founder Approved for role design
+
+4 December 2026. The Operating Founder approved both Council recommendations and approved Monica’s role design upon their incorporation. Employee Charter v0.02 incorporates both and the subsequent signing directive. The matching handoffs are in Arjun’s, Felix’s and Rebecca’s v0.02 charters. Qualification is pending. Personal access, live activation and successful operation of the notification and signing workflow require separate evidence.
+
+[Monica’s approved charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Monica_Elise_Hartwell_S3_Employee_Charter_v0.02.docx) · [Founder decision](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S3_Monica_Founder_Decision_2026-12-04.md) · [Approved SAL-007 §2A](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx) · [Draft policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_GOV-004_Contract_Signatures_and_Customer_Return_v0.00.docx) · [Deferred integrated retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7431285466) · [Arjun’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.02.docx) · [Felix’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Felix_Kim_S08_Employee_Charter_v0.02.docx) · [Rebecca’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Rebecca_Lynn_Foster_S07_Employee_Charter_v0.02.docx)
+
+## Prior filing • §2A adopted before role-design approval
 
 4 December 2026. The Operating Founder approved §2A of Conflicting Execution Evidence v0.01, effective today. Monica’s employee charter v0.01 incorporates the adopted instruction and remains Pending Founder Approval. The Council’s two further recommendations remain proposed. Qualification, access and activation require separate evidence.
 
