@@ -1,2 +1,0 @@
-Reminders emitted on one late wake: 3 ['2026-12-06T23:19:00-06:00', '2026-12-06T23:19:00-06:00', '2026-12-06T23:19:00-06:00']
-Shortfall after two delivery IDs for one bank reversal: 2400 USD; expected 1200 USD
