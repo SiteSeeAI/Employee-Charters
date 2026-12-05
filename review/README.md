@@ -1,12 +1,12 @@
 # Finance department review tracker
 
-[Employee charter register](role-reviews/README.md) · [Employee Markdown files](../employees) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
+[Employee charter register](role-reviews/README.md) · [Employee Markdown files](employees) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
 
 5 December 2026 • Daniel Park, Chief Financial Officer • Two teams and 11 positions
 
 | Item | Edition and disposition | Next owner and evidence |
 |---|---|---|
-| [Finance Department Charter — editable Word](SiteSee_Finance_Department_Charter_v0.04.docx) and [Markdown](../00_Finance_Charter_v0.04.md) | v0.04 — Founder Approved for Role Design | Approval effective 5 December 2026 upon correction of the charter and Employee Manual. |
+| [Finance Department Charter — editable Word](SiteSee_Finance_Department_Charter_v0.04.docx) and [Markdown](00_Finance_Charter_v0.04.md) | v0.04 — Founder Approved for Role Design | Approval effective 5 December 2026 upon correction of the charter and Employee Manual. |
 | [Elise Warren, Billing Specialist — Word](SiteSee_Elise_Warren_F03_Employee_Charter_v0.00.docx) and [Markdown](SiteSee_Elise_Warren_F03_Employee_Charter_v0.00.md) | v0.00 — Pending Founder Approval for role design | Operating Founder decides. Helen Marshall reviews billing, Elise returns invoice status to Felix, Mateo Alvarez accepts deposit evidence and Anthony Mercer accepts the collectible balance. |
 | [Elise’s Council review — Word](SiteSee_Elise_Warren_F03_Council_Review_v0.00.docx) and [Markdown](SiteSee_Elise_Warren_F03_Council_Review_v0.00.md) | v0.00 — advisory review for the Founder | Daniel Park, Elena Brooks and Simone Carter retain Finance, Operations and Sales receiving tests respectively. [Finance test issue](https://github.com/SiteSeeAI/Employee-Charters/issues/7). |
 | [Combined Council review — editable Word](SiteSee_Finance_Department_Council_Review_v0.02.docx) and [Markdown](SiteSee_Finance_Department_Council_Review_v0.02.md) | v0.02 — advisory review complete | Daniel tracks receiving evidence and the [standing Finance test issue](https://github.com/SiteSeeAI/Employee-Charters/issues/7). |

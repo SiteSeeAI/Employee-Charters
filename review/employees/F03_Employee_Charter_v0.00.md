@@ -22,7 +22,7 @@ Decision requested: approve, return for correction or defer this version. Qualif
 
 ## Chain of command
 
-[Approved Finance chain portraits](../review/SiteSee_Finance_Department_Charter_v0.04.docx)
+[Approved Finance chain portraits](../SiteSee_Finance_Department_Charter_v0.04.docx)
 
 ### Who recommends, who decides and who receives the answer
 
