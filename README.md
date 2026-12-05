@@ -1,5 +1,5 @@
-# SiteSee charter archive
+# Governance & Risk charter archive
 
-This branch holds superseded department charters, employee charters and assembled dossiers. Find the published edition in each department’s review folder.
+The `Archived` branch holds the superseded Governance & Risk department charter, employee charters and assembled dossiers. The [department review folder](https://github.com/SiteSeeAI/Employee-Charters/tree/governance-and-risk/review) identifies the published dossier.
 
-- [Governance & Risk archive and file register](governance-and-risk/README.md)
+[Browse the archive and its file register](governance-and-risk/README.md).
