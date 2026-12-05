@@ -1,8 +1,8 @@
 # Finance Department Blueprint
 
-Operating Founder review • Second edition
+Founder approved • Second edition
 
-**v0.01 | Pending Founder Approval of this edition | 5 December 2026**
+**v0.01 | Founder Approved for Finance Department Charter drafting | 5 December 2026**
 
 At 09:00 Central every calendar day, the Operating Founder receives a detailed account of all financial activity. Whenever a financial decision arises, Maya sends it immediately to the Founder by text message first and duplicate email. Each message opens the same current report or decision. The daily reporting cycle never delays a decision.
 
@@ -14,7 +14,7 @@ At 09:00 Central every calendar day, the Operating Founder receives a detailed a
 
 **Review path.** The decision and delivery rules come first. The role and handoff tables identify who acts. The worked cases follow the hotel, photographer and daily report through receipt. The final pages record evidence, outstanding implementation work and the matching flowcharts.
 
-*Sources and terminology.* Operating Founder, Finance Blueprint thread, original directive and 09:00 delivery clarification, 5 December 2026. The directives and accepted Council recommendations are effective within their scope. The entire rewritten edition is submitted for review. SMS = text message.
+*Sources and terminology.* Operating Founder, Finance Blueprint thread, original directive and 09:00 delivery clarification, 5 December 2026. The directives and accepted Council recommendations are effective within their scope. The Founder approved this blueprint on 5 December 2026. SMS = text message.
 
 ## From a financial question to a decision
 
@@ -256,7 +256,7 @@ Disposition at 5 December 2026
 | Policy and knowledge | The new personal-authority and reporting directive is recorded here. Proposed FIN-002 v0.00 carries it into the policy process. Elena owns drafting, Arthur checks the scope, and the Founder reviews the exact wording. Renee publishes approved charter versions. Grace closes implementation on supervisors’ evidence. Arthur links closure to the decision. |
 | Live capability | Qualify each role and verify access, financial records, notification services, recipient authentication, calendar routing and recovery independently. Track source of truth for bank, processor and ledger. A blueprint or test result cannot establish actual delivery. |
 
-**Version record.** v0.00 proposed independent transaction grants and a monthly reporting example. v0.01 incorporates the Founder’s personal decision rights, two-way recommendations and dissent, daily reporting, immediate dual-channel delivery and the Council’s accepted corrections. Blueprint wording is submitted for review. The department charter is a separate later deliverable.
+**Version record.** v0.00 proposed independent transaction grants and a monthly reporting example. v0.01 incorporates the Founder’s personal decision rights, two-way recommendations and dissent, daily reporting, immediate dual-channel delivery and the Council’s accepted corrections. Founder approved v0.01 on 5 December 2026 as the blueprint for drafting the Finance Department Charter. The department charter is a separate later deliverable.
 
 *Sources and terminology.* Operating Founder’s two Finance directives and acceptance of Council advice, 5 December 2026. GOV-002 v0.01 §§1–6 governs policy wording and closure. FIN-002 = proposed policy for Founder financial authority and daily reporting. SMS = text message.
 
