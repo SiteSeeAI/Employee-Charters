@@ -2,7 +2,7 @@
 
 SiteSee AI • Department design • 5 December 2026
 
-**v0.02 — Pending Founder Approval**
+**v0.03 — Pending Founder Approval**
 
 The Founder needs one decision record for each financial choice and an account of the company’s cash every morning. The hotel needs an accurate invoice that identifies the payer and covered properties. The capture provider needs the agreed payment, on time, with a traceable result.
 
@@ -10,7 +10,7 @@ The Founder needs one decision record for each financial choice and an account o
 
 **Basis for review** On 5 December 2026 the Founder said “I approve the Blueprint.” That decision adopted Finance Department Blueprint v0.01 for charter drafting. It preserves the dated operating directives and accepted Council corrections. The Founder’s decision on this department charter is open.
 
-**Scope** Two managers and eight specialists report within Daniel’s department. This edition replaces the v0.01 working draft. The applicable signed-agreement, deposit and reversal controls carry forward. Individual charters follow department approval.
+**Scope** Two managers and eight specialists report within Daniel’s department. This edition revises the v0.02 working draft under the Founder’s 5 December approval of three additional Council controls. The applicable signed-agreement, deposit and reversal controls carry forward. Individual charters follow department approval.
 
 *Page references and terminology.* Finance Department Blueprint v0.01, “Decision and implementation register”; 5 December 2026 Founder decision recorded in Charter Changelog v0.145, “Founder approval of the Finance Department Blueprint.”
 
@@ -123,6 +123,8 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **Mateo — reversal after commitment.** “After a nonrecoverable Harbor travel booking, the bank posts a distinct $400 reversal. If the posting identifies Harbor’s allocation, its available coverage falls to $500 of the required $900. I immediately hold preventable Harbor work, preserve the booking and actual cost, and notify Elena. The common invoice now has $1,100 against its $1,500 gate. I hold new scheduling and preventable work on both orders even if Cedar’s $600 allocation is intact. A separate order on a separate, fully supported $1,200 invoice with an intact $600 deposit can proceed if its own gates are met. If attribution is uncertain I identify every potentially affected order for Elise. I do not erase the commitment or unilaterally charge the hotel.”
 
+**David, Elise and Mateo — refund or reversal.** “David flags any refund against an active deposit. I, Elise, recompute coverage on uncertainty, settlement or verified no effect and send Mateo the invoice and affected orders. Mateo holds preventable work. Aaron acknowledges the hold against the actual schedule. Beatrice checks the current order immediately before dispatch. If instructions already went out, she obtains the provider’s status and reports stoppable work and commitments to Mateo. Daniel and Elena separately accept the procedures.”
+
 **Elise and Felix — notice and return.** “I alert Mateo, Helen and Felix immediately and open the financial exposure through Daniel and Maya. A replay of the same bank event links the prior reversal. Two distinct posting references can both reverse funds. In this example Audrey assigned Darius Malcolm Whitaker as group communicator. Felix gives Darius the order-specific effect and next update. The communicator tells the hotel the confirmed scope and revised status, with the current action link if needed. Only the empowered owner promises a date after Operations confirms it.”
 
 **Felix — pending acceptance.** “Mateo’s queue receives the correction Saturday at 09:00 Central. If he names Elena as the decision owner and 16:00 as the next update, I retain follow-up and chase that update. If there is only an acknowledgment at 21:00, I escalate to Elena. Elise’s supported billing proceeds on its own receipt. I close Cedar’s correction only when Mateo accepts the corrected order and version.”
@@ -135,7 +137,7 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **Lydia — Provider installment.** “Owen assigns me the exact authorized instruction and records my receipt separately from David’s. Immediately before submitting, I verify currency, amount, beneficiary, destination, current version and permanent obligation. I send once. If the processor times out, I retain that attempt under the assignment, obligation and installment. If the provider asks for a different bank while the result is unknown, I block resubmission to either bank. David verifies the change through a previously verified contact. Owen investigates the original reference. Confirmed payment closes that installment. Confirmed no effect permits fresh validation and a new personal decision on the changed instruction. An unresolved result stays open with a next update.”
 
-**Owen — Pre-shoot advance confirmation.** “I send Mateo the assignment, installment, amount, verified payment result, reference and time. Mateo acknowledges the advance against that assignment before fieldwork. Queue acceptance or unknown bank outcome cannot release the shoot. Irene posts the supported movement, Samuel independently reconciles it, and Helen accepts or assigns the difference.”
+**Owen — Pre-shoot advance confirmation.** “I match the processor transaction, amount and currency against every installment already credited. A reused receipt cannot clear another advance. For an explicitly authorized combined transfer, all allocations must reconcile to its amount without overlap. Samuel checks independently. I send Mateo the assignment, installment, amount, verified payment result, reference and time. Mateo acknowledges the advance against that assignment before fieldwork. Queue acceptance or unknown bank outcome cannot release the shoot. Irene posts the supported movement, Samuel independently reconciles it, and Helen accepts or assigns the difference.”
 
 **Beatrice and David — closeout.** “I, Beatrice, timestamp all fieldwork complete and all required assets checked in across the job, Friday at 15:20 Central. The 24-elapsed-hour payment deadline is Saturday at 15:20. David checks final deliverables and all expense receipts. The final $1,200 plus $40 eligible parking is a distinct installment. I, David, recommend paying the fixed portion if allowed because the parking receipt is missing. Owen recommends holding under the existing terms. Daniel preserves both views and the original deadline. Maya immediately presents the options, consequence and pending evidence. Only an explicit Founder disposition consistent with the applicable obligations can change the instruction. No silent split or clock restart. On receipt correction, I validate the $1,240, seek exact authorization and Owen separately assigns Lydia. Record execution time and settlement time. Escalate an approaching or missed deadline immediately and preserve the actual outcome.”
 
@@ -176,9 +178,30 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **David and Maya — Founder financial decision.** “At 09:02 I, David, identify a new refund deadline while Owen is still awaiting a statement. I recommend a temporary hold because the original transfer may have settled. Owen provisionally recommends a hold because Samuel is obtaining the missing statement, due for update at 09:15. If Owen has yet to respond, Daniel forwards the case immediately, records Owen’s review as pending and attaches it when received. Daniel states his view from the available balance. I, Maya, show the missing view or evidence explicitly, recommend holding the payment and initiate a distinct SMS plus duplicate email immediately. My secure link opens the exact decision. I retain any dissent and append later evidence. A report receipt, either channel’s delivery or the passing deadline cannot authorize a payment.”
 
-**Reporting cutoff and delivery time.** The blueprint proposed the cutoff. FIN-002 v0.00 §4, adopted 5 December 2026, now directs Finance to use the previous complete Central calendar day, midnight inclusive through the next midnight exclusive. Mark later material events separately with their as-of time. Keep one due report per local date across daylight-saving changes and restart. Send the available report at 09:00 even when incomplete or a reviewer is unavailable, identify what remains unverified, and issue the linked correction. If a wake is late, report actual dispatch and escalate the missed deadline.
+**Reporting cutoff and delivery time.** The blueprint proposed the cutoff. FIN-002 v0.00 §4, adopted 5 December 2026, now directs Finance to use the previous complete Central calendar day, midnight inclusive through the next midnight exclusive. Mark later material events separately with their as-of time. Keep one due report per local date across daylight-saving changes and restart. Send the available report at 09:00 even when incomplete or a reviewer is unavailable, identify what remains unverified, and issue the linked correction. On recovery Miles compares expected Central reporting dates with issued reports. Daniel verifies each missing period. Maya reconciles earlier channel attempts and delivers each overdue dated report once with actual dispatch times. Today’s report and urgent decisions continue on time. If a wake is late, report actual dispatch and escalate the missed deadline.
 
 *Page references and terminology.* FIN-002 v0.00 §4 = adopted financial reporting period. Finance Blueprint v0.01, “Immediate notices and decision history,” “The 09:00 daily financial report” and “Decision and implementation register”; Founder directives, 5 December 2026. SMS = text message.
+
+## Financial forecast plan for 2027
+
+**2027 monthly forecast plan • Founder direction, 5 December 2026.** January $5,000, February $7,500, March $9,000 and April $10,500. Continuing the March–April increase of $1,500 per month gives May $12,000, June $13,500, July $15,000, August $16,500, September $18,000, October $19,500, November $21,000 and December $22,500. Annual forecast $170,000. Miles reports forecast versus actual on the stated basis. Daniel takes the relationship to the Manual’s January objective and the outstanding measurement choices through Maya to the Founder.
+
+| Month | Forecast in US dollars |
+|---|---|
+| January | $5,000 |
+| February | $7,500 |
+| March | $9,000 |
+| April | $10,500 |
+| May | $12,000 |
+| June | $13,500 |
+| July | $15,000 |
+| August | $16,500 |
+| September | $18,000 |
+| October | $19,500 |
+| November | $21,000 |
+| December | $22,500 |
+
+*Page references and terminology.* Operating Founder, Finance Department Charter thread, 5 December 2026. May–December extend the $1,500 monthly increase. Annual total is the sum of the twelve monthly forecasts.
 
 ## Operating measures and receiving decisions
 
@@ -200,7 +223,7 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **Receiver-side verification.** In Stage 2 Web Workflow Pilot v0.02, “Rejected change and recovery,” Nolan checks the actual Sales receipt for the selected hotel. Ethan owns defect intake, Naomi checks the connector and Eric repairs the receipt template. Zachary independently retests and Nolan checks the corrected receipt. Leah verifies technical readiness and Adrian business readiness. Celeste coordinates separate Founder release through Maya, Sienna deploys and Jasper observes. Marcus authorizes eligible independent content and Amara publishes on its own record. Apply the same test here: Felix fixes a copied field from the signed annex, Monica resolves conflicting source terms, and each affected receiver checks the actual replacement. Source tests alone cannot close a handoff.
 
-**Edition and evidence.** The v0.01 draft provided the separate billing and fulfillment intakes, receiving decision and reversal notice. This v0.02 adds the complete department design. The unchanged 18-test synthetic suite passed. Four additional synthetic checks exposed incomplete urgent routing, report-channel evidence, conflict blocking and order-level allocation. The Council review and Finance test issue retain the observations and outstanding retests. No activation or supervisor acceptance is recorded. The Founder decides the charter design and January measurement choices separately. FIN-002 wording, reporting period and delivery time already have recorded authority.
+**Edition and evidence.** The v0.01 draft provided the separate billing and fulfillment intakes, receiving decision and reversal notice. The v0.02 draft added the complete department design. The Founder approved the three further Council recommendations on 5 December 2026. The full charter remains pending. The unchanged 18-test synthetic suite passed. Four additional synthetic checks exposed incomplete urgent routing, report-channel evidence, conflict blocking and order-level allocation. The Council review and Finance test issue retain the observations and outstanding retests. No activation or supervisor acceptance is recorded. The Founder decides the charter design and January measurement choices separately. FIN-002 wording, reporting period and delivery time already have recorded authority.
 
 *Page references and terminology.* FIN-002 = approved Founder Financial Authority and Daily Reporting letter. Governance & Risk v0.05 §§4–5; GOV-002 v0.01 §§1–6 = recording decisions, wording approval and closure. Sources, versions and sections in each page footer apply to its narrative and controls.
 
@@ -250,7 +273,7 @@ flowchart TD
     e["Felix repairs copied field · Monica resolves disputed source"]
     f["Deposit confirmation • Elise · Match bank posting and exact Founder allocation"]
     g["Mateo checks 50% invoice gate, covered order, · accepted scope, availability and crew"]
-    h["Hold affected work • Mateo · Elise investigates; Darius updates hotel"]
+    h["Hold affected work • Mateo · Aaron receipts hold; Beatrice rechecks dispatch"]
     i["Aaron schedules eligible order · Owen confirms advance before fieldwork"]
     j["Collectible balance • Anthony · Exclude SiteSee fee"]
     a -->|"Terms cleared and signed"| b
@@ -265,7 +288,7 @@ flowchart TD
     f -->|"Wrong payer or pending"| h
     g -->|"Below threshold or incomplete"| h
     g -->|"Gates satisfied"| i
-    i -->|"Reversal; preserve commitment"| h
+    i -->|"Refund or reversal; preserve commitment"| h
 ```
 
 *Page references and terminology.* Shared Handoff Register v0.85, Finance receipts; Finance Department Blueprint v0.01, matching case and decision flow; Founder directives, 5 December 2026. SMS = text message.
@@ -286,7 +309,7 @@ flowchart TD
     h["Lydia verifies current terms and submits once · Outcome confirmed?"]
     i["Hold, reconcile original reference · David revalidates any changed destination"]
     j["Processor result / ledger entry / reconciliation · Irene → Samuel → Helen"]
-    k["Pre-shoot advance confirmation · Owen → Mateo before fieldwork"]
+    k["Pre-shoot advance confirmation · Owen matches unused transfer allocation → Mateo"]
     a -->|"Accepted obligation"| b
     b -->|"Advance"| c
     b -->|"Final"| d
@@ -320,7 +343,7 @@ flowchart TD
     h["Maya → Simone → responsible manager · Monica checks notice; Felix tracks orders"]
     i["Maya → Daniel → Owen → David · Owen assigns Lydia if approved"]
     j["Lydia submits once; Irene posts · Samuel reconciles; Helen reviews"]
-    k["Darius communicates actual disposition · Felix obtains each affected receipt"]
+    k["Darius communicates actual disposition · Elise recomputes deposit; Mateo holds affected orders"]
     a -->|"Commercial question"| b
     a -->|"Monetary question"| c
     c -->|"Check prior effects"| d
@@ -352,7 +375,7 @@ flowchart TD
     e["Daily detailed financial report • 09:00 Central · Maya sends SMS first, then duplicate email"]
     f["Both channel outcomes verified?"]
     g["Maya reconciles uncertain sends · Retry failed channel only"]
-    h["Preserve dated report and receipts · Send linked correction when verified"]
+    h["Miles checks expected dates; Daniel verifies gaps · Maya sends missing dated reports once; records actual time"]
     i["09:02 new financial question · Worker → manager → Daniel → Maya"]
     j["Founder financial decision • immediate · Maya uses a separate current decision link"]
     k["Return exact disposition through chain · Named executor and independent reconciliation"]
