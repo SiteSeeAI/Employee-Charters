@@ -8,6 +8,12 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Monica Elise Hartwell (S3) — contract administration
+
+4 December 2026. Employee Charter v0.00 and seven-pass review v0.00 filed on Sales. Pending Founder Approval for role design. Monica reports to Simone Carter and supervises Arjun Mehta. Her clearance authorizes an exact signature assignment. Her separate administrative acceptance identifies the executed source for Felix Kim, who reports to Rafael Cole. A proposed amendment covers continuity of a disputed envelope before and after intake acceptance. The current approved conflicting-evidence policy remains v0.00. Qualification is pending. Personal access and live activation require separate evidence. Simone is the one Sales employee still awaiting a first draft.
+
+[Employee charter — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Monica_Elise_Hartwell_S3_Employee_Charter_v0.00.docx) · [Charter — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S3_Employee_Charter_v0.00.md) · [Seven-pass review — Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/SiteSee_Monica_Elise_Hartwell_S3_Seven_Pass_Review_v0.00.docx) · [Review — Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/role-reviews/S3_Monica_Elise_Hartwell_Seven_Pass_Review_v0.00.md) · [Proposed policy — Word](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx) · [Deferred integrated retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+
 ## Audrey K. Sullivan (S2) — Founder Approved for role design
 
 4 December 2026. The Operating Founder replied “All are Approved” in Audrey’s charter thread. Employee Charter v0.01 incorporates the three final Council revisions. Operations clears all photography in writing before signature. Simone owns coverage if Audrey is unavailable. A renewal conditional on adding a property at the same price returns to Audrey for assignment, qualification and a Founder price decision. SAL-008 v0.01 incorporates the third case and is effective 4 December. Qualification is pending. Access and live activation remain unverified. The full-team retest is deferred.
