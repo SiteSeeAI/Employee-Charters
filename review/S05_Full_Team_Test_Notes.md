@@ -19,4 +19,4 @@
 
 Yara Haddad can use the first two observations in role assessment. Zachary Stone can check timer recovery and duplicate dispatch in the configured test systems. Audrey K. Sullivan owns business readiness. The exercise evidence includes no production send or qualification decision.
 
-**Evidence.** *SiteSee Anika Shah Blind Exercise*, `scoring/assessment.md`, “Timing and follow-up outside the score,” and criteria 1–2, 5–6, 9–11. *SiteSee Anika Shah Simulation*, `results/results.json`, overlapping retries and the first red-team test. [Anika Shah Employee Charter v0.01, §§4–7 and 9–12](../employees/S05_Employee_Charter_v0.01.md)
+**Evidence.** *SiteSee Anika Shah Blind Exercise*, `scoring/assessment.md`, “Timing and follow-up outside the score,” and criteria 1–2, 5–6, 9–11. *SiteSee Anika Shah Simulation*, `results/results.json`, overlapping retries and the first red-team test. [Anika Shah Employee Charter v0.01, §§4–7 and 9–12](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S05_Employee_Charter_v0.01.md)

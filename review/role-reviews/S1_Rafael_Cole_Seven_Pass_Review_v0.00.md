@@ -20,7 +20,7 @@ A Representative transfer receipt closes the sender’s delivery. Kiara accepts 
 
 *Authority and evidence.* Structure v2.4, Sales register. Manual v1.8, Rafael and seven named profiles. Sales v0.06 §§5–6, 8, 11–14, approved 2 December 2026. Shared Handoff Register v0.68, acquisition rows. Architecture v1.6 §§4–6.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
 
 
 ## Three paper tests and the Council’s findings
@@ -35,7 +35,7 @@ A Representative transfer receipt closes the sender’s delivery. Kiara accepts 
 
 *Authority and evidence.* Shared Handoff Register v0.68, Prospect reply, Qualification decision, Discovery assignment and Enterprise allocation. Sales v0.06 §§6 and 11.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
 
 
 ## Council review of the manager’s draft

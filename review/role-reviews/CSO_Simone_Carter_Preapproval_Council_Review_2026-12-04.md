@@ -26,4 +26,4 @@ Simone’s charter covers an unavailable Rafael or Audrey. The same page gives n
 
 Authority: Simone v0.00, “When a manager is unavailable”; CEO Charter v1.1 §§3–4, “Delegation record and revocation” and “Material incidents and executive continuity”; Standing Instructions v0.02 §§1–4; Founder’s exclusive signing directive of 4 December. Affected records: Simone’s charter and overall decision chart; Maya’s existing continuity procedure supplies authority.
 
-[Simone’s charter v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/CSO_Employee_Charter_v0.00.md) · [Founder-approved Sales Territory Assignment v0.05](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.05.docx)
+[Simone’s charter v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/CSO_Employee_Charter_v0.00.md) · [Founder-approved Sales Territory Assignment v0.05](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.05.docx)

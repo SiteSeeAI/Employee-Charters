@@ -23,7 +23,7 @@ In Case 1, the quote prices each hotel separately and the director conditions pu
 
 **Proposed proof correction.** Hana retains the original words and the applicable order terms. Monica holds both signatures if both orders are a condition. If the buyer expressly accepts each site independently under the offered terms, Monica can clear the supported order. For ambiguity the authorized communicator consults existing correspondence and asks one focused question only if needed. A request to alter the terms follows the existing change case.
 
-**Tradeoff and owner.** One clause comparison by Hana and Monica prevents premature signature and billing. Requiring two orders on every account would delay valid standalone purchases. Audrey owns the worked example. Approve the clarification with the charter. [Leena v0.01, Case 1, approved 4 December](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S23_Employee_Charter_v0.01.md) · [Sales Charter v0.06 §§6–7 and 14](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)
+**Tradeoff and owner.** One clause comparison by Hana and Monica prevents premature signature and billing. Requiring two orders on every account would delay valid standalone purchases. Audrey owns the worked example. Approve the clarification with the charter. [Leena v0.01, Case 1, approved 4 December](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S23_Employee_Charter_v0.01.md) · [Sales Charter v0.06 §§6–7 and 14](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)
 
 ## 3. Which event proves whether purchasing authority was current?
 

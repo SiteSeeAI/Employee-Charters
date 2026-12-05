@@ -12,7 +12,7 @@ The Operating Founder approved this role design on 4 December 2026.
 
 *Authority and evidence.* Employee Manual v1.8, Rafael Cole profile, “Position purpose” and “Inputs outputs and acceptance.” Sales Department Charter v0.06 §§5–6, 8 and 12. The Founder approved the parent on 2 December 2026.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)
 
 *Page references.* S1 = Rafael Cole • Acquisition Manager
 
@@ -38,7 +38,7 @@ Simone reports to Maya Bennett. Simone owns the Sales outcome and reviews my rol
 
 *Authority and evidence.* Structure v2.4, “Sales and database management” and Sales reporting register. Employee Manual v1.8, Sales and Rafael Cole profiles. Sales v0.06 §§8–10.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)
 
 
 ## Acquisition management
@@ -63,7 +63,7 @@ Sales manager. Simone Carter owns my role content. The Operating Founder decides
 
 *Authority and evidence.* Employee Manual v1.8, Rafael Cole profile, “Access performance and escalation,” “Principal responsibilities,” “Decisions and role boundaries,” “Enterprise routing.” Structure v2.4, Sales reporting register. Sales v0.06 §§5–10. Portfolio Master v0.03 §§1–3.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)
 
 *Page references.* S1 = Rafael Cole • Acquisition Manager  ·  IDs = record identifiers
 
@@ -86,7 +86,7 @@ I issue a versioned assignment with its trigger, property, service, permitted ac
 
 *Authority and evidence.* Rebecca v0.01, routine existing-account offers, and Gabriel v0.03, existing offers. Founder decision of 4 December 2026 in Rebecca’s charter thread. Nadia v0.03 §§4–5. Wesley v0.01 §§4–5. Tobias v0.01 §§4–7. Felix v0.01, “A hotel inquiry Lucia can accept.” Lucia v0.01 §§4–5. Kiara v0.01 §§4–5. Martin v0.01, “What Anika and Mateo receive.” Shared Handoff Register v0.70, acquisition rows and “Existing account offer.” Sales v0.06 §§5–7, 13–14.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Rebecca](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S07_Employee_Charter_v0.01.md) · [Gabriel](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S06_Employee_Charter_v0.03.md) · [Nadia](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S01_Employee_Charter_v0.03_with_Standing_Instructions_2026-12-03.md) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Felix](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S08_Employee_Charter_v0.01.md) · [Lucia](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S09_Employee_Charter_v0.01.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Rebecca](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S07_Employee_Charter_v0.01.md) · [Gabriel](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S06_Employee_Charter_v0.03.md) · [Nadia](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S01_Employee_Charter_v0.03_with_Standing_Instructions_2026-12-03.md) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Felix](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S08_Employee_Charter_v0.01.md) · [Lucia](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S09_Employee_Charter_v0.01.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
 
 
 ## Outbound transfer and qualified reserve
@@ -107,7 +107,7 @@ For a disputed record, Felix compares dated sources. I supply evidence from my q
 
 *Authority and evidence.* Sales v0.06 §§5, 5A–5B, 12–13A. Graham and Marisol v0.02, “Distribute qualified stock” and “Replace a released slot once.” Shared Handoff Register v0.70, Representative transfer, Representative assignment, Queue disposition and Lead allocation decision. SAL-002 v0.04 §§1–4. SAL-005 v0.05 §2 item 15.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.04.docx)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.04.docx)
 
 *Page references.* SAL-002 = territory, allocation and capacity  ·  SAL-005 = inbound handling and promised replies
 
@@ -130,7 +130,7 @@ For each service at a named property, I read Kiara’s dated evidence against Si
 
 *Authority and evidence.* Sales v0.06 §§6, 6A, 13–14. Kiara v0.01 §5 and individual review v0.00, “When a mandate changes.” Martin v0.01, “The receipt I return to Rafael.” Shared Handoff Register v0.70, Qualification decision, Discovery assignment, Enterprise allocation. SAL-003 v0.06 §§1–4.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md)
 
 *Page references.* SAL-003 = buying mandate and group ownership
 
@@ -151,7 +151,7 @@ At the signed-agreement boundary Monica accepts the executed version and Felix r
 
 *Authority and evidence.* Felix v0.01, “When a stage or owner may change.” Tobias v0.01 §5, “Felix’s entry in the official Sales record.” Shared Handoff Register v0.70, Stage change evidence, Enterprise allocation and Accepted record. Sales v0.06 §§1–4, 8, 11–14. Architecture v1.6 §§4–6.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Felix](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S08_Employee_Charter_v0.01.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Felix](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S08_Employee_Charter_v0.01.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
 
 
 ## Open decisions, service clocks and recovery
@@ -170,7 +170,7 @@ Resume from the durable task and latest version. Match each inbound event, scope
 
 *Authority and evidence.* Standing Instructions v0.02, “Give the recipient the action link” and decision procedure §§1–5. GOV-001 v0.01, “Who decides” and “While a decision is pending.” GOV-002 v0.01 §§1–6. Maya’s CEO Charter v1.1 §§3–4, 11. Sales v0.06 §11. Architecture v1.6 §§4–5, 9 and “Event driven maintenance and reactivation.”
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [GOV-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-002_Turning_Founder_Decisions_into_Policy_v0.01.docx)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [GOV-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-002_Turning_Founder_Decisions_into_Policy_v0.01.docx)
 
 *Page references.* CEO = Chief Executive Officer  ·  GOV-001 = coworker review and escalation  ·  GOV-002 = turning Founder decisions into policy
 
@@ -189,7 +189,7 @@ Technology provisions only approved acquisition queue, opportunity decision and 
 
 *Authority and evidence.* Portfolio Master v0.03 §§8–12. Sales v0.06 §§5B, 8, 11–12. Governance and Risk v0.04 §4.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)
 
 
 ## When the form loses the hotel name
@@ -210,7 +210,7 @@ I check Felix’s corrected assignment against the original hotel selection, the
 
 *Authority and evidence.* Portfolio Master v0.03 §§8–12. Sales v0.06 §§5B, 8, 11–12. Governance and Risk parent v0.03 §4 and approved successor v0.04. Stage 2 Web Workflow Pilot v0.02, return R01–R08 and content route. Charter Program Blueprint v0.14, “Keep three working records.” Sales issue 2, full-team retest.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578)
 
 *Page references.* SAL-005 = inbound handling and promised replies  ·  R01 = business finding  ·  R08 = release after retest
 
@@ -229,7 +229,7 @@ Felix checks the scoped decision and Martin’s receipt, then writes the support
 
 *Authority and evidence.* Paper case, all times Central Standard Time. Shared Handoff Register v0.70, Photography research, Qualification decision, Discovery assignment and Stage change evidence. Kiara v0.01 §5. Martin v0.01, “The receipt I return to Rafael.” Sales v0.06 §§5B–7.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Kiara](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Martin](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S04_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md)
 
 
 ## Case 2   One reply, two buying decisions
@@ -246,7 +246,7 @@ I follow my platform packet to Audrey’s acceptance. She assigns the defined gr
 
 *Authority and evidence.* Paper case. Shared Handoff Register v0.70, Representative transfer, Qualification decision, Enterprise allocation and Queue disposition. Sales v0.06 §§5A, 6, 13–14. SAL-003 v0.06 §§1–4. SAL-005 v0.05 §2 items 9, 11 and 15.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx)
 
 *Page references.* SAL-003 = buying mandate and group ownership  ·  SAL-005 = inbound handling and promised replies
 
@@ -267,7 +267,7 @@ I record the eventual disposition against Kiara’s version and name the next ow
 
 *Authority and evidence.* Paper case. Wesley v0.01 and Tobias v0.01, Case 3. Shared Handoff Register v0.70, Prospect reply, Qualification decision and “Founder approval of Tobias’s role design and three recommendations”. SAL-005 v0.05 §2 items 1, 3 and 15. Sales v0.06 §11. Sales issue 2, original dispatch retest.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
 
 *Page references.* SAL-005 = inbound handling and promised replies
 
@@ -284,7 +284,7 @@ If the property had no active service, Graham or Marisol would check the current
 
 *Authority and evidence.* Sales v0.06 §§5A, 6A and 13A, Lead requalification and Queue disposition. Shared Handoff Register v0.70, Lead requalification. Founder acceptance of the four Rafael revisions, 4 December 2026.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)
 
 
 ## Overall decision flow
@@ -322,7 +322,7 @@ Every action starts with the effective-policy check. At an uncovered decision se
 
 *Authority and evidence.* Sales v0.06 §§5–6, 8, 11, 13–14. Shared Handoff Register v0.70, Qualification decision, Discovery assignment and Enterprise allocation. Standing Instructions v0.02 §§1–5.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
 
 
 ## Case 1   Local discovery
@@ -355,7 +355,7 @@ Martin’s receipt identifies Lakeview, photography, the accepted assignment ver
 
 *Authority and evidence.* Sales v0.06 §§5B–7. Shared Handoff Register v0.70, Qualification decision, Discovery assignment and Stage change evidence.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)
 
 
 ## Case 2   Local and group purchasing
@@ -426,7 +426,7 @@ A due customer update and an overdue internal disposition have separate evidence
 
 *Authority and evidence.* Wesley v0.01 and Tobias v0.01, Case 3. Shared Handoff Register v0.70, Prospect reply. Sales v0.06 §11. Sales issue 2, full-team dispatch retest.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md) · [Full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578) · [Wesley](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S02_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.md) · [Tobias](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S10_Employee_Charter_v0.01.md)
 
 
 ## Case 4   Requalify the declined service
@@ -458,4 +458,4 @@ An existing active property keeps its representative, communicator and single sl
 
 *Authority and evidence.* Sales v0.06 §§5A, 6A and 13A. Shared Handoff Register v0.70, Lead requalification and Queue disposition.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.70.md)

@@ -20,7 +20,7 @@ A correct submission can still produce “Hotel Group” on Sales’ receipt. Lu
 
 **Authority and evidence.** Manual v1.8, Felix and Lucia profiles · Structure v2.4, “Sales and database management” · Stage 2 Web Workflow Pilot v0.02, return case and Founder decisions 1–2 · Sales v0.06 §§5–6, 13 · SAL-003 v0.06 §§3–4 · SAL-005 v0.05 §2.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** S08 = Felix Kim, Sales Record Administrator  •  SAL-003 = multi-property sales accounts  •  SAL-005 = inbound inquiry handling
 
@@ -46,7 +46,7 @@ These are design walkthroughs of the parent’s worked terms. They supply expect
 
 **Authority and evidence.** Sales v0.06 §§1–4, 11 and 14 · Shared Handoff Register v0.63, Executed return through Dated promise · Finance and Operations v0.00, “Handoff to develop” · Founder decisions 30 November (signature), 1 December (dated obligations) and 2 December 2026 (deposit and Sales charter).
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.63.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.63.md)
 
 ---
 
@@ -70,7 +70,7 @@ Closing billing and fulfillment together can hide a separate promise. Felix link
 
 **Authority and evidence.** Sales v0.06 §§2A–4, 11 · SAL-003 v0.06 §§3–4 · Architecture v1.6 §§4–5 and 9 · Founder dated-promise and deposit decisions of 1 and 2 December 2026. Benefits and costs are design assessments, not measured results.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-003 = multi-property sales accounts
 
@@ -98,7 +98,7 @@ The parent already requires a common-source hold. The proposed addition defines 
 
 **Authority and evidence.** Approved and Drafts inventories, SiteSee-Corporate-Policy, 4 December 2026 · Sales v0.06 §§1–4, 11 · Shared Handoff Register v0.63, Accepted record and Dated promise · Standing Instructions v0.02. The three policy passes each received at least 45 seconds.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.63.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)  [Policy drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Drafts)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.63.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)  [Policy drafts](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Drafts)
 
 **Page references.** SAL-001 = Sales policy on photographer commitment  •  SAL-002 = Sales territory assignment  •  SAL-003 = multi-property sales accounts  •  SAL-004 = scope changes and repricing  •  SAL-005 = inbound inquiry handling  •  SAL-006 = draft signature envelope reminders  •  SAL-007 = proposed Sales policy for conflicting execution evidence  •  FIN-001 = photography holds and electronic payments  •  GOV-001 = coworker review and decision escalation  •  GOV-002 = draft policy on turning Founder decisions into policy  •  GOV-003 = draft client action links  •  OPS-001 = photography and videography shoots
 

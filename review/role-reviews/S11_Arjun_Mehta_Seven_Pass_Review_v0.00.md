@@ -20,7 +20,7 @@ Remove an incorporated property schedule from the executed original. Even with a
 
 The two-hotel case closes on Monica’s accepted signed master and both schedules. The wording change returns through Monica to the commercial owner. The old route remains traceable through its final disposition and the replacement needs fresh assent and signatures. The timeout leaves Arjun responsible for the next update. A live original is followed to completion. An uncertain search result authorizes neither a new envelope nor a reminder.
 
-[Role charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/employees/S11_Employee_Charter_v0.00.md) · [Policy draft](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-006_Signature_Envelope_Reminders_v0.00.docx) · [Deferred Sales tests](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+[Role charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/employees/S11_Employee_Charter_v0.00.md) · [Policy draft](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_SAL-006_Signature_Envelope_Reminders_v0.00.docx) · [Deferred Sales tests](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 
 
 

@@ -14,7 +14,7 @@ The directions are effective 5 December 2026. Under GOV-002 v0.01 §§1–4, SAL
 
 The Operating Founder approved the corrections following the 31-position Sales exercise. Sales v0.10 governs the four handoffs and recovery of overdue ordinary email. Read the indexed role editions with that dated instruction. The v0.09 signing directions continue under the separate 4 December decision. The simulation does not confer employee qualification, personal access or live activation. The full-team retest remains deferred.
 
-[Editable Word dossier v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.03.docx) · [Sales Department v0.10](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.10.md) · [Department charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.10.docx) · [Reconciliation v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.03.md) · [Scored recovery exercise](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-05/approved-recovery/README.md)
+[Editable Word dossier v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Dossier_v0.03.docx) · [Sales Department v0.10](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.10.md) · [Department charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Charter_v0.10.docx) · [Reconciliation v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/Sales_Dossier_Reconciliation_v0.03.md) · [Scored recovery exercise](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-05/approved-recovery/README.md)
 
 ## Operating Founder decision of 5 December 2026
 
@@ -36,7 +36,7 @@ The Founder approved the corrections following the four-round Sales exercise. Us
 
 4 December 2026. All 31 positions have approved role-design coverage. Twenty-five have individual approval evidence. Six outbound representatives rely on the approved shared design and have no separately filed individual review. The ten representatives share one charter and four have named reviews on file. Rafael Cole, Anika Shah, Arjun Mehta and Tomasz Aleksander Zielinski now have explicit complete-design approval. Qualification, access and live activation are tracked separately for all 31.
 
-[Editable Word dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.02.docx) · [31-position index](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.02.md) · [Founder decisions](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Founder_Decision_2026-12-04.md) · [Blind software evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-04/README.md)
+[Editable Word dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Dossier_v0.02.docx) · [31-position index](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/Sales_Dossier_Reconciliation_v0.02.md) · [Founder decisions](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Founder_Decision_2026-12-04.md) · [Blind software evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-04/README.md)
 
 Sales Department v0.09 adds the Founder’s SMS direction to the v0.08 Council findings. Signing revision v0.07 and the Founder-approved v0.06 base remain available. SAL-005 item 16 is effective 4 December 2026. Price correction, intake and field release follow SAL-001 v0.07, SAL-004 v0.03, SAL-005 v0.06 and OPS-001 v0.01. SAL-002 v0.05 §3 continues to govern exact named representative allocations and service mix.
 
@@ -48,7 +48,7 @@ At first designated receipt of a customer-signed contract, Arjun immediately tex
 
 Record the agreement and version, signer, notice or reminder due time, dispatch time, provider message reference, delivery outcome and signature or cancellation event. An uncertain send requires provider reconciliation before retry. Implementation remains open until the configured signing service and SMS provider produce delivery and cancellation evidence.
 
-[Standing Instructions v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md) · [Arjun v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.04.docx) · [Editable dossier v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.02.docx)
+[Standing Instructions v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md) · [Arjun v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.04.docx) · [Editable dossier v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Dossier_v0.02.docx)
 
 ## Current position index
 

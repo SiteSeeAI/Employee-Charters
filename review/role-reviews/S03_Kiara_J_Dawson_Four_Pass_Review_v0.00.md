@@ -30,7 +30,7 @@ Role design — approved. Individual review — seven passes completed and Found
 
 *Page definitions.* S03 — Kiara J. Dawson, Opportunity Qualifier. CST — Central Standard Time under SiteSee’s business calendar.
 
-[Approved charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Kiara_J_Dawson_S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.docx) · [Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.48.md)
+[Approved charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Kiara_J_Dawson_S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.docx) · [Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.48.md)
 
 ## Four routes into qualification
 
