@@ -1,0 +1,4 @@
+0df72d19100c3521dc96693832c2cc7f47bfd5c6c799b23367255fcedfc16a3d  rev/testwork/key.md
+42245bcb0333caed9faab2933d4c4a9b1df4047f3fc3470fe19107a81dc443b3  rev/testwork/cases.md
+c0e32d69859654305d8ac96e58e6fb7a9c09120a6c4c9695936981a2a377468f  rev/testwork/machine-key.txt
+7d93ef970556b1e6f088dbf3b12da1b6b6034c25ba656b3e1f05713359c34496  rev/testwork/interface.md

@@ -8,6 +8,20 @@ Add Sales test recommendations and retest results to this issue as the departmen
 
 Tobias’s [four-pass review](role-reviews/S10_Tobias_Reed_Caldwell_Four_Pass_Review_v0.00.md) adds the late-reply and in-flight dispatch scenario to the [deferred full-team test](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7392752578).
 
+## Current Sales dossier v0.01 · 4 December 2026
+
+4 December 2026. All 31 positions have approved role-design coverage. Twenty-five have individual approval evidence. Six outbound representatives rely on the approved shared design and have no separately filed individual review. The ten representatives share one charter and four have named reviews on file. Rafael Cole, Anika Shah, Arjun Mehta and Tomasz Aleksander Zielinski now have explicit complete-design approval. Qualification, access and live activation are tracked separately for all 31.
+
+Sales Department v0.08 carries the four approved Council findings. Signing revision v0.07 and the Founder-approved v0.06 base remain available. SAL-005 item 16 is effective 4 December 2026. Price correction, intake and field release follow SAL-001 v0.07, SAL-004 v0.03, SAL-005 v0.06 and OPS-001 v0.01. SAL-002 v0.05 §3 continues to govern exact named representative allocations and service mix.
+
+The independent software runner scored 15/15 in the three locked cases. Two additional recovery probes failed: late wake emitted three simultaneous reminders, and two delivery IDs caused one bank reversal to be counted twice. The detailed Finance and Operations receipt procedures require separate acceptance by Daniel Park and Elena Brooks. Configured-service evidence remains outstanding. The full-team retest remains deferred.
+
+[Editable Word dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.01.docx) · [31-position index](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.01.md) · [Founder decisions](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Founder_Decision_2026-12-04.md) · [Blind software evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/simulations/2026-12-04/README.md)
+
+## Prior recorded editions and decisions
+
+The dated entries below preserve the historical status at the time of filing. Use the current Sales record above for this revision.
+
 ## Sales dossier v0.00 · Reconciled role-design status
 
 4 December 2026. Sales v0.07 carries the Founder’s 4 December signing revision to the department design approved at v0.06 on 2 December. The compilation covers one executive, five managers and 25 specialists. Twenty-one positions have individual design approval, six more have approved shared-design coverage only, and four complete role designs await the Founder. Alpha/Omega v0.01 and the shared representative charter v0.02 each appear once.
