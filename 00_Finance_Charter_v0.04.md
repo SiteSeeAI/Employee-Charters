@@ -2,15 +2,15 @@
 
 SiteSee AI • Department design • 5 December 2026
 
-**v0.03 — Pending Founder Approval**
+**v0.04 — Founder Approved for Role Design**
 
 The Founder needs one decision record for each financial choice and an account of the company’s cash every morning. The hotel needs an accurate invoice that identifies the payer and covered properties. The capture provider needs the agreed payment, on time, with a traceable result.
 
 **Accountable executive** Daniel Park, Chief Financial Officer, reports to Maya Bennett, Chief Executive Officer. Daniel owns the reliability of Finance’s evidence, recommendations, execution controls and reporting. The Operating Founder personally decides every financial matter and authorizes each individual monetary transaction until expressly directing otherwise.
 
-**Basis for review** On 5 December 2026 the Founder said “I approve the Blueprint.” That decision adopted Finance Department Blueprint v0.01 for charter drafting. It preserves the dated operating directives and accepted Council corrections. The Founder’s decision on this department charter is open.
+**Approval record** On 5 December 2026 the Founder said “I approve the Blueprint.” That decision adopted Finance Department Blueprint v0.01 for charter drafting. It preserves the dated operating directives and accepted Council corrections. On 5 December 2026 the Founder approved this department charter for role design upon correcting the 2027 objectives in both the charter and Employee Manual. This edition and Manual v1.9 fulfill that condition.
 
-**Scope** Two managers and eight specialists report within Daniel’s department. This edition revises the v0.02 working draft under the Founder’s 5 December approval of three additional Council controls. The applicable signed-agreement, deposit and reversal controls carry forward. Individual charters follow department approval.
+**Scope** Two managers and eight specialists report within Daniel’s department. This edition carries forward all three Council controls approved in v0.03. The applicable signed-agreement, deposit and reversal controls carry forward. Individual charters follow department approval.
 
 *Page references and terminology.* Finance Department Blueprint v0.01, “Decision and implementation register”; 5 December 2026 Founder decision recorded in Charter Changelog v0.145, “Founder approval of the Finance Department Blueprint.”
 
@@ -25,7 +25,7 @@ The Founder needs one decision record for each financial choice and an account o
 
 Maya receives Daniel’s verified reporting and gives the Founder the exact question, competing recommendations, deadline and consequence. Each specialist works through the manager shown above for financial decisions. Routine evidence goes directly to its named recipient.
 
-*Page references and terminology.* Corporate Manager and Specialist Structure v2.4, “Finance reporting register”; Employee Manual v1.8, Finance profiles. Portraits from the same Manual. F1 = Helen, F2 = Owen. F01–F04 = Irene, Samuel, Elise and Anthony. F05–F08 = Hannah, David, Lydia and Miles; responsibilities are printed under each portrait.
+*Page references and terminology.* Corporate Manager and Specialist Structure v2.4, “Finance reporting register”; Employee Manual v1.9, Finance profiles. Portraits from the same Manual. F1 = Helen, F2 = Owen. F01–F04 = Irene, Samuel, Elise and Anthony. F05–F08 = Hannah, David, Lydia and Miles; responsibilities are printed under each portrait.
 
 ## What each Finance team delivers
 
@@ -41,7 +41,7 @@ Maya receives Daniel’s verified reporting and gives the Founder the exact ques
 | Past-due balance • Anthony | Undisputed amount, due date, history, dispute owner, permitted contact and next action | Helen checks collectible amount and contact ownership. Authorized communicator records dispatch. Elise corrects billing errors. Hold disputed or company-borne fees. |
 | Reconciliation, billing return or collection dispute • Helen | Assigns each task separately, checks corrections against source and identifies unresolved differences | Daniel reviews exposure. Miles receives the accepted reconciliation and specific exceptions. |
 
-*Page references and terminology.* Employee Manual v1.8, Finance profiles, “Principal responsibilities” and “Acceptance and handoff”; Structure v2.4, “Register and fulfill”; Finance Blueprint v0.01, “Who owns the work” and “A capture provider from offer to payment.”
+*Page references and terminology.* Employee Manual v1.9, Finance profiles, “Principal responsibilities” and “Acceptance and handoff”; Structure v2.4, “Register and fulfill”; Finance Blueprint v0.01, “Who owns the work” and “A capture provider from offer to payment.”
 
 ## Planning, payments and executive oversight
 
@@ -56,7 +56,7 @@ Maya receives Daniel’s verified reporting and gives the Founder the exact ques
 
 **Boundaries** Sales owns the commercial agreement, offer and hotel communication. Operations owns provider sourcing, work orders, scheduling and production. Governance reviews disputed terms. Technology owns configuration and release under separate authority. Daniel may assign evidence work within Finance. Changes to price, budget, accounting method, terms, transfers or commitments go to the Founder. Employee charters inherit these limits.
 
-*Page references and terminology.* Finance Blueprint v0.01, “Who owns the work” and “Rules at the point of execution”; Employee Manual v1.8, eight specialist and three leadership profiles; Maya Bennett CEO Charter v1.1 §§3, 11, subject to the Founder’s 5 December 2026 direction.
+*Page references and terminology.* Finance Blueprint v0.01, “Who owns the work” and “Rules at the point of execution”; Employee Manual v1.9, eight specialist and three leadership profiles; Maya Bennett CEO Charter v1.1 §§3, 11, subject to the Founder’s 5 December 2026 direction.
 
 ## One request, one personal decision
 
@@ -141,7 +141,7 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **Beatrice and David — closeout.** “I, Beatrice, timestamp all fieldwork complete and all required assets checked in across the job, Friday at 15:20 Central. The 24-elapsed-hour payment deadline is Saturday at 15:20. David checks final deliverables and all expense receipts. The final $1,200 plus $40 eligible parking is a distinct installment. I, David, recommend paying the fixed portion if allowed because the parking receipt is missing. Owen recommends holding under the existing terms. Daniel preserves both views and the original deadline. Maya immediately presents the options, consequence and pending evidence. Only an explicit Founder disposition consistent with the applicable obligations can change the instruction. No silent split or clock restart. On receipt correction, I validate the $1,240, seek exact authorization and Owen separately assigns Lydia. Record execution time and settlement time. Escalate an approaching or missed deadline immediately and preserve the actual outcome.”
 
-*Page references and terminology.* Finance Blueprint v0.01, “A capture provider from offer to payment”; Employee Manual v1.8, field-vendor payment and Beatrice’s profile; SAL-001 v0.07 §§3–7 (photographer clearance, expenses and payout); OPS-001 v0.01 §§1, 2, 5 (shoot and closeout).
+*Page references and terminology.* Finance Blueprint v0.01, “A capture provider from offer to payment”; Employee Manual v1.9, field-vendor payment and Beatrice’s profile; SAL-001 v0.07 §§3–7 (photographer clearance, expenses and payout); OPS-001 v0.01 §§1, 2, 5 (shoot and closeout).
 
 ## Case 3 • Withdrawal and refund
 
@@ -184,7 +184,7 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 ## Financial forecast plan for 2027
 
-**2027 monthly forecast plan • Founder direction, 5 December 2026.** January $5,000, February $7,500, March $9,000 and April $10,500. Continuing the March–April increase of $1,500 per month gives May $12,000, June $13,500, July $15,000, August $16,500, September $18,000, October $19,500, November $21,000 and December $22,500. Annual forecast $170,000. Miles reports forecast versus actual on the stated basis. Daniel takes the relationship to the Manual’s January objective and the outstanding measurement choices through Maya to the Founder.
+**2027 monthly forecast plan • Founder direction, 5 December 2026.** January $5,000, February $7,500, March $9,000 and April $10,500. Continuing the March–April increase of $1,500 per month gives May $12,000, June $13,500, July $15,000, August $16,500, September $18,000, October $19,500, November $21,000 and December $22,500. Annual forecast $170,000. Miles reports forecast versus actual on the stated basis. These figures are the Founder’s adopted monthly sales revenue objectives as recorded in Employee Manual v1.9, Business direction. Daniel routes any unresolved measurement choices through Maya.
 
 | Month | Forecast in US dollars |
 |---|---|
@@ -207,23 +207,23 @@ Each row uses the shared reference carried by the task, narrative and decision c
 
 **Review and improve.** Helen measures first-delivery billing acceptance (accepted first time ÷ distinct new packets), aging and hours of source rework. She resolves recurring fields with Felix and returns billing defects to Elise. Helen and Mateo review posting-to-coverage and coverage-to-order acceptance separately. Owen tracks hours remaining from original job completion, uncertain outcomes and commitment exposure. Daniel reviews signal-to-Founder dispatch, report due versus actual dispatch, unresolved reconciliation amounts and ages, and forecast versus actual cash and service margin. Owners can correct evidence, staffing or routing within existing authority. New thresholds, policies or financial responses require the applicable decision. These measures are proposed. Existing clocks continue.
 
-**Month end and January.** Miles produces a source-linked business-line close. Helen supplies balances and exceptions, Owen reviews completeness and Daniel verifies recognition, costs, margin and forecast. For the Manual’s objective of at least $20,000 monthly sales revenue by 30 January 2027, show signed sales, invoiced amounts, recognized revenue and cash collected separately. Daniel recommends a basis, covered period, sales-start date and as-of cutoff to Maya for the Founder’s decision. Do not combine invoice and cash on the same sale.
+**Month end and January.** Miles produces a source-linked business-line close. Helen supplies balances and exceptions, Owen reviews completeness and Daniel verifies recognition, costs, margin and forecast. For the Manual’s objective of $5,000 monthly sales revenue by 30 January 2027, show signed sales, invoiced amounts, recognized revenue and cash collected separately. Daniel recommends a basis, covered period, sales-start date and as-of cutoff to Maya for the Founder’s decision. Do not combine invoice and cash on the same sale.
 
 **Receiving signatures still required.** Daniel must accept or return this edition’s Finance intake, allocation, provider, refund and reporting procedures against the actual specimen, including gross payment versus fee. Elena must separately accept or return Mateo’s scoped fulfillment, deposit/reversal, commitment hold, advance confirmation and complete-job evidence procedures. Mateo records eligible orders and Aaron M. Hughes receives the exact scheduling instruction. Simone reconciles Felix’s two independent receipts and the named customer communicator. Each supervisor records version, scope, decision, date, evidence and remaining owner. A pending receipt never becomes approval by elapsed time.
 
 **Release and follow-up.** Supervisor acceptance, individual qualification, named access and live activation each have their own owner, date and evidence. Qualification requires observed role work and independent checking. Access requires named ledger, account and messaging permissions. Live release requires verified bank, processor and ledger results, authenticated decision, notification receipts and independent recovery tests. Renee Walker publishes approved versions, Grace Eleanor Sutton closes implementation on supervisors’ accepted evidence, and Arthur Dean Wells links closure to the policy decision.
 
-*Page references and terminology.* Employee Manual v1.8, “Business direction” and Finance profiles; Finance Blueprint v0.01, “What Daniel verifies for Maya”; Governance & Risk v0.05 §§4–5; Team Charter Blueprint v0.12, “Controls and performance.”
+*Page references and terminology.* Employee Manual v1.9, “Business direction” and Finance profiles; Finance Blueprint v0.01, “What Daniel verifies for Maya”; Governance & Risk v0.05 §§4–5; Team Charter Blueprint v0.12, “Controls and performance.”
 
 ## Authority, verification and revision record
 
 **Approved source and governing decisions.** Finance Blueprint v0.01 approved for drafting on 5 December. Personal financial authority, immediate dual-channel notices, daily delivery and accepted transaction controls derive from the Founder’s dated decisions recorded in that blueprint. FIN-002 v0.00 was examined first on Drafts and then on Approved. The adopted letter dated 5 December confirms the directives, and §4 adopts the previously proposed reporting period. The draft was removed after publication. Arthur links the authority record to subsequent implementation closure. No amendment is proposed.
 
-**Parent standards.** Structure v2.4, “Finance reporting register” and “Register and fulfill,” sets reporting. Manual v1.8 Finance and field profiles set duties. System Architecture v1.6 §§4–6, 9 sets event, task, evidence and recovery design. Maya CEO Charter v1.1 §§3, 4, 11 governs escalation within current Founder limits. Employee Portfolio Master Template v0.03 governs later individual work. Team Charter Blueprint v0.12 is the approved drafting baseline. Use the later dated requirements carried in Team v0.15 and Charter Program Blueprint v0.14 (working draft), including the standing policy check. The program’s development sequence and three working records control filing.
+**Parent standards.** Structure v2.4, “Finance reporting register” and “Register and fulfill,” sets reporting. Manual v1.9 Finance and field profiles set duties. System Architecture v1.6 §§4–6, 9 sets event, task, evidence and recovery design. Maya CEO Charter v1.1 §§3, 4, 11 governs escalation within current Founder limits. Employee Portfolio Master Template v0.03 governs later individual work. Team Charter Blueprint v0.12 is the approved drafting baseline. Use the later dated requirements carried in Team v0.15 and Charter Program Blueprint v0.14 (working draft), including the standing policy check. The program’s development sequence and three working records control filing.
 
 **Receiver-side verification.** In Stage 2 Web Workflow Pilot v0.02, “Rejected change and recovery,” Nolan checks the actual Sales receipt for the selected hotel. Ethan owns defect intake, Naomi checks the connector and Eric repairs the receipt template. Zachary independently retests and Nolan checks the corrected receipt. Leah verifies technical readiness and Adrian business readiness. Celeste coordinates separate Founder release through Maya, Sienna deploys and Jasper observes. Marcus authorizes eligible independent content and Amara publishes on its own record. Apply the same test here: Felix fixes a copied field from the signed annex, Monica resolves conflicting source terms, and each affected receiver checks the actual replacement. Source tests alone cannot close a handoff.
 
-**Edition and evidence.** The v0.01 draft provided the separate billing and fulfillment intakes, receiving decision and reversal notice. The v0.02 draft added the complete department design. The Founder approved the three further Council recommendations on 5 December 2026. The full charter remains pending. The unchanged 18-test synthetic suite passed. Four additional synthetic checks exposed incomplete urgent routing, report-channel evidence, conflict blocking and order-level allocation. The Council review and Finance test issue retain the observations and outstanding retests. No activation or supervisor acceptance is recorded. The Founder decides the charter design and January measurement choices separately. FIN-002 wording, reporting period and delivery time already have recorded authority.
+**Edition and evidence.** The v0.01 draft provided the separate billing and fulfillment intakes, receiving decision and reversal notice. The v0.02 draft added the complete department design. The Founder approved the three further Council recommendations on 5 December 2026. The Founder approved the corrected v0.04 charter for role design on 5 December 2026. The unchanged 18-test synthetic suite passed. Four additional synthetic checks exposed incomplete urgent routing, report-channel evidence, conflict blocking and order-level allocation. The Council review and Finance test issue retain the observations and outstanding retests. No activation or supervisor acceptance is recorded. The Founder retains decisions on outstanding measurement choices. FIN-002 wording, reporting period and delivery time already have recorded authority.
 
 *Page references and terminology.* FIN-002 = approved Founder Financial Authority and Daily Reporting letter. Governance & Risk v0.05 §§4–5; GOV-002 v0.01 §§1–6 = recording decisions, wording approval and closure. Sources, versions and sections in each page footer apply to its narrative and controls.
 
