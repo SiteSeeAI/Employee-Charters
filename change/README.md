@@ -1,5 +1,9 @@
 # Finance change
 
+**6 December 2026 · David Okafor (F06), Payable and Refund Validator, v0.00 — Pending Founder Approval.** Reports to Owen T. Fischer and has no direct reports. [Charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/F06%20Okafor%20David%20Charter%20v0.000.docx) · [Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/F06%20Okafor%20David%20Charter%20v0.000.md) · [Council review in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/F06%20Okafor%20David%20Seven-Pass%20Review%20v0.000.docx) · [Review in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/F06%20Okafor%20David%20Seven-Pass%20Review%20v0.000.md).
+
+The three worked cases passed 14 synthetic design assertions. Design approval, qualification, live access, receiving-owner acceptance and activation are separately open. [Integrated retest](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
+
 **6 December 2026 · Founder approved FIN-004 v0.01 and all four Council safeguards.** [Approved policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx) · [Current charters, shared handoffs and evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md). Live receiving acceptance, access and activation remain open.
 
 [6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · Founder-approved ledger revisions effective 6 December 2026.
