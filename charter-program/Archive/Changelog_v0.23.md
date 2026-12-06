@@ -1,0 +1,175 @@
+# SiteSee charter changelog
+
+Version **v0.23**
+
+## Michael S. Abbott’s initial employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Michael S. Abbott (G01) employee charter and matching editable Word copy | None | v0.00 | Submitted 30 November 2026. Draft for Founder review. Specifies customer and vendor terms comparison, review disposition, response timing and qualification. | [a240826](https://github.com/SiteSeeAI/Employee-Charters/commit/a2408267baf91abdac863a29c1416d29180f33f7) |
+| main | Charter register, editable register and repository guide | Register v0.08, guide v0.22 | Register v0.09, guide v0.23 | Recorded the G01 draft and updated links to the current register. | [7d373e9](https://github.com/SiteSeeAI/Employee-Charters/commit/7d373e90065b1216027fc5f2c3cfbd9bc0c7265e) |
+
+## Founder approval of Cora Nakamura’s employee charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and matching editable Word copy | v0.02 draft | v0.02 approved | On 30 November 2026 the Operating Founder approved the full charter. Qualification, activation and external communication retain their separate decision records. | [905cee5](https://github.com/SiteSeeAI/Employee-Charters/commit/905cee538252a08bcc716a32c6d96d83600dc97a) |
+| main | Charter register, editable register and repository guide | Register v0.07, guide v0.21 | Register v0.08, guide v0.22 | Recorded Cora’s approval and updated the register links. | [8337334](https://github.com/SiteSeeAI/Employee-Charters/commit/83373345c8735303be4c289fcc686d4854d959af) |
+
+## Workday closures during Advent, Lent and Passover
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.12 | v0.13 | Recorded the Founder’s selection of full-period closures on ordinarily scheduled workdays. Working draft for Founder review. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
+| main | Charter repository guide | v0.20 | v0.21 | Linked the updated blueprint and review copy. | [6d1ac24](https://github.com/SiteSeeAI/Employee-Charters/commit/6d1ac24dfe6f94445399afdd07905ff25e405c8e) |
+
+## CST and religious observances
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter Program Blueprint and editable Word copy | v0.11 | v0.12 | Recorded CST and the eleven religious observances named by the Founder. Closure dates within multi-day observances, U.S. holiday details and the precise sending window remain open. Working draft for Founder review. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
+| main | Charter repository guide | v0.19 | v0.20 | Updated the blueprint reference and Word link. | [8d451ba](https://github.com/SiteSeeAI/Employee-Charters/commit/8d451ba4fd76e2c7b275cc7cc9c5eb702c8d0881) |
+
+## Company-wide reply and client messaging hours
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee Charter Program Blueprint and editable Word copy | v0.1 | v0.11 | Recorded the Founder’s 12-hour reply and handoff direction, next-business-morning prospect and client dispatch, and Monday–Saturday hours and holiday closures. Calendar details remain open for confirmation. Working draft for Founder review. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
+| main | Charter repository guide | v0.18 | v0.19 | Linked the company-wide rule and Word copy. | [02fc3ad](https://github.com/SiteSeeAI/Employee-Charters/commit/02fc3adcd2b0866628b3b0a0db19f125fa5c4824) |
+
+## Cora Nakamura review footnotes
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.01 | v0.02 | Added footnotes defining the two hotel examples’ record labels. Draft for Founder review. | [aa8fbf9](https://github.com/SiteSeeAI/Employee-Charters/commit/aa8fbf969477ed553239372d1f3049103fdfb469) |
+| main | Charter register and Word copy, repository guide | Register v0.06, guide v0.17 | Register v0.07, guide v0.18 | Linked the revised review copies. | [2617276](https://github.com/SiteSeeAI/Employee-Charters/commit/26172761655c43621189e8a12176cd9f5f9b75a0) |
+
+## Cora Nakamura revised charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | G04 employee charter and editable Word review copy | v0.00 | v0.01 | Draft for Founder review. Identified the counsel-facing version and attachments at clearance, added the pre-dispatch hold and required reconciliation of an uncertain send. The Founder accepted these drafting recommendations on 30 November 2026. Charter approval is pending. | [9b2099c](https://github.com/SiteSeeAI/Employee-Charters/commit/9b2099c414beec28de8dcf8b12fb9403fa8f90ce) |
+| main | Charter register and Word copy, repository guide | Register v0.05, guide v0.16 | Register v0.06, guide v0.17 | Updated links and Cora’s review status. | [37a9a0e](https://github.com/SiteSeeAI/Employee-Charters/commit/37a9a0eae41d505c4b785173db9c8059e3342c97) |
+
+## Cora Nakamura employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Cora Nakamura (G04) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Applies parent v0.03, C4–C5 and F4 to an authorized referral and a changed agreement and fee ceiling. Qualification sign-off remains open. | [070ba85](https://github.com/SiteSeeAI/Employee-Charters/commit/070ba8521be1099a45d8655ac33c1fc1fc657c2f) |
+| main | Charter register and Word copy, repository guide | Register v0.04, guide v0.15 | Register v0.05, guide v0.16 | Indexed Cora’s initial draft and refreshed the register links. Individual approval is pending. | [5d92c17](https://github.com/SiteSeeAI/Employee-Charters/commit/5d92c176539740f2eb4dc2a43abdd4cf4f436889) |
+
+## Victor Chen employee charter submitted for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Victor Chen (CGR) employee charter and editable Word review copy | Initial | v0.00 | Draft for Founder review, 30 November 2026. Derived from approved parent v0.03. Records F1–F6, both desk checks, qualification and activation prerequisites. | [de482f5](https://github.com/SiteSeeAI/Employee-Charters/commit/de482f5e3f71a87a25640fc24e7ad9850629cb96) |
+| main | Charter register and Word copy, repository guide | Register v0.03, guide v0.14 | Register v0.04, guide v0.15 | Indexed Victor’s initial draft and updated register links. Individual approval is pending. | [631f1d4](https://github.com/SiteSeeAI/Employee-Charters/commit/631f1d41a3d98f8afe90d4d7ca49151755611915) |
+
+## Founder approval of the Governance and Risk parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Governance and Risk department charter and Word copy | v0.03 submitted | v0.03 approved | On 30 November 2026 the Operating Founder approved the complete charter as parent for CGR, G1, G01, G02, G03 and G04. Updated the approval record. | [b53c75f](https://github.com/SiteSeeAI/Employee-Charters/commit/b53c75f85d8926a7487e62283769ee372c21fed2) |
+| main | Charter register and Word copy, repository guide | Register v0.02, guide v0.13 | Register v0.03, guide v0.14 | Recorded the effective parent version and its six-role scope. | [ed7c979](https://github.com/SiteSeeAI/Employee-Charters/commit/ed7c97946a0b455ae67d6338b15a0b16aff3afbb) |
+
+## Governance and Risk consolidated parent charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | Department charter and matching Word review copy | v0.02 | v0.03 | Final text submitted for Founder adoption. F1–F6 retain their accepted scope. Applied Team Blueprint v0.12 and CEO Charter v1.1, checked six roles and both workflows, and identified pending counterpart references. | [ce24bb5](https://github.com/SiteSeeAI/Employee-Charters/commit/ce24bb57812ffb0084ed7b79fba98ae8c13f5a86) |
+| main | Charter register and Word copy | v0.01 | v0.02 | Recorded the exact version and its pending full-text adoption. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
+| main | Repository guide | v0.12 | v0.13 | Linked the new register and parent charter. Pinned the pilot’s historical v0.02 citation in both formats. | [e4865ba](https://github.com/SiteSeeAI/Employee-Charters/commit/e4865ba15a2148b8c0c4d3cff8d15d8caf0f8089) |
+
+## CEO charter approval confirmed
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter register and Word copy | v0.00 | v0.01 | Founder confirmed on 30 November 2026 that Maya Bennett’s CEO charter v1.1 is approved and remains in effect pending a superseding approved revision. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
+| main | Charter repository guide | v0.11 | v0.12 | Linked the updated register and recorded the CEO charter status. | [bd5e346](https://github.com/SiteSeeAI/Employee-Charters/commit/bd5e34605b625c6e2344dd75386bf4549b40efb3) |
+
+## Completed department dossiers
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter repository guide | v0.10 | v0.11 | Recorded the Founder’s single-download requirement for each completed department charter and its full set of employee charters. | [40cd474](https://github.com/SiteSeeAI/Employee-Charters/commit/40cd474e2e501ff98caf7185fdd2de539020749c) |
+
+## Founder adoption of the Team Charter Blueprint
+
+On 30 November 2026 the Operating Founder stated, “I approve the SiteSee Team Charter Blueprint v0.12 as the shared drafting standard for all SiteSee departments.”
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.12 submitted | v0.12 adopted | Recorded the decision on the submitted version. Scope is the complete shared drafting standard for all departments. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
+| main | Charter repository guide | v0.09 | v0.10 | Updated the adoption status. | [15eddd4](https://github.com/SiteSeeAI/Employee-Charters/commit/15eddd4732c1fd555fba4f0784bc84cd8ec1a927) |
+
+## Team Charter Blueprint submitted for adoption
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.11 | v0.12 | Completed the drafting standard, added the CEO source and department adoption record, and preserved approved Stage 2 wording. Full blueprint awaits Founder adoption. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
+| main | Charter repository guide | v0.08 | v0.09 | Updated the blueprint links and decision status. | [d18a200](https://github.com/SiteSeeAI/Employee-Charters/commit/d18a200bcb502a4e61c72765df9c2489753ae111) |
+
+## Stage 2 closeout
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Team Charter Blueprint and editable Word copy | v0.1 (project source) | v0.11 | Incorporated the four Founder-approved insertions and applicability instruction into the reusable outline and worksheet. Other blueprint content retains working-draft status. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Stage 2 web workflow pilot and editable Word copy | v0.01 | v0.02 | Recorded Founder approval of recommendation 2. Both Stage 2 decisions are closed. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+| main | Charter repository guide | v0.07 | v0.08 | Updated current blueprint, pilot and review links. | [c816dc6](https://github.com/SiteSeeAI/Employee-Charters/commit/c816dc601384f82bcc2a9ea962355332a6cfc7fc) |
+
+## Stage 2 Founder disposition
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Stage 2 web workflow pilot and Word review copy | v0.00 | v0.01 | Founder approved version-specific routine web-code authorization through Maya until written delegation. Drafting standard recommended with an applicability clause; Founder decision pending. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
+| main | Charter repository guide | v0.06 | v0.07 | Indexed the revised pilot, Word review copy and decision status. | [9c62dfe](https://github.com/SiteSeeAI/Employee-Charters/commit/9c62dfe2fa09a2542c4bcaf9fc5129a52492e4d2) |
+
+## Stage 2 web workflow pilot
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Stage_2_Web_Workflow_Pilot_v0.00.md and editable Word review copy | — | v0.00 | Two written walkthroughs complete. Production authorizer unresolved. Proposed shared-outline wording awaits Founder review. Existing charter approval states preserved. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
+| main | Charter_Repository_Guide_v0.06.md | v0.05 | v0.06 | Indexed the Stage 2 record and Word review copy. | [ad94c21](https://github.com/SiteSeeAI/Employee-Charters/commit/ad94c2151dc16d9d293bba49f1b19f4aae80348b) |
+
+## Stage 1 company-wide map
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | SiteSee_Charter_Register_v0.00.md and Word review copy | — | v0.00 | Initial register maps all 100 roles across eight units, with existing approvals and unresolved dependencies. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
+| main | Charter_Repository_Guide_v0.05.md | v0.04 | v0.05 | Linked Stage 1 register and Word download. | [92b524d](https://github.com/SiteSeeAI/Employee-Charters/commit/92b524d088eadd39b383e938470f489931e5feab) |
+
+## Word downloads for Founder review
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | review/SiteSee_Governance_and_Risk_Department_Charter_v0.02.docx | — | v0.02 | Added the editable review copy of the existing v0.02 charter. Parent charter confirmation remains pending. | [68b3a9d](https://github.com/SiteSeeAI/Employee-Charters/commit/68b3a9d9f36962096cde10dd347e2ea876e2d169) |
+| main | Charter_Repository_Guide_v0.04.md | v0.03 | v0.04 | Recorded the Founder’s requirement for a Word download with every department and employee charter review. | [82c1584](https://github.com/SiteSeeAI/Employee-Charters/commit/82c1584432ead1583002a5ca7090f58372fd5716) |
+
+## Governance and Risk department charter
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.02.md | v0.01 | v0.02 | Founder accepted F1–F6 on 30 November 2026. Updated the authority table and both cases. Consolidated parent charter awaits confirmation. | [2974168](https://github.com/SiteSeeAI/Employee-Charters/commit/29741685ce65aa671ef7c548994082e440d97eab) |
+| main | Charter_Repository_Guide_v0.03.md | v0.02 | v0.03 | Index updated to the revised charter. | [4a55dc3](https://github.com/SiteSeeAI/Employee-Charters/commit/4a55dc379158d74856fbf1e0481ea0b3640fa724) |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.01.md | v0.00 | v0.01 | Draft for Founder review. Assigned all six roles, traced customer terms and policy maintenance, and recorded six open decisions. Approval pending. | [b69c439](https://github.com/SiteSeeAI/Employee-Charters/commit/b69c439d5abdf9988bd22fbb53392f16f1437132) |
+| main | Charter_Repository_Guide_v0.02.md | v0.01 | v0.02 | Updated the index to the current Governance and Risk draft. | [cec323e](https://github.com/SiteSeeAI/Employee-Charters/commit/cec323ef8ff3203839546b90a0efb7eb879e81f1) |
+
+## Blueprint references
+
+| Branch | Document | Previous | New | Change | Commit |
+| --- | --- | --- | --- | --- | --- |
+| main | Charter_Repository_Guide_v0.01.md | v0.00 | v0.01 | Added both v0.1 blueprints alongside the four original project sources and specified their use in charter drafting and review. | [587061a](https://github.com/SiteSeeAI/Employee-Charters/commit/587061a6e346e7f268bb0032fbe25dd92310ac7c) |
+
+## Initial repository setup
+
+| Branch | Document | Previous | New | Change and status | Commit |
+| --- | --- | --- | --- | --- | --- |
+| corporate-leadership | 00_Corporate_Leadership_Charter_v0.00.md | — | v0.00 | Initial working draft | [87618f8](https://github.com/SiteSeeAI/Employee-Charters/commit/87618f8d33ef3db87781bc1dc50ddb2d38ba5d71) |
+| marketing | 00_Marketing_Charter_v0.00.md | — | v0.00 | Initial working draft | [e2a08cd](https://github.com/SiteSeeAI/Employee-Charters/commit/e2a08cd580352961dec3db476f9c4ba68a5b909d) |
+| sales | 00_Sales_Charter_v0.00.md | — | v0.00 | Initial working draft | [9fd6443](https://github.com/SiteSeeAI/Employee-Charters/commit/9fd644375bdbcb269d1179bd2fe5c4ac454da5bf) |
+| finance | 00_Finance_Charter_v0.00.md | — | v0.00 | Initial working draft | [44827b8](https://github.com/SiteSeeAI/Employee-Charters/commit/44827b8625b74199017f3a0385ae4d6ba949c4d1) |
+| operations | 00_Operations_Charter_v0.00.md | — | v0.00 | Initial working draft | [fec3bea](https://github.com/SiteSeeAI/Employee-Charters/commit/fec3beaf699de27adae05e7cca6f793ff6e3e2fe) |
+| product | 00_Product_Charter_v0.00.md | — | v0.00 | Initial working draft | [f9bee4d](https://github.com/SiteSeeAI/Employee-Charters/commit/f9bee4d7ceed03ebc95d0f12dad8f153a6aa20cf) |
+| technology | 00_Technology_Charter_v0.00.md | — | v0.00 | Initial working draft | [3f1d2d9](https://github.com/SiteSeeAI/Employee-Charters/commit/3f1d2d90fd3d225923cebaa0c4a0c72eb7759d9d) |
+| governance-and-risk | 00_Governance_and_Risk_Charter_v0.00.md | — | v0.00 | Initial working draft | [1c19f76](https://github.com/SiteSeeAI/Employee-Charters/commit/1c19f7615301f8f21f046ccfa804b81d3dc01dfb) |
+| main | Charter_Repository_Guide_v0.00.md | — | v0.00 | Initial repository guide | [926acb7](https://github.com/SiteSeeAI/Employee-Charters/commit/926acb7a8c6624d64a727a6821e619ccd0795bcc) |
