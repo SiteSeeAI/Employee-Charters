@@ -272,7 +272,7 @@ Use the Approved policy branch at the time of action. The dates below identify t
 
 [Finance Department working draft v0.01, receiving procedure awaiting Daniel’s acceptance](../Archive/00_Finance_Charter_v0.01.md)
 
-[Shared Handoff Register v0.84, Finance and Operations receipts and pending reciprocal acceptance](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.84.md)
+[Shared Handoff Register v0.84, Finance and Operations receipts and pending reciprocal acceptance](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.84.md)
 
 [Finance payment policy v0.02, §§1–3, effective 2 December 2026](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-001_Photography_Holds_and_Electronic_Payments_v0.02.docx)
 
