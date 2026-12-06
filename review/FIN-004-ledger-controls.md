@@ -36,3 +36,7 @@ The sender retains each task until the receiver accepts that version or returns 
 ## Three-department receiving exercise · 6 December 2026
 
 [Blind scorecards, first returns, and activation findings](simulations/FIN-004-receiving/README.md). Twenty-four of 33 local model cases passed, six failed and three lacked required receiving evidence. The configured endpoint checks and the separate Finance, Sales and Operations acceptance records remain open.
+
+## Corrected receiving simulation
+
+[Current model and scored retest](simulations/FIN-004-receiving/retest/README.md). The six failures and three evidence gaps passed on regression. All 33 original cases and all 11 fresh blind cases passed. Activation remains on hold pending configured endpoint verification and receiving-owner acceptance.

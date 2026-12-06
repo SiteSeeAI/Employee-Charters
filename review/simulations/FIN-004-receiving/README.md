@@ -56,3 +56,7 @@ python -I -B receiving/exam/score.py receiving/exam/key.json receiving/results/f
 python -I -B receiving/runner/exercise.py < receiving/supplement/specimens.json | cmp - receiving/supplement/first-return.json
 python -I -B receiving/exam/score.py receiving/supplement/key.json receiving/supplement/first-return.json | cmp - receiving/supplement/score.json
 ```
+
+## Corrected receiving simulation
+
+[Current model and scored retest](retest/README.md). The six failures and three evidence gaps passed on regression. All 33 original cases and all 11 fresh blind cases passed. Activation remains on hold pending configured endpoint verification and receiving-owner acceptance.
