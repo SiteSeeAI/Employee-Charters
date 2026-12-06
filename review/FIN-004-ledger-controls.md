@@ -1,0 +1,28 @@
+# Finance ledger controls · 6 December 2026
+The Operating Founder approved four controls for the accounting system. The standing requirement is to inspect the customer register and history when preparing the action and to refresh the affected evidence just before release. [Policy letter FIN-004 v0.00 · wording pending approval](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx). The prior role-design approvals remain in force for their approved scope. The revisions below implement the dated decision and await approval as complete editions.
+
+- Finance Department v0.05 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/SiteSee_Finance_Department_Charter_v0.05.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/00_Finance_Charter_v0.05.md).
+- Elise Warren v0.02 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F03%20Warren%20Elise%20Charter%20v0.002.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F03_Elise_Warren_v0.02.md).
+- Anthony Mercer v0.02 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04%20Mercer%20Anthony%20Charter%20v0.002.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.02.md).
+- Hannah Louise Bell v0.03 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F05%20Bell%20Hannah%20Louise%20Charter%20v0.003.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F05_Hannah_Louise_Bell_v0.03.md).
+
+[Scored first-run evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-reminder/README.md) · [Full Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/FIN-004_Council_Review.md)
+
+## Shared handoffs
+| Shared task | Sender and recipient | Acceptance evidence and next owner |
+|---|---|---|
+| Deposit confirmation | Elise → Mateo | Current payer, invoice and order version, posted receipts/reversals, invoice floor and exact Founder allocation. Mateo records release or hold by order and passes eligible orders to Aaron. Elise owns discrepancy correction. |
+| Collectible balance | Elise → Anthony → named sender | Verified customer, due line, credits, unapplied records, disputes, contact authority and payment link. Sender refreshes immediately before dispatch, records cancel, hold or actual submission and reconciles uncertain delivery. Anthony tracks follow-up. |
+| Ledger event and reconciliation | Irene → Samuel → Helen | One posting per unique source reference and one link per reversal. Samuel reconciles gross receipts, fees and bank settlement. Helen accepts or assigns difference. |
+| Cash forecast | Hannah → Owen or Miles | Dated revised snapshot, verified postings, known unapplied cash and remaining obligations. Acceptance or return on the existing task. |
+
+The sender retains each task until the receiver accepts that version or returns the defect. Pending needs a named owner and next update within 12 elapsed hours. Daniel, Elena and Simone retain Finance, Operations and Sales receiving verification. Qualification, named access and activation remain separate.
+
+## Receiving charter revisions · 6 December 2026
+
+- [00_Sales_Charter_v0.13.md](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/00_Sales_Charter_v0.13.md)
+- [SiteSee_Sales_Department_Charter_v0.13.docx](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.13.docx)
+- [SiteSee_Sales_Department_Dossier_v0.05.docx](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.05.docx)
+- [00_Operations_Charter_v0.02.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/review/00_Operations_Charter_v0.02.md)
+
+[Receiving owners and approval scope](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-receiving-owners.md)

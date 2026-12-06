@@ -1,5 +1,7 @@
 # Finance employee charter register
 
+[6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · revised editions pending Founder approval.
+
 | Role | Current charter | Editable Word | Approval scope |
 | --- | --- | --- | --- |
 | F04 · Anthony Mercer | [v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.01.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) | Founder Approved for Role Design on 5 December 2026. [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Council_Review_v0.00.docx) · [Supplemental Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Supplemental_Council_Review_v0.00.docx). |

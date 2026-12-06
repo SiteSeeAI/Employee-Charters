@@ -1,5 +1,7 @@
 # Finance department review tracker
 
+[6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · revised editions pending Founder approval.
+
 [Employee charter register](role-reviews/README.md) · [Employee Markdown files](employees) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
 
 5 December 2026 • Daniel Park, Chief Financial Officer • Two teams and 11 positions

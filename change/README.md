@@ -1,5 +1,7 @@
 # Finance change
 
+[6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · revised editions pending Founder approval.
+
 ## 5 December 2026 · Anthony Mercer v0.01 approved for role design
 
 The Operating Founder stated “approved charter.” The approval covers Anthony Mercer (F04), Collections Specialist, charter v0.01, including the five Council recommendations tested on the Finance branch. All five cases scored 20/20 on the first blind submission, with zero critical failures. Helen Marshall retains qualification. Named access, Finance and Sales receiving acceptance, and live activation require separate evidence.

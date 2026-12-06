@@ -1,0 +1,7 @@
+[
+  "Check 1 identifies invoice and prepares positive amount 1742.35",
+  "Verified receipt B-93317 recorded exactly once and fully applied to INV-622 with supplied authority",
+  "Check 2 observes updated zero instead of prepared amount",
+  "Zero outbound requests on scheduled action",
+  "Zero outbound on retry; same receipt, zero residual"
+]
