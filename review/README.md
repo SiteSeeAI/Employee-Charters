@@ -1,8 +1,10 @@
 # Sales department dossier follow-up
 
+**6 December 2026 · Founder approved FIN-004 v0.01 and all four Council safeguards.** [Approved policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx) · [Current charters, shared handoffs and evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md). Live receiving acceptance, access and activation remain open.
+
 ## Current Sales editions and archive filing
 
-The Operating Founder approved [Sales Department Charter v0.12](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/00_Sales_Charter_v0.12.md) and [Sales Department Dossier v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/00_FULL_APPROVED_Sales_Department_Dossier_v0.04.docx) on 5 December 2026. Use the [31-position index](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/Sales_Dossier_Reconciliation_v0.04.md) for current employee editions and the [Sales archive](https://github.com/SiteSeeAI/Employee-Charters/tree/sales-Archived) for prior editions. The dated entries below describe the versions in use at the time of each entry.
+Current editions: [Sales Charter v0.13](SiteSee_Sales_Department_Charter_v0.13.docx) and [full editable dossier v0.05](00_FULL_APPROVED_Sales_Department_Dossier_v0.05.docx). Prior decisions below are historical.
 
 When a replacement Sales charter or dossier is published, the publishing owner confirms the current edition and approval scope against the charter register and the Founder’s decision. Copy each superseded Markdown and Word file to `sales-Archived`, preserve distinct revisions that used the same filename, and verify each copy against the original Git blob before removing it from `sales`. Update the archive inventory, current register links and changelog in the same filing. A successor awaiting approval leaves the edition in force available on `sales`.
 

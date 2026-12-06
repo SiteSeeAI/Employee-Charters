@@ -1,6 +1,6 @@
 # SiteSee Sales Department Charter
 
-v0.13 • Pending Founder Approval for this charter wording. Receiving instructions for the four ledger controls approved by the Operating Founder on 6 December 2026. Receiving acceptance and live activation remain open. v0.12 • Founder reply and withdrawal decisions, 5 December 2026. v0.11 • Founder year-end calendar decision, 5 December 2026. v0.10 • Founder handoff and closure decision, 5 December 2026. v0.09 • Founder SMS directive, 4 December 2026. Council findings v0.08, signing revision v0.07 and approved base v0.06.
+v0.13 • Founder Approved for Role Design, 6 December 2026. Receiving instructions for the four ledger controls approved by the Operating Founder on 6 December 2026. Receiving acceptance and live activation remain open. v0.12 • Founder reply and withdrawal decisions, 5 December 2026. v0.11 • Founder year-end calendar decision, 5 December 2026. v0.10 • Founder handoff and closure decision, 5 December 2026. v0.09 • Founder SMS directive, 4 December 2026. Council findings v0.08, signing revision v0.07 and approved base v0.06.
 
 A hotel has signed for two properties. It needs one correct bill when payment comes due and a delivery assignment that identifies what SiteSee owes at each property. Arjun Mehta returns the executed agreement. Monica Elise Hartwell verifies it. Felix Kim records that version once, then tracks separate receipts from Finance and Operations.
 
@@ -83,7 +83,7 @@ At the first ledger check, Elise uses the business name to find the account, ver
 
 ### Operations receives the confirmation
 
-Immediately before releasing scheduling to Aaron, Mateo checks current, scoped ledger evidence against the accepted order. He verifies the common invoice deposit floor, posted funds, reversals and the Founder’s exact current allocation to that order. He records the checked version, time and release or hold. Return a mismatch to Elise with its cause. Other independently covered orders may proceed.
+Immediately before releasing scheduling to Aaron, Mateo checks current, scoped ledger evidence against the accepted order. He verifies the common invoice deposit floor, posted funds, reversals and the Founder’s exact current allocation to that order. He checks source freshness and claims the current order version once. A changed version restarts the check. A failed common floor holds all dependent orders. Record checked version, time and result. Return a mismatch to Elise with its cause. Other independently covered orders may proceed.
 
 Apply the existing 12-hour internal response rule to the Finance-to-Operations handoff. For separate property work orders, Mateo releases only the accepted work orders covered by the paid deposit. For a joint scope, the required fulfillment acceptance and deposit cover the joint work. If a later payment correction puts the deposit below the required amount before work begins, Finance updates Mateo and Operations restores the hold.
 
@@ -91,7 +91,7 @@ Apply the existing 12-hour internal response rule to the Finance-to-Operations h
 
 The 2 December 2026 direction set the 50% common-invoice floor. Elise and Mateo now apply the 6 December 2026 ledger controls to each order and check the effective policy letters. A payment posting, invoice status or matching dollar amount alone cannot release a hotel’s booking.
 
-*Operating Founder decision of 6 December 2026 approving the four two-check ledger controls. Finance Department Charter v0.04, “Shared handoffs and acceptance.” Elise Warren v0.01, “Three handoffs, three receipts.” Anthony Mercer v0.01 §§4–5. FIN-004 designates the new ledger-control letter. Its approval and publication are recorded separately.*
+*Operating Founder decision of 6 December 2026 approving the four two-check ledger controls. Finance Department Charter v0.04, “Shared handoffs and acceptance.” Elise Warren v0.01, “Three handoffs, three receipts.” Anthony Mercer v0.01 §§4–5. FIN-004 v0.01 governs the two checks and the four safeguards effective 6 December 2026.*
 
 ## 3   One agreement and three outcomes
 
@@ -347,15 +347,15 @@ If a customer asks to withdraw from an executed contract, acknowledge receipt an
 
 At preparation Anthony supports the specific legal payer, invoice and collectible lines. On assigned group accounts Audrey confirms the named Sales owner. Felix records any accepted transfer. Immediately before sending, the named communicator and Anthony recheck the current ledger, open receipts and disputes, authority, permitted time, prior dispatch and exact payer-facing link. The sending supervisor verifies the payer view. Cancel a notice for a settled balance. If a new receipt could cover it, hold the notice for Elise to reconcile. Send a supported residual only after fresh checks under the same notice record. Record suppression or actual dispatch and its reference. An incoming message keeps its existing response deadline.
 
-*6 December 2026 Founder ledger decision. FIN-003 v0.00 governs collection notices. FIN-004 identifies the two-ledger-check letter. Anthony Mercer v0.01 §§4–5 and Sales §11 govern sender and timing.*
+*6 December 2026 Founder ledger decision. FIN-003 v0.00 governs collection notices. The sender checks payment-source freshness and submits once under the current obligation version. A changed version reopens verification. Elise resolves only affected lines. If submission has begun, reconcile the provider reference before retrying. FIN-004 v0.01 governs release. Anthony Mercer v0.01 §§4–5 and Sales §11 govern sender and timing.*
 
 ```mermaid
 flowchart TD
  A["Anthony supports payer, invoice and collectible amount"] --> B["Named sender and Anthony recheck immediately before sending"]
  B -->|"Settled"| C["Cancel notice and record suppression"]
- B -->|"Payment may cover debt or evidence changed"| D["Hold and return affected lines to Elise"]
+ B -->|"Payment, feed gap or changed version"| D["Hold and return affected lines to Elise"]
  D -->|"Elise supplies reconciled balance"| A
- B -->|"Supported amount, sender and link current"| E["Verify payer view and issue eligible notice once"]
+ B -->|"Feed current, version claimed, sender and link valid"| E["Verify payer view and issue eligible notice once"]
  E -->|"Result uncertain"| F["Reconcile provider reference before retry"]
 ```
 
