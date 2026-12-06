@@ -1,7 +1,8 @@
 """Synthetic validation paths for the David Okafor role design. No network or banking integration."""
-import sqlite3
+from workflow_model import Workflow, cents
+from validation_types import Instruction
 from datetime import datetime, timedelta, timezone
-from dataclasses import dataclass, replace
+from dataclasses import replace
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 
@@ -12,16 +13,6 @@ def require(name, observed, expected):
 def refund(paid, returned, reversal, retained, attempt, unresolved):
     balance = paid - returned - reversal - retained - attempt
     return balance, 0 if unresolved else max(0, balance), max(0, -balance)
-
-@dataclass(frozen=True)
-class Instruction:
-    obligation: str
-    installment: str
-    beneficiary: str
-    destination_ref: str
-    amount: Decimal
-    currency: str
-    version: int
 
 ADVANCE = Instruction("job-A/photography", "advance", "provider-A", "verified-account-A", Decimal(1200), "USD", 1)
 FINAL = replace(ADVANCE, installment="final", amount=Decimal(1240))
@@ -36,13 +27,16 @@ def provider(request, valid_terms, eligible, authorization, unknown, receipt):
     return "Owen confirms to Mateo" if receipt else "Lydia may submit once"
 
 def advance_evidence(required, settled, attempt_closed, mateo_accepted):
-    # Posting the observed movement and releasing fieldwork have independent recipients.
+    """Single opening snapshot of funding and field readiness; never use as a journal writer.
+    Workflow.observe handles successive cumulative events and records verified increments.
+    """
     posted = settled if settled > 0 else Decimal(0)
     field_ready = settled == required and attempt_closed and mateo_accepted
     eligible_for_fresh_request = max(required - settled, Decimal(0)) if attempt_closed else Decimal(0)
     return posted, field_ready, eligible_for_fresh_request
 
 def schedule_receipts(original_invoice, orders, status, current_funding_clears):
+    """Preview for fully mapped orders only. Workflow.coverage handles versioned receiving events."""
     if status not in {"unknown", "settled", "no effect"}:
         raise ValueError("Unrecognized processor status")
     affected = tuple(o for o, invoice in orders if invoice == original_invoice)
@@ -53,20 +47,14 @@ def schedule_receipts(original_invoice, orders, status, current_funding_clears):
             "Aaron receipts schedule", "Beatrice checks before dispatch")
 
 def receipt_probe():
-    # One settled receipt from a single-installment transfer can clear its own job once.
-    db = sqlite3.connect(":memory:")
-    db.execute("create table allocation(receipt text primary key, installment text, amount integer)")
-    def confirm(receipt, installment, amount):
-        existing = db.execute("select installment, amount from allocation where receipt=?", (receipt,)).fetchone()
-        if existing:
-            return "existing confirmation" if existing == (installment, amount) else "hold reused receipt"
-        db.execute("insert into allocation values(?,?,?)", (receipt, installment, amount))
-        return provider(replace(ADVANCE, amount=Decimal(amount)), True, True, ADVANCE, False, True)
-    results = (confirm("verified-17", "job-A/advance", 1200),
-               confirm("verified-17", "job-A/advance", 1200),
-               confirm("verified-17", "job-B/advance", 1200))
-    db.close()
-    return results
+    book = Workflow()
+    book.transfer("verified-17", ADVANCE.beneficiary, ADVANCE.destination_ref, ADVANCE.currency,
+                  cents(1200), [(ADVANCE.obligation, "advance", cents(1200))])
+    statuses = [book.confirm("verified-17", request) for request in
+                (ADVANCE, ADVANCE, replace(ADVANCE, obligation="job-B/photography"))]
+    book.db.close()
+    labels = {"accepted":"Owen confirms to Mateo", "existing":"existing confirmation", "hold":"hold reused receipt"}
+    return tuple(labels[status] for status in statuses)
 
 def final_deadline(original_checkin, corrected_packet_received):
     # The correction receipt cannot start or restart the contractual execution clock.

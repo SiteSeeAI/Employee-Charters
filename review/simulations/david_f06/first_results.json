@@ -1,0 +1,108 @@
+{
+  "git_blob": "e6007864f774745c3d228d8997bfc7f739046ed8",
+  "spec_sha256": "59c077b089c871fc9f72db8e93447ce6be45f11ddf1d3af4344365c349fb0c4e",
+  "results": {
+    "receipt_allocation": [
+      "FAIL",
+      {
+        "wrong_first_then_correct": [
+          "Owen confirms to Mateo",
+          "existing confirmation",
+          "hold reused receipt"
+        ],
+        "wrong_amount_twice": [
+          "route exact instruction to Founder",
+          "existing confirmation"
+        ],
+        "authorized_combination": [
+          "Owen confirms to Mateo",
+          "hold reused receipt"
+        ]
+      },
+      "First wrong job was confirmed; replay accepted it; correct job then held. Second authorized allocation rejected."
+    ],
+    "partial_refund": [
+      "UNVERIFIED",
+      [
+        [
+          800,
+          0,
+          0
+        ],
+        [
+          300,
+          0,
+          0
+        ],
+        [
+          300,
+          300,
+          0
+        ],
+        [
+          300,
+          300,
+          0
+        ]
+      ],
+      "Balance snapshots give the correct ceilings. No attempt reservation, original-event record, released amount or posting history exists."
+    ],
+    "execution": [
+      "UNVERIFIED",
+      [
+        "Lydia may submit once",
+        "Lydia may submit once",
+        "Lydia may submit once",
+        "Lydia may submit once",
+        "Lydia may submit once",
+        "Lydia may submit once"
+      ],
+      "Identical preflight advice for every disposition. The validator cannot represent the decision, assignment or submission count."
+    ],
+    "order_coverage": [
+      "FAIL",
+      [
+        [
+          "David alerts Elise",
+          "Elise recomputes coverage",
+          [
+            "A"
+          ],
+          "hold preventable work",
+          "Aaron receipts schedule",
+          "Beatrice checks before dispatch"
+        ],
+        [
+          "David alerts Elise",
+          "Elise recomputes coverage",
+          [
+            "A"
+          ],
+          "hold preventable work",
+          "Aaron receipts schedule",
+          "Beatrice checks before dispatch"
+        ],
+        [
+          "David alerts Elise",
+          "Elise recomputes coverage",
+          [
+            "A"
+          ],
+          "verify remaining readiness gates",
+          "Aaron receipts schedule",
+          "Beatrice checks before dispatch"
+        ]
+      ],
+      "Second dependent order omitted. Older no-effect input advised checking readiness after the newer settlement hold."
+    ],
+    "cumulative_advance": [
+      "FAIL",
+      [
+        1100,
+        1100,
+        1200
+      ],
+      "The posted component returned 1100,1100,1200 rather than increments 1100,0,100. No live ledger involved."
+    ]
+  }
+}
