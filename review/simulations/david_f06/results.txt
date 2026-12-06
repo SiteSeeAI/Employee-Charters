@@ -1,10 +1,10 @@
-PASS | 1a validated advance | route exact amount to Founder
+PASS | 1a validated advance | route exact instruction to Founder
 PASS | 1b exact authorization | Lydia may submit once
 PASS | 1c timeout blocks field release and retry | hold original attempt
 PASS | 1d verified advance and unique receipt | ('Owen confirms to Mateo', 'existing confirmation', 'hold reused receipt')
 PASS | 2a missing asset and receipt | return to source
 PASS | 2b original deadline unchanged after correction | ('2026-12-05T15:20:00-06:00', None)
-PASS | 2c advance approval cannot pay final | route exact amount to Founder
+PASS | 2c advance approval cannot pay final | route exact instruction to Founder
 PASS | 2d corrected final and new exact authority | Lydia may submit once
 PASS | 3a unknown $900 | (800, 0, 0)
 PASS | 3b definitive no effect | (800, 800, 0)
@@ -12,3 +12,19 @@ PASS | 3c supported $100 retention | (700, 700, 0)
 PASS | 3d full $900 settled | (-100, 0, 100)
 PASS | 3e $500 settled and attempt closed | (300, 300, 0)
 PASS | 3f $500 settled with remainder uncertain | (300, 0, 0)
+PASS | Reject stale authority: obligation | route exact instruction to Founder
+PASS | Reject stale authority: same-dollar final installment | route exact instruction to Founder
+PASS | Reject stale authority: beneficiary | route exact instruction to Founder
+PASS | Reject stale authority: different verified account with same displayed suffix | route exact instruction to Founder
+PASS | Reject stale authority: currency | route exact instruction to Founder
+PASS | Reject stale authority: version | route exact instruction to Founder
+PASS | Reject stale authority: amount | route exact instruction to Founder
+PASS | 24 elapsed hours: spring forward | ('2027-03-14T16:20:00-05:00', 86400.0)
+PASS | 24 elapsed hours: fall back | ('2027-11-07T14:20:00-06:00', 86400.0)
+PASS | Partial final result: post $1,100, keep hold, validate $100 | (1100, False, 100)
+PASS | Partial unresolved result: no replacement available | (1100, False, Decimal('0'))
+PASS | Mateo pending: full payment posts and fieldwork waits | (1200, False, 0)
+PASS | Mateo receipts full advance: payment gate clears | (1200, True, 0)
+PASS | Refund against active deposit: unknown | ('David alerts Elise', 'Elise recomputes coverage', ('shoot-A',), 'hold preventable work', 'Aaron receipts schedule', 'Beatrice checks before dispatch')
+PASS | Refund against active deposit: settled | ('David alerts Elise', 'Elise recomputes coverage', ('shoot-A',), 'hold preventable work', 'Aaron receipts schedule', 'Beatrice checks before dispatch')
+PASS | Refund against active deposit: no effect | ('David alerts Elise', 'Elise recomputes coverage', ('shoot-A',), 'verify remaining readiness gates', 'Aaron receipts schedule', 'Beatrice checks before dispatch')
