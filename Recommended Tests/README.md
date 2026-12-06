@@ -8,6 +8,7 @@ Use the files below for the scenarios, owners and evidence required at each hand
 | [F03 · Elise Warren, billing and deposit coverage](F03-Elise-Warren.md) | Helen, Felix, Elise, Samuel, Mateo and the authorized sender | [Open evidence](../Simulations/elise_f03/) |
 | [F04 · Anthony Mercer, collections](F04-Anthony-Mercer.md) | Helen, Elise, Anthony and the authorized Sales communicator | [Open evidence](../Simulations/anthony_f04_blind/) |
 | [F05 · Hannah Louise Bell, pricing and cash](F05-Hannah-Louise-Bell.md) | Owen, Hannah, Mateo, Anika, Audrey and Miles | [Open evidence](../Simulations/hannah_f05_blind/) |
+| [F07 · Lydia Tran, Transaction Processor](F07-Lydia-Tran.md) | Finance, Operations, Sales and Technology | [Scored desk exercises](../Simulations/lydia_f07/) |
 | [F06 · David Okafor, payables and refunds](F06-David-Okafor.md) | Owen, David, Lydia, Irene, Samuel and the receiving teams | [Open evidence](../Simulations/david_f06/) |
 | [FIN-004 · Finance, Sales and Operations receiving](FIN-004-receiving.md) | Daniel Park, Simone Carter, Elena Brooks and Technology | [Open evidence](../Simulations/FIN-004-receiving/retest/) |
 

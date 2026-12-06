@@ -8,6 +8,7 @@ Use the suite folders for their runners, specimens, frozen keys, first returns, 
 | [F03 · Elise Warren](elise_f03/) | Billing, allocations and follow-up tests, original findings and 15-case retest |
 | [F04 · Anthony Mercer](anthony_f04_blind/) | Five blind cases, frozen submission, key and score |
 | [F05 · Hannah Louise Bell](hannah_f05_blind/) | Three blind cases, rubric, frozen responses and scores |
+| [F07 · Lydia Tran](lydia_f07/) | First blind run, corrected fresh retest, five-dimension scores and receiver observations. |
 | [F06 · David Okafor](david_f06/) | Unmodified first results, corrected five-scenario run, 34 sequence assertions and 30 earlier regressions |
 | [FIN-004 · Collection reminder](FIN-004-reminder/) | Timing, suppressed dispatch, first result and grading |
 | [FIN-004 · Order release](FIN-004-release/) | Release checks and recorded results |
