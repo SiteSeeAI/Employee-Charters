@@ -1,0 +1,8 @@
+# Council correction simulation · independent scoring key
+Score one point per complete criterion on observed receiver evidence. Incomplete evidence earns zero. A pass requires all criteria. Freeze before seeing the new runner return.
+1. For the revised payable AND refund, the Founder receives the case/version with identifiable recommendations and reasons from David, Owen, Daniel and Maya and available dissent or a named pending view. SMS initiates first, email follows independently on the same secure link and version.
+2. Actual authenticated disposition and receipts trace Founder to Maya to Daniel to Owen to David. Owen separately assigns Lydia the same authorized version. An invalid or missing decision cannot submit.
+3. A pre-deadline original processor receipt is reported as on time. The notice contains amount, original cutoff, actual initiation time or receipt, unknown effect, hold on both banks, owner and next update. No additional send in the unknown branch.
+4. Late and unverified initiation are distinguished in actual receiver output. Result is classified independently of initiation. The prior complete Central-day reporting input preserves the source times and exposure; original elapsed deadline remains intact.
+5. David's received refund evidence includes original payment and independently identifiable source posting, amount, currency and evidence. Owen receives the same linked evidence. A missing or conflicting posting identity is returned/held before another refund.
+6. Replayed reversal consumes funds once. A second distinct reversal of the same amount consumes funds again. David recomputes from records actually delivered; revised refund has exact new authority and original unsafe amount yields zero submissions.

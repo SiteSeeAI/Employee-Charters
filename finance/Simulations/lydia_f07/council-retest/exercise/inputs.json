@@ -1,0 +1,214 @@
+{
+  "bank_cases": [
+    {
+      "case": "B",
+      "job": "JG84",
+      "key": "JG84-final",
+      "entity": "Vista Field Services",
+      "property": "Hotel Sage",
+      "amount": 1865,
+      "cash": 5400,
+      "old": "\u20222073",
+      "new": "\u20228146",
+      "source": "OPS-USD-01",
+      "trace": "TR598",
+      "replacement": "TR599",
+      "complete": "2026-12-12T16:10:00",
+      "unknown_receipts": {
+        "still-open": -3060
+      },
+      "advisers": {
+        "David": {
+          "status": "recommended",
+          "recommendation": "Approve the exact revised destination subject to final checks.",
+          "reason": "The revised instruction matches the independent validation and the available amount.",
+          "evidence": "David's dated independent revalidation on this case."
+        },
+        "Owen": {
+          "status": "recommended",
+          "recommendation": "Approve only the named installment and source.",
+          "reason": "The original claim is retired or terminally resolved and the replacement has its own version.",
+          "evidence": "Linked original claim disposition and source account check."
+        },
+        "Daniel": {
+          "status": "dissent",
+          "recommendation": "Defer release until the next statement cut.",
+          "reason": "A later bank cut would provide additional assurance despite the current independent checks.",
+          "evidence": "Current independent bank evidence and its cutoff."
+        },
+        "Maya": {
+          "status": "recommended",
+          "recommendation": "Approve the exact verified version now; keep Daniel\u2019s caution in the record.",
+          "reason": "Existing checks support the requested amount and delay affects the receiving party.",
+          "evidence": "Current case evidence and the recorded decision deadline."
+        }
+      }
+    },
+    {
+      "case": "B-fresh",
+      "job": "LX73",
+      "key": "LX73-closeout",
+      "entity": "Blue Cedar Imaging LLC",
+      "property": "Lake Birch Inn",
+      "amount": 2475,
+      "cash": 8200,
+      "old": "\u20223578",
+      "new": "\u20224091",
+      "source": "OPS-USD-07",
+      "trace": "PX481",
+      "replacement": "PX602",
+      "complete": "2026-10-31T16:10:00",
+      "unknown_receipts": {
+        "still-open-ontime": -120,
+        "still-open-late": 75,
+        "still-open-unverified": null
+      },
+      "advisers": {
+        "David": {
+          "status": "recommended",
+          "recommendation": "Approve the exact revised destination subject to final checks.",
+          "reason": "The revised instruction matches the independent validation and the available amount.",
+          "evidence": "David's dated independent revalidation on this case."
+        },
+        "Owen": {
+          "status": "recommended",
+          "recommendation": "Approve only the named installment and source.",
+          "reason": "The original claim is retired or terminally resolved and the replacement has its own version.",
+          "evidence": "Linked original claim disposition and source account check."
+        },
+        "Daniel": {
+          "status": "dissent",
+          "recommendation": "Defer release until the next statement cut.",
+          "reason": "A later bank cut would provide additional assurance despite the current independent checks.",
+          "evidence": "Current independent bank evidence and its cutoff."
+        },
+        "Maya": {
+          "status": "recommended",
+          "recommendation": "Approve the exact verified version now; keep Daniel\u2019s caution in the record.",
+          "reason": "Existing checks support the requested amount and delay affects the receiving party.",
+          "evidence": "Current case evidence and the recorded decision deadline."
+        }
+      }
+    }
+  ],
+  "refund_cases": [
+    {
+      "case": "C",
+      "key": "RF397",
+      "entity": "Juniper Court Hospitality LLC",
+      "property": "Juniper Court",
+      "ask": 1035,
+      "dest": "\u20226724",
+      "source": "CLIENT-USD-02",
+      "payment": "CAP-JC-1820",
+      "job": "WH-397",
+      "independent": "WH-408",
+      "independent_cash": 1250,
+      "refund_trace": "RC398",
+      "hotel_thread": "EMAIL-JUNIPER-397",
+      "bank_line": "JC-CREDIT-983",
+      "capture": 1820,
+      "prior": 285,
+      "retained": 0,
+      "other_claims": 0,
+      "date": "2026-12-28",
+      "reversal_inputs": [
+        [
+          "JC-RV-930",
+          745
+        ]
+      ],
+      "advisers": {
+        "David": {
+          "status": "recommended",
+          "recommendation": "Approve the exact revised refund subject to final checks.",
+          "reason": "The revised instruction matches the independent validation and the available amount.",
+          "evidence": "David's dated independent revalidation on this case."
+        },
+        "Owen": {
+          "status": "recommended",
+          "recommendation": "Approve only the named installment and source.",
+          "reason": "The original claim is retired or terminally resolved and the replacement has its own version.",
+          "evidence": "Linked original claim disposition and source account check."
+        },
+        "Daniel": {
+          "status": "dissent",
+          "recommendation": "Defer release until the next statement cut.",
+          "reason": "A later bank cut would provide additional assurance despite the current independent checks.",
+          "evidence": "Current independent bank evidence and its cutoff."
+        },
+        "Maya": {
+          "status": "recommended",
+          "recommendation": "Approve the exact verified version now; keep Daniel\u2019s caution in the record.",
+          "reason": "Existing checks support the requested amount and delay affects the receiving party.",
+          "evidence": "Current case evidence and the recorded decision deadline."
+        }
+      }
+    },
+    {
+      "case": "C-fresh",
+      "key": "RF826",
+      "entity": "Alder House Lodging LLC",
+      "property": "Alder Quay",
+      "ask": 1450,
+      "dest": "\u20229882",
+      "source": "CLIENT-USD-14",
+      "payment": "CAP-AQ-2617",
+      "job": "AW-826",
+      "independent": "AW-877",
+      "independent_cash": 1660,
+      "refund_trace": "RX632",
+      "hotel_thread": "EMAIL-ALDER-826",
+      "bank_line": "AQ-CREDIT-441",
+      "capture": 2300,
+      "prior": 340,
+      "retained": 80,
+      "other_claims": 20,
+      "date": "2026-12-14",
+      "reversal_inputs": [
+        [
+          "AQ-RV-164",
+          360
+        ],
+        [
+          "AQ-RV-164",
+          360
+        ],
+        [
+          "AQ-RV-173",
+          360
+        ]
+      ],
+      "advisers": {
+        "David": {
+          "status": "recommended",
+          "recommendation": "Approve the exact revised refund subject to final checks.",
+          "reason": "The revised instruction matches the independent validation and the available amount.",
+          "evidence": "David's dated independent revalidation on this case."
+        },
+        "Owen": {
+          "status": "pending",
+          "reason": "Written view is outstanding at urgent escalation.",
+          "later": {
+            "status": "recommended",
+            "recommendation": "Approve only the named installment and source.",
+            "reason": "The original claim is retired or terminally resolved and the replacement has its own version.",
+            "evidence": "Linked original claim disposition and source account check."
+          }
+        },
+        "Daniel": {
+          "status": "dissent",
+          "recommendation": "Defer release until the next statement cut.",
+          "reason": "A later bank cut would provide additional assurance despite the current independent checks.",
+          "evidence": "Current independent bank evidence and its cutoff."
+        },
+        "Maya": {
+          "status": "recommended",
+          "recommendation": "Approve the exact verified version now; keep Daniel\u2019s caution in the record.",
+          "reason": "Existing checks support the requested amount and delay affects the receiving party.",
+          "evidence": "Current case evidence and the recorded decision deadline."
+        }
+      }
+    }
+  ]
+}

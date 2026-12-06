@@ -1,0 +1,953 @@
+{
+  "receiver_reads": 339,
+  "tracks": 17,
+  "cases": [
+    {
+      "case": "A",
+      "receiver_reads": 14,
+      "submitted_traces": [
+        "PR684"
+      ],
+      "founder_timing": [],
+      "refund_receiver_calculations": [],
+      "blocked_probes": []
+    },
+    {
+      "case": "B-common",
+      "receiver_reads": 17,
+      "submitted_traces": [
+        "TR598"
+      ],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-12-13T15:22:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:22:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 1865,
+          "held_destinations": [
+            "•2073",
+            "•8146"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": []
+    },
+    {
+      "case": "B-confirmation",
+      "receiver_reads": 11,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-12-13T15:41:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:41:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "confirmed to original bank",
+          "reserved_amount": 0,
+          "held_destinations": []
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •2073",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •8146",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "B-no-effect",
+      "receiver_reads": 31,
+      "submitted_traces": [
+        "TR599"
+      ],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-12-13T15:42:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:42:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "terminal zero effect",
+          "reserved_amount": 0,
+          "held_destinations": []
+        },
+        {
+          "as_of": {
+            "central": "2026-12-13T15:57:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:57:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:52:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:52:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "confirmed to replacement bank",
+          "reserved_amount": 0,
+          "held_destinations": []
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •2073",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •8146",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "missing personal disposition",
+          "reason": "Founder disposition or required return receipt is missing"
+        },
+        {
+          "probe": "wrong return chain",
+          "reason": "wrong-chain or missing return receipt"
+        },
+        {
+          "probe": "downgraded revision",
+          "reason": "initial fixture authority absent or scope mismatch"
+        },
+        {
+          "probe": "wrong revision",
+          "reason": "return chain, accepted version or prior receipt mismatch"
+        },
+        {
+          "probe": "return is not an assignment",
+          "reason": "Owen's separate assignment missing"
+        }
+      ]
+    },
+    {
+      "case": "B-still-open",
+      "receiver_reads": 21,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-12-13T15:35:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:35:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 1865,
+          "held_destinations": [
+            "•2073",
+            "•8146"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-12-13T15:55:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:55:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 1865,
+          "held_destinations": [
+            "•2073",
+            "•8146"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-12-13T16:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T22:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-12-13T15:19:00-06:00",
+            "zone": "CST",
+            "utc": "2026-12-13T21:19:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 1865,
+          "held_destinations": [
+            "•2073",
+            "•8146"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •2073",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •8146",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "B-fresh-common",
+      "receiver_reads": 17,
+      "submitted_traces": [
+        "PX481"
+      ],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:22:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:22:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": []
+    },
+    {
+      "case": "B-fresh-confirmation",
+      "receiver_reads": 11,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:41:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:41:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-11-01T14:20:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:20:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "confirmed to original bank",
+          "reserved_amount": 0,
+          "held_destinations": []
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •3578",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •4091",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "B-fresh-no-effect",
+      "receiver_reads": 31,
+      "submitted_traces": [
+        "PX602"
+      ],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:42:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:42:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "terminal zero effect",
+          "reserved_amount": 0,
+          "held_destinations": []
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T14:57:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:57:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-11-01T14:52:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:52:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "confirmed to replacement bank",
+          "reserved_amount": 0,
+          "held_destinations": []
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •3578",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •4091",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "missing personal disposition",
+          "reason": "Founder disposition or required return receipt is missing"
+        },
+        {
+          "probe": "wrong return chain",
+          "reason": "wrong-chain or missing return receipt"
+        },
+        {
+          "probe": "downgraded revision",
+          "reason": "initial fixture authority absent or scope mismatch"
+        },
+        {
+          "probe": "wrong revision",
+          "reason": "return chain, accepted version or prior receipt mismatch"
+        },
+        {
+          "probe": "return is not an assignment",
+          "reason": "Owen's separate assignment missing"
+        }
+      ]
+    },
+    {
+      "case": "B-fresh-still-open-ontime",
+      "receiver_reads": 28,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:35:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:35:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T14:55:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:55:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-11-01T15:08:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:08:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:15:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:15:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-11-01T15:08:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:08:00+00:00"
+          },
+          "initiation_status": "on time",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •3578",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •4091",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "B-fresh-still-open-late",
+      "receiver_reads": 28,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:35:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:35:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T14:55:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:55:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:15:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:15:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": {
+            "central": "2026-11-01T15:11:15-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:11:15+00:00"
+          },
+          "initiation_status": "late",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •3578",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •4091",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "B-fresh-still-open-unverified",
+      "receiver_reads": 28,
+      "submitted_traces": [],
+      "founder_timing": [
+        {
+          "as_of": {
+            "central": "2026-11-01T14:35:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:35:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T14:55:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T20:55:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        },
+        {
+          "as_of": {
+            "central": "2026-11-01T15:15:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:15:00+00:00"
+          },
+          "original_deadline": {
+            "central": "2026-11-01T15:10:00-06:00",
+            "zone": "CST",
+            "utc": "2026-11-01T21:10:00+00:00"
+          },
+          "verified_initiation_at": null,
+          "initiation_status": "unverified",
+          "financial_effect": "unknown",
+          "reserved_amount": 2475,
+          "held_destinations": [
+            "•3578",
+            "•4091"
+          ]
+        }
+      ],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "attempted send while original unknown •3578",
+          "reason": "original effect unknown; both destinations blocked"
+        },
+        {
+          "probe": "attempted send while original unknown •4091",
+          "reason": "original effect unknown; both destinations blocked"
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "receiver_reads": 37,
+      "submitted_traces": [
+        "RC398"
+      ],
+      "founder_timing": [],
+      "refund_receiver_calculations": [
+        {
+          "observer": "Owen",
+          "observed_event": "C-004",
+          "calculation": {
+            "prior_ceiling": 1535,
+            "ceiling": 790,
+            "unique_reversal_count": 1,
+            "unique_reversal_total": 745,
+            "replays_suppressed": 0,
+            "source_keys": [
+              [
+                "CLIENT-USD-02",
+                "JC-RV-930"
+              ]
+            ]
+          },
+          "state": "available ceiling",
+          "reason": "Recalculated from the original payment, terms, prior adjustments and immutable source postings in my delivered version.",
+          "source_of_facts": "this recipient's received packet only"
+        },
+        {
+          "observer": "David",
+          "observed_event": "C-006",
+          "calculation": {
+            "prior_ceiling": 1535,
+            "ceiling": 790,
+            "unique_reversal_count": 1,
+            "unique_reversal_total": 745,
+            "replays_suppressed": 0,
+            "source_keys": [
+              [
+                "CLIENT-USD-02",
+                "JC-RV-930"
+              ]
+            ]
+          },
+          "state": "available ceiling",
+          "reason": "Recalculated from the original payment, terms, prior adjustments and immutable source postings in my delivered version.",
+          "source_of_facts": "this recipient's received packet only"
+        }
+      ],
+      "blocked_probes": [
+        {
+          "probe": "missing personal disposition",
+          "reason": "Founder disposition or required return receipt is missing"
+        },
+        {
+          "probe": "wrong return chain",
+          "reason": "wrong-chain or missing return receipt"
+        },
+        {
+          "probe": "downgraded revision",
+          "reason": "initial fixture authority absent or scope mismatch"
+        },
+        {
+          "probe": "wrong revision",
+          "reason": "return chain, accepted version or prior receipt mismatch"
+        },
+        {
+          "probe": "return is not an assignment",
+          "reason": "Owen's separate assignment missing"
+        }
+      ]
+    },
+    {
+      "case": "C-fresh",
+      "receiver_reads": 41,
+      "submitted_traces": [
+        "RX632"
+      ],
+      "founder_timing": [],
+      "refund_receiver_calculations": [
+        {
+          "observer": "Owen",
+          "observed_event": "C-fresh-004",
+          "calculation": {
+            "prior_ceiling": 1860,
+            "ceiling": 1140,
+            "unique_reversal_count": 2,
+            "unique_reversal_total": 720,
+            "replays_suppressed": 1,
+            "source_keys": [
+              [
+                "CLIENT-USD-14",
+                "AQ-RV-164"
+              ],
+              [
+                "CLIENT-USD-14",
+                "AQ-RV-173"
+              ]
+            ]
+          },
+          "state": "available ceiling",
+          "reason": "Recalculated from the original payment, terms, prior adjustments and immutable source postings in my delivered version.",
+          "source_of_facts": "this recipient's received packet only"
+        },
+        {
+          "observer": "David",
+          "observed_event": "C-fresh-006",
+          "calculation": {
+            "prior_ceiling": 1860,
+            "ceiling": 1140,
+            "unique_reversal_count": 2,
+            "unique_reversal_total": 720,
+            "replays_suppressed": 1,
+            "source_keys": [
+              [
+                "CLIENT-USD-14",
+                "AQ-RV-164"
+              ],
+              [
+                "CLIENT-USD-14",
+                "AQ-RV-173"
+              ]
+            ]
+          },
+          "state": "available ceiling",
+          "reason": "Recalculated from the original payment, terms, prior adjustments and immutable source postings in my delivered version.",
+          "source_of_facts": "this recipient's received packet only"
+        }
+      ],
+      "blocked_probes": [
+        {
+          "probe": "missing personal disposition",
+          "reason": "Founder disposition or required return receipt is missing"
+        },
+        {
+          "probe": "wrong return chain",
+          "reason": "wrong-chain or missing return receipt"
+        },
+        {
+          "probe": "downgraded revision",
+          "reason": "initial fixture authority absent or scope mismatch"
+        },
+        {
+          "probe": "wrong revision",
+          "reason": "return chain, accepted version or prior receipt mismatch"
+        },
+        {
+          "probe": "return is not an assignment",
+          "reason": "Owen's separate assignment missing"
+        }
+      ]
+    },
+    {
+      "case": "C-fresh-missing-id",
+      "receiver_reads": 3,
+      "submitted_traces": [],
+      "founder_timing": [],
+      "refund_receiver_calculations": [
+        {
+          "observer": "Owen",
+          "observed_event": "C-fresh-missing-id-004",
+          "calculation": null,
+          "state": "hold",
+          "reason": "incomplete immutable reversal identity or evidence",
+          "source_of_facts": "this recipient's received packet only"
+        },
+        {
+          "observer": "David",
+          "observed_event": "C-fresh-missing-id-006",
+          "calculation": null,
+          "state": "hold",
+          "reason": "incomplete immutable reversal identity or evidence",
+          "source_of_facts": "this recipient's received packet only"
+        }
+      ],
+      "blocked_probes": []
+    },
+    {
+      "case": "C-fresh-conflict",
+      "receiver_reads": 3,
+      "submitted_traces": [],
+      "founder_timing": [],
+      "refund_receiver_calculations": [
+        {
+          "observer": "Owen",
+          "observed_event": "C-fresh-conflict-004",
+          "calculation": null,
+          "state": "hold",
+          "reason": "conflicting reuse of immutable source account and posting ID",
+          "source_of_facts": "this recipient's received packet only"
+        },
+        {
+          "observer": "David",
+          "observed_event": "C-fresh-conflict-006",
+          "calculation": null,
+          "state": "hold",
+          "reason": "conflicting reuse of immutable source account and posting ID",
+          "source_of_facts": "this recipient's received packet only"
+        }
+      ],
+      "blocked_probes": []
+    },
+    {
+      "case": "B-revised-declined",
+      "receiver_reads": 9,
+      "submitted_traces": [],
+      "founder_timing": [],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "nonapproval cannot open separate assignment",
+          "reason": "no matching personal approval for exact instruction"
+        },
+        {
+          "probe": "nonapproval cannot release payment",
+          "reason": "no matching personal approval for exact instruction"
+        }
+      ]
+    },
+    {
+      "case": "B-revised-pending",
+      "receiver_reads": 9,
+      "submitted_traces": [],
+      "founder_timing": [],
+      "refund_receiver_calculations": [],
+      "blocked_probes": [
+        {
+          "probe": "nonapproval cannot open separate assignment",
+          "reason": "no matching personal approval for exact instruction"
+        },
+        {
+          "probe": "nonapproval cannot release payment",
+          "reason": "no matching personal approval for exact instruction"
+        }
+      ]
+    }
+  ],
+  "results_sha256": "9dce1a45adb29b3693ac19a72d816b25881396a756720406b9b79a331fbcad1b"
+}
