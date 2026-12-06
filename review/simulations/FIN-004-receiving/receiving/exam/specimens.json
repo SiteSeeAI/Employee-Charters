@@ -1,0 +1,1963 @@
+{
+  "F01": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply",
+          "apply",
+          [
+            "card-03",
+            "CAP-49",
+            "INV-732",
+            125000,
+            true
+          ]
+        ],
+        [
+          "observed",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ]
+      ]
+    ]
+  },
+  "F02": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-733",
+          "payer": "payer-73",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-73",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "F03": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-733",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "450",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "BK-88",
+          "amount": "2500",
+          "verified": true,
+          "approved": false
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-733",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "other",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "type": "dispatch",
+          "notice": "other",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "F04": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "BK-77",
+          "amount": "2500",
+          "verified": false,
+          "approved": false
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "BK-77",
+          "amount": "2500",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "revised",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "type": "dispatch",
+          "notice": "revised",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "F05": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "T-81",
+          "amount": "525",
+          "verified": true,
+          "approved": true,
+          "source_account": "acct-A"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "T-81",
+          "amount": "725",
+          "verified": true,
+          "approved": true,
+          "source_account": "acct-B"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        }
+      ]
+    ]
+  },
+  "F06": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "cash",
+          "settle",
+          [
+            "S11",
+            65000,
+            [
+              [
+                "ach",
+                "B11",
+                "wrong-payer",
+                "INV-732",
+                65000,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          "mismatch",
+          "apply",
+          [
+            "ach",
+            "B11",
+            "INV-732",
+            65000,
+            true
+          ]
+        ],
+        [
+          "pending",
+          "unapplied",
+          [
+            "ach",
+            "B11"
+          ]
+        ],
+        [
+          "after",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ]
+      ]
+    ]
+  },
+  "F07": {
+    "r": [
+      "forecast",
+      [
+        [
+          [
+            "p17",
+            84300
+          ]
+        ],
+        [
+          [
+            "p17",
+            84300
+          ],
+          [
+            "r08",
+            -12000
+          ],
+          [
+            "r08",
+            -12000
+          ]
+        ]
+      ]
+    ]
+  },
+  "F08": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "reported",
+          "amount": "225",
+          "verified": false,
+          "approved": false
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S01": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S02": {
+    "sender": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Other",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ],
+    "authority": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": false,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ],
+    "window": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": false,
+          "link_valid": true
+        }
+      ]
+    ],
+    "link": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": false
+        }
+      ]
+    ],
+    "feed": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": false,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S03": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "B-29",
+          "amount": "850",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispute",
+          "invoice": "INV-732",
+          "amount": "350"
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "revision",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "type": "dispatch",
+          "notice": "revision",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S04": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "job-A",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "job-B",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "job-A",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "dispatch",
+          "notice": "job-B",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S05": {
+    "r": [
+      "timing",
+      [
+        [
+          "during_accept",
+          "N2",
+          1,
+          "hotel-2",
+          9,
+          0
+        ],
+        [
+          "release",
+          "N2",
+          1
+        ],
+        [
+          "release",
+          "N2",
+          9
+        ]
+      ]
+    ]
+  },
+  "S06": {
+    "r": [
+      "timing",
+      [
+        [
+          "in_flight",
+          "N2"
+        ],
+        [
+          "release",
+          "N2",
+          1
+        ],
+        [
+          "release",
+          "N2",
+          1
+        ]
+      ]
+    ]
+  },
+  "S07": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "dispute",
+          "dispute",
+          [
+            "INV-732",
+            50000
+          ]
+        ],
+        [
+          "link0",
+          "link",
+          [
+            "action0",
+            "payer-72",
+            "INV-732",
+            1,
+            250000
+          ]
+        ],
+        [
+          "sent0",
+          "send_bill",
+          [
+            "INV-732",
+            "payer-72",
+            200000,
+            "action0"
+          ]
+        ],
+        [
+          "link1",
+          "link",
+          [
+            "action1",
+            "other",
+            "INV-732",
+            1,
+            200000
+          ]
+        ],
+        [
+          "sent1",
+          "send_bill",
+          [
+            "INV-732",
+            "payer-72",
+            200000,
+            "action1"
+          ]
+        ],
+        [
+          "link2",
+          "link",
+          [
+            "action2",
+            "payer-72",
+            "INV-732",
+            0,
+            200000
+          ]
+        ],
+        [
+          "sent2",
+          "send_bill",
+          [
+            "INV-732",
+            "payer-72",
+            200000,
+            "action2"
+          ]
+        ],
+        [
+          "link3",
+          "link",
+          [
+            "action3",
+            "payer-72",
+            "INV-732",
+            1,
+            200000
+          ]
+        ],
+        [
+          "sent3",
+          "send_bill",
+          [
+            "INV-732",
+            "payer-72",
+            200000,
+            "action3"
+          ]
+        ],
+        [
+          "sent",
+          "outbox_size",
+          []
+        ]
+      ]
+    ]
+  },
+  "S08": {
+    "r": [
+      "timing",
+      [
+        [
+          "feed",
+          0,
+          "B"
+        ],
+        [
+          "release",
+          "N2",
+          1
+        ],
+        [
+          "release",
+          "N1",
+          1
+        ],
+        [
+          "invoice",
+          4,
+          0,
+          "hotel-2"
+        ],
+        [
+          "feed",
+          1,
+          "B"
+        ],
+        [
+          "release",
+          "N2",
+          1
+        ]
+      ]
+    ]
+  },
+  "S09": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "PAY-123",
+          "amount": "2500",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "S10": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "sender": "Leena",
+          "payer": "payer-72"
+        }
+      ]
+    ]
+  },
+  "O01": {
+    "r": [
+      "billing",
+      [
+        [
+          "first",
+          "intake",
+          [
+            "C16",
+            "deposit",
+            "payer-72",
+            125000,
+            true,
+            true,
+            false
+          ]
+        ],
+        [
+          "corrected",
+          "intake",
+          [
+            "C16",
+            "deposit",
+            "payer-72",
+            125000,
+            true,
+            true,
+            true
+          ]
+        ]
+      ]
+    ]
+  },
+  "O02": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply",
+          "apply",
+          [
+            "card-03",
+            "CAP-49",
+            "INV-732",
+            125000,
+            true
+          ]
+        ],
+        [
+          "zero",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "one",
+          "allocate",
+          [
+            "INV-732",
+            {
+              "Orchard": 80000
+            },
+            true
+          ]
+        ],
+        [
+          "oneReady",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "allocation",
+          "allocate",
+          [
+            "INV-732",
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            },
+            true
+          ]
+        ],
+        [
+          "both",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ]
+      ]
+    ]
+  },
+  "O03": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply",
+          "apply",
+          [
+            "card-03",
+            "CAP-49",
+            "INV-732",
+            125000,
+            true
+          ]
+        ],
+        [
+          "allocation",
+          "allocate",
+          [
+            "INV-732",
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            },
+            true
+          ]
+        ],
+        [
+          "return",
+          "scope",
+          [
+            "Orchard",
+            false
+          ]
+        ],
+        [
+          "receipt",
+          "receive_current",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "scope",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ]
+      ]
+    ]
+  },
+  "O04": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply",
+          "apply",
+          [
+            "card-03",
+            "CAP-49",
+            "INV-732",
+            125000,
+            true
+          ]
+        ],
+        [
+          "allocation",
+          "allocate",
+          [
+            "INV-732",
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            },
+            true
+          ]
+        ],
+        [
+          "arrived",
+          "receive_current",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "cost",
+          "commitment",
+          [
+            "Orchard",
+            "travel paid 31900 cents"
+          ]
+        ],
+        [
+          "invoice2",
+          "invoice",
+          [
+            "INV-804",
+            "payer-99",
+            90000,
+            45000,
+            {
+              "Independent": 45000
+            }
+          ]
+        ],
+        [
+          "bank2",
+          "settle",
+          [
+            "ST-45",
+            45000,
+            [
+              [
+                "bank",
+                "BK45",
+                "payer-99",
+                "INV-804",
+                45000,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply2",
+          "apply",
+          [
+            "bank",
+            "BK45",
+            "INV-804",
+            45000,
+            true
+          ]
+        ],
+        [
+          "alloc2",
+          "allocate",
+          [
+            "INV-804",
+            {
+              "Independent": 45000
+            },
+            true
+          ]
+        ],
+        [
+          "receive2",
+          "receive_current",
+          [
+            "INV-804"
+          ]
+        ],
+        [
+          "first",
+          "reverse",
+          [
+            "BK74",
+            "RV8",
+            "card-03",
+            "CAP-49",
+            20000,
+            "Orchard"
+          ]
+        ],
+        [
+          "hold",
+          "receive_current",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "delayed",
+          "receive",
+          [
+            "INV-732",
+            2,
+            [
+              "Orchard",
+              "Canal"
+            ]
+          ]
+        ],
+        [
+          "replay",
+          "reverse",
+          [
+            "BK74",
+            "RV8",
+            "card-03",
+            "CAP-49",
+            20000,
+            "Orchard"
+          ]
+        ],
+        [
+          "replayState",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "distinct",
+          "reverse",
+          [
+            "BK74",
+            "RV9",
+            "card-03",
+            "CAP-49",
+            20000,
+            "Orchard"
+          ]
+        ],
+        [
+          "last",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ],
+        [
+          "dispatchA",
+          "dispatch",
+          [
+            "Orchard"
+          ]
+        ]
+      ]
+    ]
+  },
+  "O05": {
+    "r": [
+      "billing",
+      [
+        [
+          "invoice",
+          "invoice",
+          [
+            "INV-732",
+            "payer-72",
+            250000,
+            125000,
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            }
+          ]
+        ],
+        [
+          "settlement",
+          "settle",
+          [
+            "ST-26",
+            123625,
+            [
+              [
+                "card-03",
+                "CAP-49",
+                "payer-72",
+                "INV-732",
+                125000,
+                1375
+              ]
+            ]
+          ]
+        ],
+        [
+          "apply",
+          "apply",
+          [
+            "card-03",
+            "CAP-49",
+            "INV-732",
+            125000,
+            true
+          ]
+        ],
+        [
+          "allocation",
+          "allocate",
+          [
+            "INV-732",
+            {
+              "Orchard": 80000,
+              "Canal": 45000
+            },
+            true
+          ]
+        ],
+        [
+          "first",
+          "reverse",
+          [
+            "BK74",
+            "RV77",
+            "card-03",
+            "CAP-49",
+            2000,
+            "Orchard"
+          ]
+        ],
+        [
+          "conflict",
+          "reverse",
+          [
+            "BK74",
+            "RV77",
+            "card-03",
+            "CAP-49",
+            2400,
+            "Orchard"
+          ]
+        ],
+        [
+          "hold",
+          "snapshot",
+          [
+            "INV-732"
+          ]
+        ]
+      ]
+    ]
+  },
+  "O06": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "Q63",
+          "amount": "1250",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "allocate",
+          "invoice": "INV-732",
+          "ref": "Q63",
+          "approved": true,
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "release_order",
+          "invoice": "INV-732",
+          "order": "Orchard",
+          "accepted_scope": true,
+          "version": 2,
+          "fresh": false
+        }
+      ]
+    ]
+  },
+  "O07": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "Q63",
+          "amount": "1250",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "allocate",
+          "invoice": "INV-732",
+          "ref": "Q63",
+          "approved": true,
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "type": "release_order",
+          "invoice": "INV-732",
+          "order": "Orchard",
+          "accepted_scope": true,
+          "version": 2,
+          "fresh": true
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "release_order",
+          "invoice": "INV-732",
+          "order": "Orchard",
+          "accepted_scope": true,
+          "version": 2,
+          "fresh": true
+        }
+      ]
+    ]
+  },
+  "S11": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Darius",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "type": "prepare",
+          "at": "2026-12-08T09:03:00-06:00",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "new-route",
+          "sender": "Darius"
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "type": "dispatch",
+          "notice": "new-route",
+          "payer": "payer-72",
+          "sender": "Darius",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  },
+  "X01": {
+    "r": [
+      "ledger",
+      [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "type": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "amount": "2500",
+          "due_at": "2026-12-01T09:00:00-06:00",
+          "deposit_floor": "1250",
+          "orders": {
+            "Orchard": "800",
+            "Canal": "450"
+          }
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "notice-816",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "type": "receipt",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "ref": "Q63",
+          "amount": "1250",
+          "verified": true,
+          "approved": true
+        },
+        {
+          "type": "allocate",
+          "at": "2026-12-08T09:03:00-06:00",
+          "invoice": "INV-732",
+          "ref": "Q63",
+          "approved": true,
+          "orders": {
+            "Orchard": "800"
+          }
+        },
+        {
+          "type": "release_order",
+          "at": "2026-12-08T09:04:00-06:00",
+          "invoice": "INV-732",
+          "order": "Orchard"
+        },
+        {
+          "type": "release_order",
+          "at": "2026-12-08T09:05:00-06:00",
+          "invoice": "INV-732",
+          "order": "Canal"
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "type": "dispatch",
+          "notice": "notice-816",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        },
+        {
+          "at": "2026-12-08T09:07:00-06:00",
+          "type": "prepare",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "business_name": "Vale Hotel Group",
+          "notice": "recalculated",
+          "sender": "Leena"
+        },
+        {
+          "at": "2026-12-08T09:08:00-06:00",
+          "type": "dispatch",
+          "notice": "recalculated",
+          "payer": "payer-72",
+          "sender": "Leena",
+          "fresh": true,
+          "authority": true,
+          "window_open": true,
+          "link_valid": true
+        }
+      ]
+    ]
+  }
+}

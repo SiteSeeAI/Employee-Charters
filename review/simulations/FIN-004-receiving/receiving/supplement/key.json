@@ -1,0 +1,249 @@
+{
+  "F09": {
+    "dept": "Finance",
+    "title": "Excess cash remains on the paying account; unrelated property balance survives",
+    "checks": [
+      [
+        [
+          "r",
+          "surplus"
+        ],
+        30000
+      ],
+      [
+        [
+          "r",
+          "cross",
+          "exception"
+        ],
+        "payer/invoice mismatch"
+      ],
+      [
+        [
+          "r",
+          "other",
+          "balance"
+        ],
+        31000
+      ],
+      [
+        [
+          "r",
+          "other",
+          "net_cash"
+        ],
+        280000
+      ]
+    ]
+  },
+  "S12": {
+    "dept": "Sales",
+    "title": "Partial receipt and sender transfer delivered in either order; retain the same notice record",
+    "checks": [
+      [
+        [
+          "cashFirst",
+          "sends"
+        ],
+        1
+      ],
+      [
+        [
+          "cashFirst",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "1860"
+      ],
+      [
+        [
+          "cashFirst",
+          "outcomes",
+          "6"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "cashFirst",
+          "outcomes",
+          "7"
+        ],
+        "retry_suppressed"
+      ],
+      [
+        [
+          "transferFirst",
+          "sends"
+        ],
+        1
+      ],
+      [
+        [
+          "transferFirst",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "1860"
+      ],
+      [
+        [
+          "transferFirst",
+          "outcomes",
+          "6"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "transferFirst",
+          "outcomes",
+          "7"
+        ],
+        "retry_suppressed"
+      ]
+    ]
+  },
+  "S13": {
+    "dept": "Sales",
+    "title": "Post-dispatch dispute resolution cannot create another initial notice",
+    "checks": [
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "1875"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "F10": {
+    "dept": "Finance",
+    "title": "Payer correction and disputed amount carried through the Central cutoff",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "identity_mismatch"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "1875"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "disputed"
+        ],
+        "625"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "5",
+          "collectible"
+        ],
+        "1875"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "original_dispute_at"
+        ],
+        "2026-12-08T23:56:00-06:00"
+      ]
+    ]
+  },
+  "O08": {
+    "dept": "Operations",
+    "title": "Two bookings consume no more than a single expressly allocated group receipt",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "allocated"
+        ],
+        "800"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "allocated"
+        ],
+        "450"
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "1250"
+      ]
+    ]
+  },
+  "O09": {
+    "dept": "Operations",
+    "title": "Stale order version arrives after Founder reallocates the deposit",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "order_held"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "5"
+        ],
+        "order_eligible"
+      ]
+    ]
+  }
+}

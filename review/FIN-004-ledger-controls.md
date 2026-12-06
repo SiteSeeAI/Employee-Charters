@@ -32,3 +32,7 @@ The sender retains each task until the receiver accepts that version or returns 
 [Receiving owners and approval scope](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-receiving-owners.md)
 
 [Two additional simulated release-timing tests and limitations](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-release/README.md). Both passed.
+
+## Three-department receiving exercise · 6 December 2026
+
+[Blind scorecards, first returns, and activation findings](simulations/FIN-004-receiving/README.md). Twenty-four of 33 local model cases passed, six failed and three lacked required receiving evidence. The configured endpoint checks and the separate Finance, Sales and Operations acceptance records remain open.

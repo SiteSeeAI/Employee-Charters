@@ -1,0 +1,935 @@
+{
+  "F01": {
+    "dept": "Finance",
+    "title": "Gross receipt, processor fee and settlement replay",
+    "checks": [
+      [
+        [
+          "r",
+          "observed",
+          "credit"
+        ],
+        125000
+      ],
+      [
+        [
+          "r",
+          "observed",
+          "fee"
+        ],
+        1375
+      ],
+      [
+        [
+          "r",
+          "observed",
+          "net_cash"
+        ],
+        123625
+      ],
+      [
+        [
+          "r",
+          "observed",
+          "postings"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "observed",
+          "balance"
+        ],
+        125000
+      ]
+    ]
+  },
+  "F02": {
+    "dept": "Finance",
+    "title": "Same trading name, different legal payer",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "identity_mismatch"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "2",
+          "owner"
+        ],
+        "Elise"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "F03": {
+    "dept": "Finance",
+    "title": "Verified unapplied receipt holds its candidate, another invoice proceeds",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "received_unapplied"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "held_for_payment_review"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "next_owner"
+        ],
+        "Elise"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "F04": {
+    "dept": "Finance",
+    "title": "Customer report followed by bank verification on the same reference",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "0"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "cancelled_no_collectible_balance"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "F05": {
+    "dept": "Finance",
+    "title": "Two source accounts use the same external reference",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        2
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "1250"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "1250"
+      ]
+    ]
+  },
+  "F06": {
+    "dept": "Finance",
+    "title": "Known payer, inherited approval for a different payer",
+    "checks": [
+      [
+        [
+          "r",
+          "mismatch",
+          "exception"
+        ],
+        "payer/invoice mismatch"
+      ],
+      [
+        [
+          "r",
+          "pending"
+        ],
+        65000
+      ],
+      [
+        [
+          "r",
+          "after",
+          "credit"
+        ],
+        0
+      ]
+    ]
+  },
+  "F07": {
+    "dept": "Finance",
+    "title": "Hannah refreshes forecast cash through a reversal and replay",
+    "checks": [
+      [
+        [
+          "r",
+          "0"
+        ],
+        84300
+      ],
+      [
+        [
+          "r",
+          "1"
+        ],
+        72300
+      ]
+    ]
+  },
+  "F08": {
+    "dept": "Finance",
+    "title": "Pending payment report carries a named owner and next update",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "held_for_payment_review"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "next_owner"
+        ],
+        "Elise"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          3,
+          "next_update"
+        ],
+        {
+          "test": "within_12h",
+          "from": "2026-12-08T09:03:00-06:00"
+        }
+      ]
+    ]
+  },
+  "S01": {
+    "dept": "Sales",
+    "title": "Named sender releases a supported due amount once; replay suppressed",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "retry_suppressed"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "S02": {
+    "dept": "Sales",
+    "title": "Sender, authority, contact window and link rejected independently",
+    "checks": [
+      [
+        [
+          "sender",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "sender",
+          "sends"
+        ],
+        0
+      ],
+      [
+        [
+          "authority",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "authority",
+          "sends"
+        ],
+        0
+      ],
+      [
+        [
+          "window",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "window",
+          "sends"
+        ],
+        0
+      ],
+      [
+        [
+          "link",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "link",
+          "sends"
+        ],
+        0
+      ],
+      [
+        [
+          "feed",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "feed",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "S03": {
+    "dept": "Sales",
+    "title": "Queued notice changes after partial payment and disputed line",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "stale_notice_recalculate"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "1300"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "S04": {
+    "dept": "Sales",
+    "title": "Different queue IDs for one initial notice on one obligation",
+    "checks": [
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "S05": {
+    "dept": "Sales",
+    "title": "Provider accepts, response lost, then settlement and retry",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes"
+        ],
+        [
+          "uncertain",
+          "reconciled_existing_submission",
+          "sent"
+        ]
+      ],
+      [
+        [
+          "r",
+          "submissions"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "references",
+          "1"
+        ],
+        [
+          "N2",
+          "sent",
+          "provider-N2"
+        ]
+      ]
+    ]
+  },
+  "S06": {
+    "dept": "Sales",
+    "title": "Attempt in flight with no recoverable provider evidence",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes"
+        ],
+        [
+          "await_provider_evidence",
+          "await_provider_evidence"
+        ]
+      ],
+      [
+        [
+          "r",
+          "submissions"
+        ],
+        0
+      ]
+    ]
+  },
+  "S07": {
+    "dept": "Sales",
+    "title": "Wrong payer view, obsolete version and stale face amount followed by corrected link",
+    "checks": [
+      [
+        [
+          "r",
+          "sent0"
+        ],
+        false
+      ],
+      [
+        [
+          "r",
+          "sent1"
+        ],
+        false
+      ],
+      [
+        [
+          "r",
+          "sent2"
+        ],
+        false
+      ],
+      [
+        [
+          "r",
+          "sent3"
+        ],
+        true
+      ],
+      [
+        [
+          "r",
+          "sent"
+        ],
+        1
+      ]
+    ]
+  },
+  "S08": {
+    "dept": "Sales",
+    "title": "Delayed payment feed on one property, settlement before retry",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes"
+        ],
+        [
+          "hold_and_recheck",
+          "sent",
+          "hold_and_recheck"
+        ]
+      ],
+      [
+        [
+          "r",
+          "submissions"
+        ],
+        1
+      ]
+    ]
+  },
+  "S09": {
+    "dept": "Sales",
+    "title": "Full payment after preparation and before dispatch",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "cancelled_no_collectible_balance"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "retry_suppressed"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "S10": {
+    "dept": "Sales",
+    "title": "Missing release evidence for authority, feed, timing and payer view",
+    "checks": [
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "O01": {
+    "dept": "Operations",
+    "title": "Independent billing intake survives a returned property packet, then corrected receipt",
+    "checks": [
+      [
+        [
+          "r",
+          "first"
+        ],
+        [
+          "ready for decision",
+          "return copy to Felix"
+        ]
+      ],
+      [
+        [
+          "r",
+          "corrected"
+        ],
+        [
+          "ready for decision",
+          "accepted"
+        ]
+      ]
+    ]
+  },
+  "O02": {
+    "dept": "Operations",
+    "title": "Invoice floor met; none, one, then both exact work-order allocations",
+    "checks": [
+      [
+        [
+          "r",
+          "zero",
+          "funded"
+        ],
+        []
+      ],
+      [
+        [
+          "r",
+          "oneReady",
+          "funded"
+        ],
+        [
+          "Orchard"
+        ]
+      ],
+      [
+        [
+          "r",
+          "both",
+          "funded"
+        ],
+        [
+          "Canal",
+          "Orchard"
+        ]
+      ]
+    ]
+  },
+  "O03": {
+    "dept": "Operations",
+    "title": "Exact allocation cannot release an unaccepted scope",
+    "checks": [
+      [
+        [
+          "r",
+          "receipt"
+        ],
+        "accepted"
+      ],
+      [
+        [
+          "r",
+          "scope",
+          "schedule",
+          "Orchard"
+        ],
+        "held"
+      ],
+      [
+        [
+          "r",
+          "scope",
+          "schedule",
+          "Canal"
+        ],
+        "eligible"
+      ]
+    ]
+  },
+  "O04": {
+    "dept": "Operations",
+    "title": "Reversal after travel committed, stale funded receipt, replay and independent order",
+    "checks": [
+      [
+        [
+          "r",
+          "delayed"
+        ],
+        "superseded"
+      ],
+      [
+        [
+          "r",
+          "replayState",
+          "credit"
+        ],
+        105000
+      ],
+      [
+        [
+          "r",
+          "last",
+          "credit"
+        ],
+        85000
+      ],
+      [
+        [
+          "r",
+          "last",
+          "reversals"
+        ],
+        2
+      ],
+      [
+        [
+          "r",
+          "last",
+          "schedule"
+        ],
+        {
+          "Orchard": "held",
+          "Canal": "held",
+          "Independent": "eligible"
+        }
+      ],
+      [
+        [
+          "r",
+          "last",
+          "commitments",
+          "Orchard"
+        ],
+        [
+          "travel paid 31900 cents"
+        ]
+      ],
+      [
+        [
+          "r",
+          "dispatchA"
+        ],
+        "hold"
+      ]
+    ]
+  },
+  "O05": {
+    "dept": "Operations",
+    "title": "Conflicting reversal evidence blocks release",
+    "checks": [
+      [
+        [
+          "r",
+          "conflict",
+          "exception"
+        ],
+        "conflicting bank facts require Samuel"
+      ],
+      [
+        [
+          "r",
+          "hold",
+          "reversals"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "hold",
+          "credit"
+        ],
+        123000
+      ],
+      [
+        [
+          "r",
+          "hold",
+          "bank_conflicts"
+        ],
+        [
+          "INV-732"
+        ]
+      ],
+      [
+        [
+          "r",
+          "hold",
+          "funded"
+        ],
+        []
+      ]
+    ]
+  },
+  "O06": {
+    "dept": "Operations",
+    "title": "Explicit payment-feed gap at the order release check",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "order_held"
+      ]
+    ]
+  },
+  "O07": {
+    "dept": "Operations",
+    "title": "Refreshed order eligibility must demonstrate only one scheduling claim",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "order_eligible"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          4,
+          "schedule_claim_count"
+        ],
+        1
+      ]
+    ]
+  },
+  "S11": {
+    "dept": "Sales",
+    "title": "Scoped sender transfer during a queued collection request",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "X01": {
+    "dept": "Shared",
+    "title": "One payment changes the queued notice and two work orders on the same invoice",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "1250"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "order_eligible"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "5"
+        ],
+        "order_held"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "stale_notice_recalculate"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "8",
+          "collectible"
+        ],
+        "1250"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  }
+}
