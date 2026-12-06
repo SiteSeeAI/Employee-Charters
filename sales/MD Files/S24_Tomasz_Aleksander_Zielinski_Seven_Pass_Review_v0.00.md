@@ -70,9 +70,9 @@ BearingPoint’s TNS engagement began by interviewing the people doing the work.
 
 ## Evidence and decision records
 [Darius and Leena approval filing](https://github.com/SiteSeeAI/Employee-Charters/commit/78aaaff8dfcbd0077ae1fc71691aafc45b6f0c2f)
-[Shared Handoff Register v0.55](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.55.md)
+[Shared Handoff Register v0.55](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.55.md)
 [Effective consolidated multi-property policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/commit/4b9ba45337a6785a97d5fa80b2015e6ad5472be1)
-[Standing Instructions v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md)
+[Standing Instructions v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md)
 [Sales full-team retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 [BearingPoint and TNS](https://www.bearingpoint.com/en/insights-events/client-stories/new-customer-centric-target-operating-model-for-tns/)
 [Accenture and Radisson](https://newsroom.accenture.com/news/2019/accenture-helps-radisson-hotel-group-transform-its-group-sales-business-development-and-operations-in-the-americas-with-integrated-digital-platform)

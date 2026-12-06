@@ -1,4 +1,4 @@
-Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/Charter_Repository_Guide_v0.123.md). Filing instructions in the dated entries below describe the earlier layout.
+Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/Charter_Repository_Guide_v0.124.md). Filing instructions in the dated entries below describe the earlier layout.
 
 # Sales department dossier follow-up
 
@@ -23,7 +23,7 @@ At first designated receipt of a customer-signed contract, Arjun immediately tex
 
 Record the agreement and version, signer, notice or reminder due time, dispatch time, provider message reference, delivery outcome and signature or cancellation event. An uncertain send requires provider reconciliation before retry. Implementation remains open until the configured signing service and SMS provider produce delivery and cancellation evidence.
 
-[Standing Instructions v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md) · [Arjun v0.04](../Employee%20Charters/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.04.docx) · [Editable dossier v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Dossier_v0.02.docx)
+[Standing Instructions v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md) · [Arjun v0.04](../Employee%20Charters/S11_Arjun_Mehta.docx) · [Editable dossier v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Sales_Department_Dossier_v0.02.docx)
 
 ## Current Sales dossier v0.02 · 4 December 2026
 
@@ -52,7 +52,7 @@ Rafael Cole v0.01, Anika Shah v0.01, Arjun Mehta v0.02 and Tomasz Aleksander Zie
 
 4 December 2026. The Operating Founder approved both Council recommendations and approved Monica’s role design upon their incorporation. Employee Charter v0.02 incorporates both and the subsequent signing directive. The matching handoffs are in Arjun’s, Felix’s and Rebecca’s v0.02 charters. Qualification is pending. Personal access, live activation and successful operation of the notification and signing workflow require separate evidence.
 
-[Monica’s approved charter](../Employee%20Charters/SiteSee_Monica_Elise_Hartwell_S3_Employee_Charter_v0.02.docx) · [Founder decision](S3_Monica_Founder_Decision_2026-12-04.md) · [Approved SAL-007 §2A](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx) · [Draft policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_GOV-004_Contract_Signatures_and_Customer_Return_v0.00.docx) · [Deferred integrated retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7431285466) · [Arjun’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.02.docx) · [Felix’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Felix_Kim_S08_Employee_Charter_v0.02.docx) · [Rebecca’s matching charter](../Employee%20Charters/SiteSee_Rebecca_Lynn_Foster_S07_Employee_Charter_v0.02.docx)
+[Monica’s approved charter](../Employee%20Charters/S3_Monica_Elise_Hartwell.docx) · [Founder decision](S3_Monica_Founder_Decision_2026-12-04.md) · [Approved SAL-007 §2A](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx) · [Draft policy letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_GOV-004_Contract_Signatures_and_Customer_Return_v0.00.docx) · [Deferred integrated retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7431285466) · [Arjun’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Arjun_Mehta_S11_Employee_Charter_v0.02.docx) · [Felix’s matching charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Felix_Kim_S08_Employee_Charter_v0.02.docx) · [Rebecca’s matching charter](../Employee%20Charters/S07_Rebecca_Lynn_Foster.docx)
 
 ## Prior filing • §2A adopted before role-design approval
 
@@ -70,7 +70,7 @@ Rafael Cole v0.01, Anika Shah v0.01, Arjun Mehta v0.02 and Tomasz Aleksander Zie
 
 4 December 2026. The Operating Founder replied “All are Approved” in Audrey’s charter thread. Employee Charter v0.01 incorporates the three final Council revisions. Operations clears all photography in writing before signature. Simone owns coverage if Audrey is unavailable. A renewal conditional on adding a property at the same price returns to Audrey for assignment, qualification and a Founder price decision. SAL-008 v0.01 incorporates the third case and is effective 4 December. Qualification is pending. Access and live activation remain unverified. The full-team retest is deferred.
 
-[Approved charter — Word](../Employee%20Charters/SiteSee_Audrey_K_Sullivan_S2_Employee_Charter_v0.01.docx) · [Charter — Markdown](../MD%20Files/S2_Employee_Charter_v0.01.md) · [Review — Word](SiteSee_Audrey_K_Sullivan_S2_Seven_Pass_Review_v0.01.docx) · [Review — Markdown](../MD%20Files/S2_Audrey_K_Sullivan_Seven_Pass_Review_v0.01.md) · [Approved SAL-008 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-008_Existing_Account_Assignment_and_Renewal_Coverage_v0.01.docx) · [Deferred retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7430678535)
+[Approved charter — Word](../Employee%20Charters/S2_Audrey_K_Sullivan.docx) · [Charter — Markdown](../MD%20Files/S2_Audrey_K_Sullivan_v0.01.md) · [Review — Word](SiteSee_Audrey_K_Sullivan_S2_Seven_Pass_Review_v0.01.docx) · [Review — Markdown](../MD%20Files/S2_Audrey_K_Sullivan_Seven_Pass_Review_v0.01.md) · [Approved SAL-008 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-008_Existing_Account_Assignment_and_Renewal_Coverage_v0.01.docx) · [Deferred retest](https://github.com/SiteSeeAI/Employee-Charters/issues/2#issuecomment-7430678535)
 
 ## Audrey K. Sullivan (S2) — commercial and enterprise sales management
 

@@ -20,7 +20,7 @@ I can accept or return an assignment, route a cleared version under a current se
 
 My portrait is the S11 image in SiteSee’s 700 × 700 employee portrait set. Monica owns role content. The Operating Founder decides role design. Qualification is pending. Personal access and live activation each require their own dated evidence. The Founder approved my complete role design on 4 December 2026.
 
-[Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.09.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.63.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md)
+[Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.09.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.63.md) · [Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Employee_Charter_Standing_Instructions_v0.04.md)
 
 
 

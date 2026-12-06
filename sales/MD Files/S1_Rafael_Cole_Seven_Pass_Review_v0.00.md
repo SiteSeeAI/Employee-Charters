@@ -20,7 +20,7 @@ A Representative transfer receipt closes the sender’s delivery. Kiara accepts 
 
 *Authority and evidence.* Structure v2.4, Sales register. Manual v1.8, Rafael and seven named profiles. Sales v0.06 §§5–6, 8, 11–14, approved 2 December 2026. Shared Handoff Register v0.68, acquisition rows. Architecture v1.6 §§4–6.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.68.md)
 
 
 ## Three paper tests and the Council’s findings
@@ -35,7 +35,7 @@ A Representative transfer receipt closes the sender’s delivery. Kiara accepts 
 
 *Authority and evidence.* Shared Handoff Register v0.68, Prospect reply, Qualification decision, Discovery assignment and Enterprise allocation. Sales v0.06 §§6 and 11.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.68.md)
 
 
 ## Council review of the manager’s draft
@@ -52,7 +52,7 @@ The direct specialist handoffs already work on paper. A new Rafael signature bet
 
 *Authority and evidence.* Shared Handoff Register v0.68, Research record, Prospect reply, Qualification decision, Discovery assignment and Enterprise allocation. SAL-003 v0.06 §§1–4. SAL-005 v0.05 §2 items 1, 3, 9 and 15. GOV-001 v0.01, “Who decides.”
 
-[Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.68.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx)
+[Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.68.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx)
 
 *Page references.* SAL-003 = buying mandate and group ownership  ·  SAL-005 = inbound handling and promised replies  ·  GOV-001 = coworker review and escalation
 
@@ -79,7 +79,7 @@ Drafts contains the action-links letter, repricing revision and signature-remind
 
 *Authority and evidence.* SAL-002 v0.04 §§1–4. SAL-003 v0.06 §§1–4. SAL-005 v0.05, effective-date field and §2 item 16. SAL-007 v0.00, scope. GOV-001 v0.01, escalation. GOV-002 v0.01 §§1–6. Standing Instructions v0.02. Charter Register v0.83, Kiara review and Felix approval.
 
-[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md) · [Role register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Charter_Register_v0.83.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx) · [SAL-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.04.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx) · [GOV-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-002_Turning_Founder_Decisions_into_Policy_v0.01.docx)
+[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md) · [Role register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Charter_Register_v0.83.md) · [GOV-001](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-001_Coworker_Review_and_Decision_Escalation_v0.01.docx) · [SAL-005](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Policy_Letter_v0.05.docx) · [SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx) · [SAL-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-002_Sales_Territory_Assignment_v0.04.docx) · [SAL-003](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-003_Multi_Property_Sales_Accounts_v0.06.docx) · [GOV-002](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_GOV-002_Turning_Founder_Decisions_into_Policy_v0.01.docx)
 
 *Page references.* SAL-002 = territory, allocation and capacity  ·  SAL-003 = buying mandate and group ownership  ·  SAL-005 = inbound handling and promised replies  ·  SAL-007 = conflicting execution evidence  ·  GOV-001 = coworker review and escalation  ·  GOV-002 = turning Founder decisions into policy
 

@@ -30,7 +30,7 @@ Role design — approved. Individual review — seven passes completed and Found
 
 *Page definitions.* S03 — Kiara J. Dawson, Opportunity Qualifier. CST — Central Standard Time under SiteSee’s business calendar.
 
-[Approved charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Kiara_J_Dawson_S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.docx) · [Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.48.md)
+[Approved charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/review/SiteSee_Kiara_J_Dawson_S03_Employee_Charter_v0.01_with_Standing_Instructions_2026-12-03.docx) · [Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md) · [Handoff register](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.48.md)
 
 ## Four routes into qualification
 
@@ -236,7 +236,7 @@ Retain Kiara v0.01 for role design. The separate approval of item 16 is indexed 
 
 *Page definitions.* S03 — Kiara J. Dawson, Opportunity Qualifier. CST — Central Standard Time under SiteSee’s business calendar.
 
-[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Approved policy amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Amendment_v0.03.docx) · [Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+[Standing Instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.01.md) · [Approved policy amendment](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-005_Inbound_Inquiry_Handling_Amendment_v0.03.docx) · [Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 
 ## Overall decision flow
 

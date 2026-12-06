@@ -22,7 +22,7 @@ Before executing work under this charter, check the central policy repository, f
 
 The Founder approved this role design on 4 December 2026 upon incorporation of both Council decisions and the matching handoffs for Arjun, Felix and Rebecca. Qualification is pending. Personal access and live activation each require separate dated evidence.
 
-[Approved policy letters](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved) · [Sales department charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.07.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.75.md) · [Approved §2A](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx)
+[Approved policy letters](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved) · [Sales department charter](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.07.md) · [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.75.md) · [Approved §2A](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.01.docx)
 
 *Authority.* Sales Department Charter v0.06 §§1, 8–11, approved 2 December 2026. Employee Manual v1.8, Monica profile, “Position purpose” and “Decisions and role boundaries.” Portfolio Master v0.03 §§1–3.
 

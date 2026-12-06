@@ -1,0 +1,5 @@
+# Sales department dossier follow-up
+
+[Recommended tests and full-team retests, Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
+
+Add Sales test recommendations and retest results to this issue as the department dossier develops. The first entries are drawn from [Anika Shah’s full-team test notes](S05_Full_Team_Test_Notes.md). Further individual testing was deferred on 3 December 2026.

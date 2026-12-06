@@ -51,7 +51,7 @@ After acceptance, Lucia routes a new sale to Kiara J. Dawson, a service problem 
 
 **Authority and evidence.** Shared Handoff Register v0.65, Inquiry registration, Inbound assignment and Prospect reply · Lucia v0.01, inbound intake · SAL-005 v0.05 §1 and §2 items 1–8, 11 and 15 · Sales v0.06 §§5, 13.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-005 = inbound inquiry handling
 
@@ -75,7 +75,7 @@ A signed sale or recorded decline closes only the supported service. A parent fr
 
 **Authority and evidence.** Manual v1.8, Felix, Rafael and Audrey profiles · Sales v0.06 §§5A, 6, 13–14 · SAL-003 v0.06 §§1–4 · SAL-005 v0.05 §2 items 9–11, 15 · Shared Handoff Register v0.65, Enterprise allocation, Dated promise and Queue disposition.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-003 = multi-property sales accounts  •  SAL-005 = inbound inquiry handling
 
@@ -99,7 +99,7 @@ I stop both dependent transfers, preserve the conflicting evidence and tell Moni
 
 **Authority and evidence.** SAL-007 v0.01 §§1–3, adopted 4 December 2026 · Sales v0.06 §§1–4, 11, 14 · Shared Handoff Register v0.65, Executed return and Accepted record · Arjun v0.01, executed return (proof) · Governance & Risk v0.03 §8, Founder human-signer decision, 30 November 2026 · Architecture v1.6 §§4–5, 9, 11.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-007 = conflicting execution evidence, adopted Sales policy
 
@@ -123,7 +123,7 @@ I close billing and fulfillment intake separately. Payment confirmation, invoici
 
 **Authority and evidence.** Sales v0.06 §§2, 2A, 4, 14 · Shared Handoff Register v0.65, Billing intake, Fulfillment intake and Deposit confirmation · Founder deposit decision, 2 December 2026 · FIN-001 v0.02 §§2–3. Finance and Operations acceptance details require reciprocal implementation evidence.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** FIN-001 = photography holds and electronic payments
 
@@ -149,7 +149,7 @@ I search prior employee and company decisions for the same facts, authority, con
 
 **Authority and evidence.** Standing Instructions v0.02, standing decision procedure and client action link · Sales v0.06 §§3–4, 11 · GOV-001 v0.01, “When the team cannot decide” · CEO Charter v1.1 §3 · Founder decisions of 1, 3 and 4 December 2026.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** GOV-001 = coworker review and decision escalation  •  CST = Central Standard Time  •  CEO = Chief Executive Officer
 
@@ -197,7 +197,7 @@ Cost and risk. Checking existing dispatch records avoids asking the hotel to exp
 
 **Authority and evidence.** Sales v0.06 §§1–4, 11, 14, especially “Proposed event and retry check” · SAL-004 v0.02, “Release and record the result” · SAL-007 v0.01 §§1–3 · Standing Instructions v0.02, client action links · Shared Handoff Register v0.65, Accepted record and Dated promise. Founder decision, 4 December 2026, Felix Kim charter thread.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)  [Approved SAL-007](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_SAL-007_Conflicting_Execution_Evidence_v0.00.docx)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-004 = scope changes and repricing  •  SAL-007 = conflicting execution evidence, adopted Sales policy
 
@@ -215,7 +215,7 @@ I retain Rebecca’s acceptance of the renewal deadline, 20 April 2027 at 17:00 
 
 **Authority and evidence.** Sales v0.06 §§2A–3, Harbor House and Cedar Court worked terms · Shared Handoff Register v0.65, Accepted record, Billing intake, Fulfillment intake, Deposit confirmation and Dated promise. Illustrative walkthrough, no live transaction.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)
 
 **Page references.** CST = Central Standard Time  •  USD = United States dollars
 
@@ -235,7 +235,7 @@ I preserve the original and hold both dependent uses. I alert Monica and identif
 
 **Authority and evidence.** Sales v0.06 §§1–4, 11 · Shared Handoff Register v0.65, Executed return, Accepted record, Billing intake and Fulfillment intake · SAL-004 v0.02, “Release and record the result.” Illustrative walkthrough.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Approved policies](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/Approved)
 
 **Page references.** SAL-004 = scope changes and repricing
 
@@ -253,7 +253,7 @@ If Monica instead accepts a genuine later amendment, the approved Council clarif
 
 **Authority and evidence.** Sales v0.06 §§3–4, 11 · Shared Handoff Register v0.65, Dated promise and Deposit confirmation · Architecture v1.6 §§4–5, 9, 11 · Founder dated-promise decision, 1 December 2026. Illustrative walkthrough.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)
 
 **Page references.** CST = Central Standard Time
 
@@ -307,7 +307,7 @@ On a duplicate, Felix links the existing task. An attributable outbound reply go
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
 
 ---
 
@@ -345,7 +345,7 @@ Felix closes his three transfers on Elise’s, Mateo’s and Rebecca’s respect
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
 
 ---
 
@@ -383,7 +383,7 @@ Harbor House can proceed separately only where the contract permits and Finance 
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
 
 **Page references.** SAL-007 = conflicting execution evidence, adopted Sales policy
 
@@ -427,4 +427,4 @@ An acknowledgment alone leaves fulfillment open. For the approved amendment rout
 
 **Authority and evidence.** Sales v0.06 §§1–6, 11, 13–14 · Shared Handoff Register v0.65, named Sales transfers · Standing Instructions v0.02. Open authority: search prior decisions, recheck effective letters, then Rafael → Simone → Maya → Operating Founder. Record disposition and resume the authorized task.
 
-[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
+[Sales parent](https://github.com/SiteSeeAI/Employee-Charters/blob/sales-Archived/00_Sales_Charter_v0.06.md)  [Shared handoffs](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Shared_Handoff_Register_v0.65.md)  [Standing instructions](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.02.md)
