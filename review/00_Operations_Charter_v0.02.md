@@ -1,6 +1,6 @@
 # Operations Department Charter
 
-Version **v0.02** · Pending Founder Approval for this working charter. The Founder approved the four ledger controls on 6 December 2026. Detailed receiving procedure awaits Elena Brooks’s acceptance.
+Version **v0.02** · Founder Approved for the ledger receiving procedure, 6 December 2026. Remaining department design continues. The Founder approved the four ledger controls on 6 December 2026. Detailed receiving procedure awaits Elena Brooks’s acceptance.
 
 ## Purpose and reporting
 
@@ -26,12 +26,12 @@ SiteSee Corporate Manager and Specialist Structure v2.4, Employee Manual v1.8, A
 flowchart TD
  A["Felix sends executed scope"] --> B["Mateo accepts or returns each fulfillment order"]
  B -->|"Accepted scope"| C["Mateo opens Elise’s deposit confirmation"]
- C --> D["Recheck current ledger evidence immediately before assigning Aaron"]
+ C --> D["Check feed freshness and claim current order version"]
  D -->|"50% floor and exact Founder allocation cover order"| E["Record release and assign scheduling once"]
- D -->|"Shortfall, obsolete allocation or mismatch"| F["Hold affected order and return exact gap to Elise"]
+ D -->|"Feed gap, stale claim, shortfall or mismatch"| F["Hold affected order and return exact gap to Elise"]
  F -->|"Elise supplies corrected evidence"| D
  B -->|"Scope incomplete"| G["Felix repairs scope on the same task"]
  G --> B
 ```
 
-Elise supplies only the ledger evidence permitted for the order. The intake receipt and any independently accepted billing task retain their dispositions. Elena Brooks owns receiving acceptance. The Founder’s ledger decision of 6 December 2026 and Elise Warren v0.01, “Three handoffs, three receipts,” govern this handoff. FIN-004 identifies the Finance two-ledger-check letter. Recording this draft does not activate scheduling.
+Mateo checks feed freshness and conditionally claims the current order before assigning Aaron. A changed version reopens verification. Elise resolves affected orders. A failed common floor holds every dependent order. Independent invoices may proceed. Elise supplies only the ledger evidence permitted for the order. The intake receipt and any independently accepted billing task retain their dispositions. Elena Brooks owns receiving acceptance. The Founder’s ledger decision of 6 December 2026 and Elise Warren v0.01, “Three handoffs, three receipts,” govern this handoff. FIN-004 identifies the Finance two-ledger-check letter. Elena must verify receiving evidence before scheduling is activated.
