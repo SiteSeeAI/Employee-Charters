@@ -1,5 +1,9 @@
 # Finance change
 
+## 5 December 2026 · Anthony Mercer v0.01 submitted for blind testing
+
+The Operating Founder approved all five supplemental Council recommendations for inclusion. Cases 4–8 and their decision charts cover reopened balances, unapplied cash, installment maturity, changed payment contacts and distinct withdrawal and refund decisions. The charter remains Pending Founder Approval for role design. FIN-003 v0.00 is in effect.
+
 ## 5 December 2026 · Founder accepts FIN-003 and requests a further Council review
 
 The Operating Founder stated, “I accept the collection notice procedure.” [FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) was adopted effective 5 December 2026. The [supplemental Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Supplemental_Council_Review_v0.00.docx) recommends five clarifications for Anthony’s draft concerning repeat notices, unapplied cash, installments, replacement contacts and combined withdrawal/refund requests. Anthony’s charter v0.00 remains Pending Founder Approval. The reviewed cases are proposed for inclusion in his role design. Receiving tests remain open.
