@@ -1,5 +1,11 @@
 # Finance change
 
+## 5 December 2026 · Anthony Mercer v0.01 incorporated and blind-scored
+
+The Operating Founder approved all five supplemental Council recommendations for incorporation. Anthony’s role-design charter v0.01 remains **Pending Founder Approval**. The frozen first submission scored **100/100**, with 20/20 for each of five cases, 25/25 weighted checks, all seven required releases and zero critical failures over 18 synthetic event checkpoints. No live customer dispatch or monetary transaction occurred. Helen owns qualification and Daniel and Simone retain Finance and Sales receiving acceptance.
+
+[Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Markdown charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Scored simulation and reproducible evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/finance/review/simulations/anthony_f04_blind) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+
 ## 5 December 2026 · Anthony Mercer v0.01 submitted for blind testing
 
 The Operating Founder approved all five supplemental Council recommendations for inclusion. Cases 4–8 and their decision charts cover reopened balances, unapplied cash, installment maturity, changed payment contacts and distinct withdrawal and refund decisions. The charter remains Pending Founder Approval for role design. FIN-003 v0.00 is in effect.
