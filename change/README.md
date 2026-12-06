@@ -1,5 +1,11 @@
 # Finance change
 
+## 5 December 2026 · Anthony Mercer v0.01 approved for role design
+
+The Operating Founder stated “approved charter.” The approval covers Anthony Mercer (F04), Collections Specialist, charter v0.01, including the five Council recommendations tested on the Finance branch. All five cases scored 20/20 on the first blind submission, with zero critical failures. Helen Marshall retains qualification. Named access, Finance and Sales receiving acceptance, and live activation require separate evidence.
+
+[Approved Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Approved Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Frozen simulation evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/8fd51bd51245d637a441b0ae4bc82a9d60581ecd/review/simulations/anthony_f04_blind)
+
 ## 5 December 2026 · Anthony Mercer v0.01 incorporated and blind-scored
 
 The Operating Founder approved all five supplemental Council recommendations for incorporation. Anthony’s role-design charter v0.01 remains **Pending Founder Approval**. The frozen first submission scored **100/100**, with 20/20 for each of five cases, 25/25 weighted checks, all seven required releases and zero critical failures over 18 synthetic event checkpoints. No live customer dispatch or monetary transaction occurred. Helen owns qualification and Daniel and Simone retain Finance and Sales receiving acceptance.

@@ -2,7 +2,7 @@
 
 F04 · Collections Specialist · v0.01  
 
-**Pending Founder Approval** · 5 December 2026
+**Founder Approved for Role Design** · 5 December 2026
 
 ![Anthony Mercer](../Employee%20Charters/Portraits/F04_Anthony_Mercer.jpg)
 
@@ -162,7 +162,7 @@ On invoice, payment, dispute, returned decision, transfer or due-time event I lo
 
 #### Governance and change record
 
-v0.01 submitted 5 December 2026 for Anthony’s role design. The Founder approved the five supplemental Council recommendations for incorporation and blind simulation. Cases 4–8 implement that decision. Status: Pending Founder Approval. Helen owns the role. Daniel owns Finance implementation acceptance and Simone owns Sales receiving evidence. Record the Founder’s decision, date, scope, conditions and evidence when received. Renee publishes approved versions, Grace closes implementation after supervisors accept evidence, and Arthur links closure to the decision. Qualification, named access and live activation each require their own dated evidence.
+On 5 December 2026 the Operating Founder approved Anthony’s charter v0.01 for role design after cases 4–8 passed the blind simulation. All five recommendations are incorporated. The first submission scored 100/100 with zero critical failures. Helen owns the role. Daniel owns Finance implementation acceptance and Simone owns Sales receiving evidence. Decision recorded 5 December 2026: “approved charter.” Evidence: the frozen v0.01 charter and Finance test issue #7, comment 7449611190. Renee publishes approved versions, Grace closes implementation after supervisors accept evidence, and Arthur links closure to the decision. Qualification, named access and live activation each require their own dated evidence.
 
 *Portfolio v0.03 §§9–12. Charter Program Blueprint v0.14, “Development and approval sequence” and working records. Governance and Risk v0.03 §4. Stage 2 Web Workflow Pilot v0.02, property receipt exception. System Architecture v1.6, validated events and test stages. Finance v0.04, “Authority, verification and revision record.”*
 
