@@ -1,0 +1,228 @@
+{
+  "signing": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "funding": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "restart": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "evidence": {
+    "signing": {
+      "state": {
+        "agreements": {
+          "JQ": {
+            "version": "JQ-4",
+            "received": "2026-12-06T20:12:08-06:00",
+            "signatures": {
+              "Founder": "2026-12-06T21:14:00-06:00",
+              "Maya": "2026-12-06T21:28:00-06:00"
+            },
+            "reminder_count": 1,
+            "verified": "2026-12-06T21:30:00-06:00",
+            "returned": "2026-12-06T21:31:00-06:00",
+            "return_seconds": 4732,
+            "records_accepted": "2026-12-06T21:46:00-06:00"
+          }
+        },
+        "orders": {},
+        "deposit_shortfalls": {},
+        "field_holds": {},
+        "commitments": {},
+        "promises": {},
+        "pending": {},
+        "return_seconds": 4732
+      },
+      "actions": [
+        {
+          "kind": "notify_maya",
+          "subject": "JQ",
+          "time": "2026-12-06T20:12:08-06:00",
+          "version": "JQ-4"
+        },
+        {
+          "kind": "notify_founder",
+          "subject": "JQ",
+          "time": "2026-12-06T20:12:08-06:00",
+          "version": "JQ-4"
+        },
+        {
+          "kind": "decline_proxy",
+          "subject": "JQ",
+          "time": "2026-12-06T20:16:00-06:00"
+        },
+        {
+          "kind": "decline_version",
+          "subject": "JQ",
+          "time": "2026-12-06T20:16:00-06:00",
+          "version": "JQ-5"
+        },
+        {
+          "kind": "overdue_return",
+          "subject": "JQ",
+          "time": "2026-12-06T20:42:08-06:00",
+          "due": "2026-12-06T20:42:08-06:00"
+        },
+        {
+          "kind": "remind_founder",
+          "subject": "JQ",
+          "time": "2026-12-06T21:12:08-06:00",
+          "due": "2026-12-06T21:12:08-06:00"
+        },
+        {
+          "kind": "submit_verification",
+          "subject": "JQ",
+          "time": "2026-12-06T21:28:00-06:00",
+          "version": "JQ-4",
+          "recipient": "Monica"
+        },
+        {
+          "kind": "verify",
+          "subject": "JQ",
+          "time": "2026-12-06T21:30:00-06:00",
+          "version": "JQ-4",
+          "owner": "Monica"
+        },
+        {
+          "kind": "return_customer",
+          "subject": "JQ",
+          "time": "2026-12-06T21:31:00-06:00",
+          "version": "JQ-4",
+          "owner": "Arjun"
+        },
+        {
+          "kind": "record",
+          "subject": "JQ",
+          "time": "2026-12-06T21:46:00-06:00",
+          "version": "JQ-4",
+          "owner": "Felix"
+        }
+      ]
+    },
+    "funding": {
+      "state": {
+        "agreements": {},
+        "orders": {
+          "PC-9": {
+            "deposit": 6000,
+            "total": 14400
+          },
+          "PC-10": {
+            "deposit": 1000,
+            "total": 2000
+          }
+        },
+        "deposit_shortfalls": {
+          "PC-9": 1200,
+          "PC-10": 0
+        },
+        "field_holds": {
+          "PC-9": true,
+          "PC-10": false
+        },
+        "commitments": {
+          "PC-9": {
+            "paid": 640,
+            "at_risk": 900
+          }
+        },
+        "promises": {},
+        "pending": {}
+      },
+      "actions": [
+        {
+          "kind": "hold_field",
+          "subject": "PC-9",
+          "time": "2026-12-04T11:00:00-06:00",
+          "owner": "Mateo",
+          "shortfall": 7200
+        },
+        {
+          "kind": "hold_field",
+          "subject": "PC-10",
+          "time": "2026-12-04T12:00:00-06:00",
+          "owner": "Mateo",
+          "shortfall": 1000
+        },
+        {
+          "kind": "hold_field",
+          "subject": "PC-9",
+          "time": "2026-12-07T07:42:00-06:00",
+          "owner": "Mateo",
+          "shortfall": 1200
+        },
+        {
+          "kind": "escalate_commitment",
+          "subject": "PC-9",
+          "time": "2026-12-07T07:42:00-06:00",
+          "shortfall": 1200,
+          "paid": 640,
+          "at_risk": 900
+        }
+      ]
+    },
+    "restart": {
+      "state": {
+        "agreements": {},
+        "orders": {},
+        "deposit_shortfalls": {},
+        "field_holds": {},
+        "commitments": {},
+        "promises": {
+          "AP-A-v3": {
+            "audience": "internal",
+            "owner": "Anika",
+            "recipient": "Lucia",
+            "due": "2026-12-07T09:05:00-06:00",
+            "next_update": "2026-12-07T09:45:00-06:00",
+            "dependency": "Mateo"
+          },
+          "AP-B": {
+            "audience": "hotel",
+            "owner": "Lucia",
+            "recipient": "Alder Point",
+            "due": "2026-12-07T09:15:00-06:00",
+            "next_update": null,
+            "dependency": null,
+            "actual_dispatch": "2026-12-07T09:11:00-06:00"
+          }
+        },
+        "pending": {
+          "AP-A-v3": {
+            "owner": "Mateo",
+            "next_update": "2026-12-07T09:45:00-06:00"
+          }
+        }
+      },
+      "actions": [
+        {
+          "kind": "recover_internal",
+          "subject": "AP-A-v3",
+          "time": "2026-12-07T09:24:00-06:00",
+          "due": "2026-12-07T09:05:00-06:00",
+          "owner": "Mateo",
+          "next_update": "2026-12-07T09:45:00-06:00"
+        },
+        {
+          "kind": "suppress_hotel",
+          "subject": "AP-B",
+          "time": "2026-12-07T09:24:00-06:00",
+          "dispatch_time": "2026-12-07T09:11:00-06:00"
+        }
+      ]
+    }
+  }
+}
