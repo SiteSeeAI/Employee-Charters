@@ -14,3 +14,7 @@ Record input task/version, expected and observed payload, designated queue recei
 | Daniel, Elena and Simone · receiving acceptance | Each owner tests actual receipt, return and pending on their assigned version, including one missing field at the recipient. Record open work at 12 elapsed hours and immediate escalation for urgent exposure. Supplier support, model qualification, named access and formal activation require distinct evidence. |
 
 Status on 6 December 2026. Proposed integrated retests. The office simulation records role-design evidence. The accountable supervisors must accept live receiving evidence before activation.
+
+## Council corrections accepted for simulation, 6 December 2026
+
+At configured receiving endpoints replay the authority chain, inspect both the submission deadline and financial-effect fields in the Founder notice, and give David one replay plus a distinct same-amount posting on the original refund. Record the actual received fields, decisions and corrections. See the [focused software results](../Simulations/lydia_f07/council-retest/README.md).

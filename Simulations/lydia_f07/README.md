@@ -1,5 +1,7 @@
 # F07 · Lydia Tran · Blind exercise and fresh retest
 
+**Later Council review, 6 December 2026.** The published 15/15 applied to the prior rubric. Three additional receiving checks reproduced defects in this sealed return. The [corrected software simulation and new score](council-retest/README.md) are filed separately.
+
 An independent runner received fresh case inputs and the locked narrative. The scorer retained the key until the first run was sealed. Each family earns one point each for action, timing, evidence, next owner and observed recipient payload. Each dimension requires all applicable branches to pass. A missing or premature event fails that dimension. The correction run used fresh references, amounts and a revised, locked narrative. The runner knew which defects required correction. The scoring key was withheld.
 
 | Case and run | Action | Timing | Evidence | Next owner | Recipient | Total |

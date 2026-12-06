@@ -1,0 +1,37 @@
+{
+  "points": 6,
+  "possible": 6,
+  "receiver_files": 339,
+  "scores": [
+    {
+      "criterion": "check_decisions",
+      "points": 1,
+      "finding": "Four revised decisions, both Founder channels, named views and recorded dissent or pending review."
+    },
+    {
+      "criterion": "check_returns",
+      "points": 1,
+      "finding": "Ordered, linked receipt chain and separate execution assignments on all four revised transactions."
+    },
+    {
+      "criterion": "check_deadline",
+      "points": 1,
+      "finding": "TR598 reached the processor at 15:19; its 16:10 notice retained both holds and the 16:30 inquiry."
+    },
+    {
+      "criterion": "check_timing_variants",
+      "points": 1,
+      "finding": "On time, late and unverified classified independently of outcome in the autumn clock-change cases."
+    },
+    {
+      "criterion": "check_postings",
+      "points": 1,
+      "finding": "Both receivers got the same original payment and posting evidence; missing and conflicting IDs yielded zero sends."
+    },
+    {
+      "criterion": "check_amounts",
+      "points": 1,
+      "finding": "Original corrected refund 790 USD; fresh corrected refund 1,140 USD after two distinct 360 USD reversals and one replay."
+    }
+  ]
+}
