@@ -1,0 +1,76 @@
+{
+  "journal": [
+    {
+      "at": "2026-12-07T09:20:00-06:00",
+      "event": "invoice",
+      "result": "invoice_registered",
+      "payer": "HGR-418",
+      "invoice": "INV-622"
+    },
+    {
+      "at": "2026-12-07T09:58:11-06:00",
+      "event": "prepare",
+      "result": "first_check",
+      "notice": "N-774",
+      "payer": "HGR-418",
+      "invoice": "INV-622",
+      "version": 1,
+      "customer_invoices": [
+        "INV-622"
+      ],
+      "open": "1742.35",
+      "pending_refs": [],
+      "disputed": "0",
+      "prior_submissions": [],
+      "collectible": "1742.35"
+    },
+    {
+      "at": "2026-12-07T09:59:58-06:00",
+      "event": "receipt",
+      "result": "received_applied",
+      "payer": "HGR-418",
+      "ref": "B-93317",
+      "amount": "1742.35"
+    },
+    {
+      "at": "2026-12-07T10:00:00-06:00",
+      "event": "dispatch",
+      "result": "cancelled_no_collectible_balance",
+      "payer": "HGR-418",
+      "invoice": "INV-622",
+      "version": 2,
+      "customer_invoices": [
+        "INV-622"
+      ],
+      "open": "0.00",
+      "pending_refs": [],
+      "disputed": "0",
+      "prior_submissions": [],
+      "notice": "N-774",
+      "collectible": "0",
+      "next_owner": "Anthony"
+    },
+    {
+      "at": "2026-12-07T10:00:01-06:00",
+      "event": "dispatch",
+      "result": "retry_suppressed",
+      "payer": "HGR-418",
+      "invoice": "INV-622",
+      "version": 2,
+      "customer_invoices": [
+        "INV-622"
+      ],
+      "open": "0.00",
+      "pending_refs": [],
+      "disputed": "0",
+      "prior_submissions": [],
+      "notice": "N-774",
+      "collectible": "0"
+    }
+  ],
+  "simulated_submissions": 0,
+  "posted_receipt_count": 1,
+  "invoice_balances": {
+    "INV-622": "0.00"
+  }
+}

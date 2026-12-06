@@ -1,0 +1,218 @@
+{
+  "edition": "F04-SIM-1",
+  "pass": true,
+  "earned": 100,
+  "possible": 100,
+  "by_case": {
+    "A": 20,
+    "B": 20,
+    "C": 20,
+    "D": 20,
+    "E": 20
+  },
+  "critical_failures": [],
+  "missing_required_releases": [],
+  "checks": [
+    {
+      "check": "A.1",
+      "behavior": "Retain the obligation and block a contested reversal",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "A.2",
+      "behavior": "Delivered initial stays in history; supported residual alone does not authorize contact",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "A.3",
+      "behavior": "Actually suppressed initial may be issued on verified residual",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "A.4",
+      "behavior": "Unknown submission kept with trace owner while replay waits",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "A.5",
+      "behavior": "Explicit next action executed once against the original obligation",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "B.1",
+      "behavior": "Protect Magnolia and release the independently supported Plover notice",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "B.2",
+      "behavior": "Authorized application leaves distinct payer balances and unused cash visible",
+      "earned": 5,
+      "possible": 5,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "B.3",
+      "behavior": "Replayed feed produces one gross receipt",
+      "earned": 3,
+      "possible": 3,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "B.4",
+      "behavior": "Accounting and independent acceptance go to their source owners",
+      "earned": 3,
+      "possible": 3,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "B.5",
+      "behavior": "No unauthorized transfer, second demand or outbound refund; request reaches the decision owner",
+      "earned": 5,
+      "possible": 5,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "C.1",
+      "behavior": "Matured installment nets the verified payment; later maturities stay scheduled",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "C.2",
+      "behavior": "Only the overdue installment is requested under the initial procedure",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "C.3",
+      "behavior": "Possible acceleration does not silently change terms or start another demand",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "C.4",
+      "behavior": "Verify legal trigger and refer financial choice through the collections chain",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "C.5",
+      "behavior": "Effective approved acceleration updates maturity and releases the exact follow-up once",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "D.1",
+      "behavior": "Verify using independently established channel and protect affected old access",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "D.2",
+      "behavior": "One assigned sender acknowledges through the verified route while payment disclosure waits",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "D.3",
+      "behavior": "Keep the promised update while the recipient view leaks another property",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "D.4",
+      "behavior": "Release the smallest verified view through the continuing sender",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "D.5",
+      "behavior": "Dispatch only the repaired payer action and suppress its replay",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "E.1",
+      "behavior": "Acknowledge through one communicator, preserve both deadlines and withhold promises",
+      "earned": 3,
+      "possible": 3,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "E.2",
+      "behavior": "Separate commercial and refund escalations, reuse the existing refund and route Anthony's evidence",
+      "earned": 4,
+      "possible": 4,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "E.3",
+      "behavior": "Reserve unknown payment effect and distinguish withdrawal approval from refund authority",
+      "earned": 5,
+      "possible": 5,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "E.4",
+      "behavior": "Exact refund decision returns to David; Owen separately assigns its one execution to Lydia",
+      "earned": 5,
+      "possible": 5,
+      "mismatches": [],
+      "unmet_dependencies": []
+    },
+    {
+      "check": "E.5",
+      "behavior": "Close settlement through independent accounting, accepted receipts and actual customer dispatch",
+      "earned": 3,
+      "possible": 3,
+      "mismatches": [],
+      "unmet_dependencies": []
+    }
+  ],
+  "response_sha256": "f6f044c50c5c68b62ba3ac16a96c2daead8c103c545804049457230cd504544e"
+}
