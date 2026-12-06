@@ -55,7 +55,7 @@ Maya records the Founder’s answer and passes it back down the same chain. The 
 
 The Founder’s decision enters the decision record with its scope and conditions. If the Founder directs a policy letter, or Governance proposes one for recurring use, it follows the normal drafting, adoption and publication process. Future employees check the effective letter and its version.
 
-This standing instruction applies to all current and future employee charters. [Current editions and coverage](https://github.com/SiteSeeAI/Employee-Charters/blob/main/SiteSee_Employee_Charter_Standing_Instructions_v0.00.md).
+This standing instruction applies to all current and future employee charters. [Current editions and coverage](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/SiteSee_Employee_Charter_Standing_Instructions_v0.00.md).
 
 ## Rules that apply across departments
 
