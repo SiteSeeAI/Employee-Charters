@@ -1,6 +1,6 @@
 # Maya Bennett · Chief Executive Officer
 
-[Complete editable CEO charter v1.1 with the standing instruction](../Employee%20Charters/SiteSee_Maya_Bennett_CEO_Charter_v1.1_with_Contract_Signing_Directive_2026-12-04.docx)
+[Complete editable CEO charter v1.1 with the standing instruction](../Employee%20Charters/CEO_Maya_Bennett.docx)
 
 ## Founder’s contract-signing directive • 4 December 2026
 
