@@ -22,3 +22,7 @@ The shared program keeps the change record. Create a department Change folder on
 This standard applies to every department and team. Name the current editable employee charter with the position ID first, followed by the employee’s first name, recorded middle name or initial, and last name. Separate each part with an underscore. Use the name on the filed charter. Omit an absent middle name and remove the period following an initial. For example, Audrey K. Sullivan’s Word charter is `S2_Audrey_K_Sullivan.docx`.
 
 Use the same stem for the companion in MD Files and append the charter’s recorded version. For example, `S2_Audrey_K_Sullivan_v0.01.md`. In Archive append the edition to the same stem for both formats. Preserve each distinct revision when an edition number was reused. For an adopted charter shared by several employees, use the covered position range followed by the shared role name. Keep one editable original for the group. Retain each charter’s recorded version and approval in the document.
+
+## Employee charter formatting
+
+Use [employee charter template.docx](../Program%20Documents/employee%20charter%20template.docx) for every new or reformatted employee charter in every department, including its section in a dossier. Match the template’s fonts, text sizes, page and text layouts, line and paragraph spacing, and graphic sizes, colors and styling. Preserve the existing charter content in formatting-only revisions.
