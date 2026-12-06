@@ -1,10 +1,14 @@
 # Finance change
 
+## 5 December 2026 · Founder accepts FIN-003 and requests a further Council review
+
+The Operating Founder stated, “I accept the collection notice procedure.” [FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) was adopted effective 5 December 2026. The [supplemental Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Supplemental_Council_Review_v0.00.docx) recommends five clarifications for Anthony’s draft concerning repeat notices, unapplied cash, installments, replacement contacts and combined withdrawal/refund requests. Anthony’s charter v0.00 remains Pending Founder Approval. The reviewed cases are proposed for inclusion in his role design. Receiving tests remain open.
+
 ## 5 December 2026 · Anthony Mercer submitted for role-design review
 
 **F04 · Anthony Mercer, Collections Specialist · v0.00 · Pending Founder Approval.** Anthony reports to Helen Marshall (F1) and has no direct reports. Elise Warren’s Founder-approved v0.01 supplies the shared Collectible balance handoff under Finance v0.04. The draft covers legal payer, signed due terms, gross credit, disputed lines, a single communicator and the Founder’s exact financial disposition. Qualification, named access and live activation remain open.
 
-[Charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Charter in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.00.md) · [Council review in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Council_Review_v0.00.docx) · [Council review in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_Council_Review_v0.00.md) · [Proposed first-notice procedure FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+[Charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Charter in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.00.md) · [Council review in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Council_Review_v0.00.docx) · [Council review in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_Council_Review_v0.00.md) · [Proposed first-notice procedure FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/b675b8314ddc8fa5d5ef7ad6a76c1ea94190e5b3/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
 
 ## 5 December 2026 · Elise Warren approved for role design
 
