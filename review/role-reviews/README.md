@@ -4,6 +4,7 @@
 
 | Role | Current charter | Editable Word | Decision |
 |---|---|---|---|
+| F01 · Irene Castillo | [v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F01%20Castillo%20Irene%20Charter%20v0.000.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F01%20Castillo%20Irene%20Charter%20v0.000.docx) | Pending Founder Approval, 6 December 2026. |
 | F03 · Elise Warren | [v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F03_Elise_Warren_v0.02.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F03%20Warren%20Elise%20Charter%20v0.002.docx) | Founder Approved for Role Design, 6 December 2026. |
 | F04 · Anthony Mercer | [v0.02](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.02.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04%20Mercer%20Anthony%20Charter%20v0.002.docx) | Founder Approved for Role Design, 6 December 2026. |
 | F05 · Hannah Louise Bell | [v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F05_Hannah_Louise_Bell_v0.03.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F05%20Bell%20Hannah%20Louise%20Charter%20v0.003.docx) | Founder Approved for Role Design, 6 December 2026. |

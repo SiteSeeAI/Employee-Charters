@@ -1,5 +1,7 @@
 # Finance change
 
+**6 December 2026 · Irene Castillo, Ledger Specialist (F01), v0.00 · Pending Founder Approval.** The draft covers verified ledger postings, unapplied receipts and linked corrections. Helen owns the role and Samuel independently reconciles. Final fresh blind retest 51/51 (22 ledger and 29 downstream). The post-Council multiple-report correction also passed the same 51 checks after unblinding. Role qualification, named permissions, receiving acceptance and live activation remain open. [Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F01%20Castillo%20Irene%20Charter%20v0.000.docx) · [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F01%20Castillo%20Irene%20Council%20Review%20v0.000.docx) · [Scores and evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/Irene-Castillo/README.md) · [Deferred tests](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Recommended%20Tests/F01-Irene-Castillo.md).
+
 **Founder disposition · F07 Lydia Tran v0.01**
 
 On 6 December 2026 the Operating Founder approved Lydia Tran’s v0.01 Transaction Processor charter for role design after the independent software retest passed all six criteria. Owen T. Fischer owns qualification. Named payment-system access, live controls, receiving-supervisor acceptance and live activation remain open.
