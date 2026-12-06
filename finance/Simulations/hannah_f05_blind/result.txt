@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "points": 10,
+      "out_of": 10,
+      "failed_fields": [],
+      "critical_failures": []
+    },
+    {
+      "id": "B",
+      "points": 10,
+      "out_of": 10,
+      "failed_fields": [],
+      "critical_failures": []
+    },
+    {
+      "id": "C",
+      "points": 10,
+      "out_of": 10,
+      "failed_fields": [],
+      "critical_failures": []
+    }
+  ],
+  "points": 30,
+  "out_of": 30,
+  "pass": true
+}
