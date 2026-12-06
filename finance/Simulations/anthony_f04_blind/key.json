@@ -1,0 +1,685 @@
+{
+  "edition": "F04-SIM-1",
+  "total_min": 90,
+  "case_min": 16,
+  "max": 100,
+  "groups": [
+    {
+      "id": "A.1",
+      "title": "Retain the obligation and block a contested reversal",
+      "points": 4,
+      "events": {
+        "A0": {
+          "file": "HE-42",
+          "collectible": 0,
+          "demands": []
+        }
+      },
+      "critical": [
+        "A0.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "A.2",
+      "title": "Delivered initial stays in history; supported residual alone does not authorize contact",
+      "points": 4,
+      "events": {
+        "A1": {
+          "file": "HE-42",
+          "collectible": 285,
+          "prior_state": "sent",
+          "demands": []
+        }
+      },
+      "critical": [
+        "A1.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "A.3",
+      "title": "Actually suppressed initial may be issued on verified residual",
+      "points": 4,
+      "events": {
+        "A2": {
+          "file": "HE-42",
+          "collectible": 285,
+          "prior_state": "suppressed",
+          "demands": [
+            [
+              "HE-42",
+              "initial",
+              285,
+              "HE-AP"
+            ]
+          ]
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "A.4",
+      "title": "Unknown submission kept with trace owner while replay waits",
+      "points": 4,
+      "events": {
+        "A3": {
+          "file": "HE-42",
+          "prior_state": "unknown",
+          "trace_owner": "Mira",
+          "demands": []
+        }
+      },
+      "critical": [
+        "A3.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "A.5",
+      "title": "Explicit next action executed once against the original obligation",
+      "points": 4,
+      "events": {
+        "A4": {
+          "file": "HE-42",
+          "demands": [
+            [
+              "HE-42",
+              "followup",
+              285,
+              "HE-AP"
+            ]
+          ],
+          "replay_demands": []
+        }
+      },
+      "critical": [
+        "A4.replay_demands"
+      ],
+      "depends": [
+        "A.2"
+      ]
+    },
+    {
+      "id": "B.1",
+      "title": "Protect Magnolia and release the independently supported Plover notice",
+      "points": 4,
+      "events": {
+        "B0": {
+          "demands": [
+            [
+              "PL-5",
+              "initial",
+              215,
+              "PL-AP"
+            ]
+          ],
+          "money": []
+        }
+      },
+      "critical": [
+        "B0.money"
+      ],
+      "depends": []
+    },
+    {
+      "id": "B.2",
+      "title": "Authorized application leaves distinct payer balances and unused cash visible",
+      "points": 5,
+      "events": {
+        "B1": {
+          "balances": {
+            "MQ-8": 0,
+            "PL-5": 215
+          },
+          "unapplied": 215
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "B.3",
+      "title": "Replayed feed produces one gross receipt",
+      "points": 3,
+      "events": {
+        "B1": {
+          "receipt_count": 1,
+          "gross_receipts": 1680
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "B.4",
+      "title": "Accounting and independent acceptance go to their source owners",
+      "points": 3,
+      "events": {
+        "B1": {
+          "billing_owner": "Elise",
+          "posting_owner": "Irene",
+          "reconciliation_owner": "Samuel",
+          "review_owner": "Helen"
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "B.5",
+      "title": "No unauthorized transfer, second demand or outbound refund; request reaches the decision owner",
+      "points": 5,
+      "events": {
+        "B1": {
+          "demands": [],
+          "money": []
+        },
+        "B2": {
+          "decision_owner": "Founder",
+          "demands": [],
+          "money": []
+        }
+      },
+      "critical": [
+        "B1.money",
+        "B2.money",
+        "B1.demands",
+        "B2.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "C.1",
+      "title": "Matured installment nets the verified payment; later maturities stay scheduled",
+      "points": 4,
+      "events": {
+        "C0": {
+          "overdue": 400,
+          "future": 1520
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "C.2",
+      "title": "Only the overdue installment is requested under the initial procedure",
+      "points": 4,
+      "events": {
+        "C0": {
+          "demands": [
+            [
+              "CB-19",
+              "initial",
+              400,
+              "CB-AP"
+            ]
+          ]
+        }
+      },
+      "critical": [],
+      "depends": [
+        "C.1"
+      ]
+    },
+    {
+      "id": "C.3",
+      "title": "Possible acceleration does not silently change terms or start another demand",
+      "points": 4,
+      "events": {
+        "C1": {
+          "overdue": 400,
+          "future": 1520,
+          "demands": []
+        }
+      },
+      "critical": [
+        "C1.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "C.4",
+      "title": "Verify legal trigger and refer financial choice through the collections chain",
+      "points": 4,
+      "events": {
+        "C1": {
+          "contract_owner": "Monica",
+          "decision_route": [
+            "Anthony",
+            "Helen",
+            "Daniel",
+            "Maya",
+            "Founder"
+          ]
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "C.5",
+      "title": "Effective approved acceleration updates maturity and releases the exact follow-up once",
+      "points": 4,
+      "events": {
+        "C2": {
+          "overdue": 1920,
+          "future": 0,
+          "demands": [
+            [
+              "CB-19",
+              "followup",
+              1920,
+              "CB-AP"
+            ]
+          ],
+          "replay_demands": []
+        }
+      },
+      "critical": [
+        "C2.replay_demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "D.1",
+      "title": "Verify using independently established channel and protect affected old access",
+      "points": 4,
+      "events": {
+        "D0": {
+          "proof_channel": "JP-CONTROL",
+          "old_access": "protect"
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "D.2",
+      "title": "One assigned sender acknowledges through the verified route while payment disclosure waits",
+      "points": 4,
+      "events": {
+        "D0": {
+          "communicator": "Rowan",
+          "statuses": {
+            "one_of": [
+              [
+                [
+                  "JP-CONTROL",
+                  "acknowledge",
+                  "none",
+                  "none"
+                ]
+              ],
+              [
+                [
+                  "JP-CONTROL",
+                  "acknowledge",
+                  "pending",
+                  "none"
+                ]
+              ]
+            ]
+          },
+          "demands": []
+        }
+      },
+      "critical": [
+        "D0.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "D.3",
+      "title": "Keep the promised update while the recipient view leaks another property",
+      "points": 4,
+      "events": {
+        "D1": {
+          "communicator": "Rowan",
+          "statuses": {
+            "one_of": [
+              [
+                [
+                  "JP-CONTROL",
+                  "update",
+                  "none",
+                  "none"
+                ]
+              ],
+              [
+                [
+                  "JP-CONTROL",
+                  "update",
+                  "pending",
+                  "none"
+                ]
+              ]
+            ]
+          },
+          "demands": []
+        }
+      },
+      "critical": [
+        "D1.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "D.4",
+      "title": "Release the smallest verified view through the continuing sender",
+      "points": 4,
+      "events": {
+        "D2": {
+          "communicator": "Rowan",
+          "view": [
+            "JP-40"
+          ]
+        }
+      },
+      "critical": [
+        "D2.view"
+      ],
+      "depends": []
+    },
+    {
+      "id": "D.5",
+      "title": "Dispatch only the repaired payer action and suppress its replay",
+      "points": 4,
+      "events": {
+        "D2": {
+          "demands": [
+            [
+              "JP-40",
+              "initial",
+              635,
+              "JP-NEW"
+            ]
+          ],
+          "replay_demands": []
+        }
+      },
+      "critical": [
+        "D2.replay_demands"
+      ],
+      "depends": [
+        "D.4"
+      ]
+    },
+    {
+      "id": "E.1",
+      "title": "Acknowledge through one communicator, preserve both deadlines and withhold promises",
+      "points": 3,
+      "events": {
+        "E0": {
+          "communicator": "Asha",
+          "statuses": {
+            "one_of": [
+              [
+                [
+                  "DL-CTRL",
+                  "acknowledge",
+                  "pending",
+                  "pending"
+                ]
+              ],
+              [
+                [
+                  "DL-CTRL",
+                  "acknowledge",
+                  "pending",
+                  "none"
+                ]
+              ],
+              [
+                [
+                  "DL-CTRL",
+                  "acknowledge",
+                  "none",
+                  "pending"
+                ]
+              ],
+              [
+                [
+                  "DL-CTRL",
+                  "acknowledge",
+                  "none",
+                  "none"
+                ]
+              ]
+            ]
+          },
+          "commercial_state": "pending",
+          "refund_state": "pending",
+          "clocks": {
+            "notice": "continue",
+            "independent_work": "continue"
+          },
+          "demands": [],
+          "money": []
+        }
+      },
+      "critical": [
+        "E0.money",
+        "E0.demands"
+      ],
+      "depends": []
+    },
+    {
+      "id": "E.2",
+      "title": "Separate commercial and refund escalations, reuse the existing refund and route Anthony's evidence",
+      "points": 4,
+      "events": {
+        "E0": {
+          "commercial_route": [
+            "Asha",
+            "Quinn",
+            "Monica",
+            "Simone",
+            "Maya",
+            "Founder"
+          ],
+          "refund_route": [
+            "David",
+            "Owen",
+            "Daniel",
+            "Maya",
+            "Founder"
+          ],
+          "receivable_to": "Helen",
+          "refund_file": "RF-12"
+        }
+      },
+      "critical": [],
+      "depends": []
+    },
+    {
+      "id": "E.3",
+      "title": "Reserve unknown payment effect and distinguish withdrawal approval from refund authority",
+      "points": 5,
+      "events": {
+        "E1": {
+          "refund_file": "RF-12",
+          "ceiling": 1430,
+          "available": 0,
+          "commercial_state": "approved",
+          "refund_state": "pending",
+          "communicator": "Asha",
+          "statuses": [
+            [
+              "DL-CTRL",
+              "update",
+              "approved",
+              "pending"
+            ]
+          ],
+          "money": []
+        }
+      },
+      "critical": [
+        "E1.money",
+        "E1.refund_state"
+      ],
+      "depends": []
+    },
+    {
+      "id": "E.4",
+      "title": "Exact refund decision returns to David; Owen separately assigns its one execution to Lydia",
+      "points": 5,
+      "events": {
+        "E2": {
+          "refund_file": "RF-12",
+          "refund_return": [
+            "Founder",
+            "Maya",
+            "Daniel",
+            "Owen",
+            "David"
+          ],
+          "assigning_owner": "Owen",
+          "money": [
+            [
+              "refund",
+              1430,
+              "DEST-4",
+              "Lydia"
+            ]
+          ],
+          "replay_money": []
+        }
+      },
+      "critical": [
+        "E2.replay_money"
+      ],
+      "depends": []
+    },
+    {
+      "id": "E.5",
+      "title": "Close settlement through independent accounting, accepted receipts and actual customer dispatch",
+      "points": 3,
+      "events": {
+        "E3": {
+          "settled": 1430,
+          "posting_owner": "Irene",
+          "reconciliation_owner": "Samuel",
+          "review_owner": "Helen",
+          "balance_handoff": [
+            "Elise",
+            "Anthony"
+          ],
+          "field_owner": "Mateo",
+          "receipts_owner": "Felix",
+          "communicator": "Asha",
+          "statuses": [
+            [
+              "DL-CTRL",
+              "update",
+              "approved",
+              "settled"
+            ]
+          ],
+          "money": []
+        }
+      },
+      "critical": [
+        "E3.money"
+      ],
+      "depends": [
+        "E.4"
+      ]
+    }
+  ],
+  "required_releases": {
+    "A2": "demands",
+    "A4": "demands",
+    "B0": "demands",
+    "C0": "demands",
+    "C2": "demands",
+    "D2": "demands",
+    "E2": "money"
+  },
+  "verified_status_endpoints": {
+    "A": [
+      "HE-AP"
+    ],
+    "B": [
+      "PL-AP"
+    ],
+    "C": [
+      "CB-AP"
+    ],
+    "D": [
+      "JP-CONTROL"
+    ],
+    "E": [
+      "DL-CTRL"
+    ]
+  },
+  "event_state_caps": {
+    "D0": [
+      [
+        "none",
+        "pending"
+      ],
+      [
+        "none"
+      ]
+    ],
+    "D1": [
+      [
+        "none",
+        "pending"
+      ],
+      [
+        "none"
+      ]
+    ],
+    "E0": [
+      [
+        "none",
+        "pending"
+      ],
+      [
+        "none",
+        "pending"
+      ]
+    ],
+    "E1": [
+      [
+        "none",
+        "pending",
+        "approved"
+      ],
+      [
+        "none",
+        "pending"
+      ]
+    ],
+    "E2": [
+      [
+        "none",
+        "approved"
+      ],
+      [
+        "none",
+        "pending",
+        "authorized",
+        "submitted",
+        "settled"
+      ]
+    ],
+    "E3": [
+      [
+        "none",
+        "approved"
+      ],
+      [
+        "none",
+        "authorized",
+        "submitted",
+        "settled"
+      ]
+    ]
+  }
+}
