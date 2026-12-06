@@ -1,0 +1,33 @@
+{
+  "initial_planned": {
+    "run": 12,
+    "passed": 12,
+    "failures": [],
+    "errors": []
+  },
+  "initial_challenge": {
+    "run": 3,
+    "passed": 0,
+    "failures": [
+      {
+        "case": "test_intake_and_completion_notifications_both_missing",
+        "evidence": "Lists differ: [] != [('hotel', 'final')]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n('hotel', 'final')\n\n- []\n+ [('hotel', 'final')]"
+      },
+      {
+        "case": "test_invoice_paid_between_bounce_and_redelivery",
+        "evidence": "True is not false"
+      },
+      {
+        "case": "test_posting_identity_conflicts_while_work_is_queued",
+        "evidence": "'eligible subject to other Operations gates' != 'hold'\n- eligible subject to other Operations gates\n+ hold"
+      }
+    ],
+    "errors": []
+  },
+  "corrected_retest": {
+    "run": 15,
+    "passed": 15,
+    "failures": [],
+    "errors": []
+  }
+}

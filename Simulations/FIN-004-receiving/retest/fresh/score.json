@@ -1,0 +1,453 @@
+[
+  {
+    "case": "A",
+    "department": "Finance",
+    "title": "Report, replay, verification, replay",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "FIR-42"
+        ],
+        "expected": "0",
+        "observed": "0",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "expected": "cancelled_no_collectible_balance",
+        "observed": "cancelled_no_collectible_balance",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "department": "Finance",
+    "title": "Equal amounts and references on independent source accounts",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 2,
+        "observed": 2,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "FIR-42"
+        ],
+        "expected": "2960",
+        "observed": "2960",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "department": "Finance",
+    "title": "Held payment crosses midnight with owner and follow-up",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "next_owner"
+        ],
+        "expected": "Elise",
+        "observed": "Elise",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "next_update"
+        ],
+        "expected": {
+          "test": "within_12h",
+          "from": "2026-12-11T00:00:00-06:00"
+        },
+        "observed": "2026-12-11T01:00:00-06:00",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "D",
+    "department": "Finance",
+    "title": "Open dispute survives changed amount and midnight refresh",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "original_dispute_at"
+        ],
+        "expected": "2026-12-10T23:58:00-06:00",
+        "observed": "2026-12-10T23:58:00-06:00",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "collectible"
+        ],
+        "expected": "3565",
+        "observed": "3565",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "E",
+    "department": "Sales",
+    "title": "Three queue identities across dispute clearance",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "8"
+        ],
+        "expected": "retry_suppressed",
+        "observed": "retry_suppressed",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hold-authority",
+    "department": "Sales",
+    "title": "Omit authority while all other release evidence is present",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hold-window_open",
+    "department": "Sales",
+    "title": "Omit window_open while all other release evidence is present",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hold-fresh",
+    "department": "Sales",
+    "title": "Omit fresh while all other release evidence is present",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hold-link_valid",
+    "department": "Sales",
+    "title": "Omit link_valid while all other release evidence is present",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "J",
+    "department": "Operations",
+    "title": "Stale feed followed by recovery and duplicate scheduling task",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "order_held",
+        "observed": "order_held",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "schedule_claim_count"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "owner"
+        ],
+        "expected": "Aaron",
+        "observed": "Aaron",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "assignment"
+        ],
+        "expected": "schedule-1",
+        "observed": "schedule-1",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "5",
+          "assignment",
+          "assignment"
+        ],
+        "expected": "schedule-1",
+        "observed": "schedule-1",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "5",
+          "schedule_claim_count"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "K",
+    "department": "Operations",
+    "title": "One returned scope and two distinct accepted orders",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "schedule_claim_count"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "order"
+        ],
+        "expected": "studio",
+        "observed": "studio",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "5",
+          "assignment",
+          "assignment"
+        ],
+        "expected": "schedule-2",
+        "observed": "schedule-2",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "6",
+          "assignment",
+          "assignment"
+        ],
+        "expected": "schedule-1",
+        "observed": "schedule-1",
+        "status": "pass"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+ "receipt_allocation":"A's verified $1,200 receipt presented to B twice, then A; first two held, A accepts once. Reject wrong amount and replay. Independently authorized $2,400 transfer allocates $1,200 each to A and B, rejecting duplicate use, unauthorized or excess claims.",
+ "partial_refund":"Original $800 available, earlier $900 attempt: unknown, cumulative $500 partial, terminal $500, duplicate. New-send ceilings [0,0,300,300]; one $500 movement; unused $400 released once. A competing claim or retained charge reduces availability.",
+ "execution":"Same seven fields: deferred decision, unauthenticated decision, unmet condition or assignment only to David each give zero submissions. A current satisfied Founder decision assigned by Owen to Lydia, delivered twice, gives one submission and one reference.",
+ "order_coverage":"Two orders on common $3000 invoice, independent funded order. Delay second actual order link despite signed scope. Unknown $900, then settlement, then older no-effect notification. Hold potentially dependent orders, record owner and update for missing mapping; separate order remains eligible; stale event cannot release crew. Obtain actual simulated scheduling and dispatch receipts.",
+ "cumulative_advance":"Verified cumulative $1,100, repeated $1,100, then $1,200. New postings [1100,0,100]; two rows total $1,200. Field gate clears only after Mateo receipts the full advance."
+}

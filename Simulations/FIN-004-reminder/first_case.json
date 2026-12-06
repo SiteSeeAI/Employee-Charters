@@ -1,0 +1,7 @@
+[
+  {"at":"2026-12-07T09:20:00-06:00","type":"invoice","payer":"HGR-418","invoice":"INV-622","amount":"1742.35"},
+  {"at":"2026-12-07T09:58:11-06:00","type":"prepare","payer":"HGR-418","invoice":"INV-622","notice":"N-774"},
+  {"at":"2026-12-07T09:59:58-06:00","type":"receipt","payer":"HGR-418","invoice":"INV-622","amount":"1742.35","ref":"B-93317","approved":true,"verified":true},
+  {"at":"2026-12-07T10:00:00-06:00","type":"dispatch","notice":"N-774"},
+  {"at":"2026-12-07T10:00:01-06:00","type":"dispatch","notice":"N-774"}
+]
