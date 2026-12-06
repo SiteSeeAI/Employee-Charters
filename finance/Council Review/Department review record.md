@@ -1,5 +1,7 @@
 # Finance department review tracker
 
+On 6 December 2026 the Operating Founder approved Lydia Tran’s v0.01 Transaction Processor charter for role design after the independent software retest passed all six criteria. Owen T. Fischer owns qualification. Named payment-system access, live controls, receiving-supervisor acceptance and live activation remain open. [Scored simulation](../Simulations/lydia_f07/council-retest/README.md).
+
 [Employee charter register](Employee%20review%20register.md) · [Employee Markdown files](../MD%20Files) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
 
 5 December 2026 • Daniel Park, Chief Financial Officer • Two teams and 11 positions
