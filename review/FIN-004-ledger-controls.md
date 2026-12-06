@@ -1,5 +1,5 @@
 # Finance ledger controls · 6 December 2026
-The Operating Founder approved four controls for the accounting system. The standing requirement is to inspect the customer register and history when preparing the action and to refresh the affected evidence just before release. [Policy letter FIN-004 v0.00 · wording pending approval](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx). The prior role-design approvals remain in force for their approved scope. The revisions below implement the dated decision and await approval as complete editions.
+The Operating Founder approved four controls for the accounting system. The standing requirement is to inspect the customer register and history when preparing the action and to refresh the affected evidence just before release. [Founder-approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx). Founder approved the standing controls and all four Council safeguards on 6 December 2026. Receiving acceptance and live activation require separate evidence.
 
 - Finance Department v0.05 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/SiteSee_Finance_Department_Charter_v0.05.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/00_Finance_Charter_v0.05.md).
 - Elise Warren v0.02 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F03%20Warren%20Elise%20Charter%20v0.002.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F03_Elise_Warren_v0.02.md).
@@ -7,6 +7,10 @@ The Operating Founder approved four controls for the accounting system. The stan
 - Hannah Louise Bell v0.03 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F05%20Bell%20Hannah%20Louise%20Charter%20v0.003.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F05_Hannah_Louise_Bell_v0.03.md).
 
 [Scored first-run evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-reminder/README.md) · [Full Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/FIN-004_Council_Review.md)
+
+## Approved safeguards
+
+Use the feed’s last successful update. Claim the exact action version once. Hold only affected obligations, including all orders dependent on a failed common floor. Helen monitors exceptions through the daily report and Daniel investigates recurring causes. Technology and the receiving owners must verify the feed-gap and concurrent-release behavior before activation.
 
 ## Shared handoffs
 | Shared task | Sender and recipient | Acceptance evidence and next owner |
@@ -26,3 +30,5 @@ The sender retains each task until the receiver accepts that version or returns 
 - [00_Operations_Charter_v0.02.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/review/00_Operations_Charter_v0.02.md)
 
 [Receiving owners and approval scope](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-receiving-owners.md)
+
+[Two additional simulated release-timing tests and limitations](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-release/README.md). Both passed.

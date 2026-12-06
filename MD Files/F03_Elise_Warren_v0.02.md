@@ -1,6 +1,6 @@
 # Elise Warren
 
-**v0.02 · Ledger revision pending Founder approval · 6 December 2026.** The underlying role-design approval was recorded on 5 December. The Founder approved the four ledger controls on 6 December. [FIN-004 draft letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx).
+**v0.02 · Founder Approved for Role Design · 6 December 2026.** The underlying role design was approved 5 December. The Founder approved this ledger revision and the four safeguards 6 December. [Approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx).
 
 
 ### Billing Specialist · Employee Charter v0.02
@@ -314,16 +314,13 @@ I search the business name, verify the legal payer and customer ID, and match in
 
 ```mermaid
 flowchart TD
-  A["Elise matches payer, invoice and receipt"] --> B{"Enough evidence?"}
-  B -->|Yes| C["Mateo or Anthony refreshes at release"]
-  C --> D{"Still supported?"}
-  D -->|Yes| E["Mateo releases or sender acts once"]
-  D -->|Changed or unclear| F["Elise resolves cash or allocation"]
-  B -->|Unclear| F
-  F -->|Corrected version| A
+ A["Match payer, account, invoice and history"] --> B{"Feed current and application supported?"}
+ B -->|Yes| C["Send versioned evidence to Mateo or Anthony"]
+ B -->|No or changed| D["Elise holds plausible invoices and reconciles"]
+ D -->|Cleared| A
 ```
 
-FIN-004 identifies the two ledger checks. Record both checks, time, evidence, disposition and next owner on the shared task.
+I check source freshness, keep unverified reports separate from posted cash and identify every invoice a receipt could cover. I own the matching exception and next update. Independent obligations proceed. A failed common invoice floor holds every dependent order. FIN-004 v0.01 governs the two checks.
 
 ## Overall decision flow
 

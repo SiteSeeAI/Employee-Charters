@@ -1,6 +1,6 @@
 # Receiving responsibilities and status • 6 December 2026
 
-The policy decision approved four controls. The prepared charter successors carry that decision and retain their own review, implementation and access status. New versioned paths leave current signed-off sources in place.
+Founder approved the standing controls and all four Council safeguards on 6 December 2026. Receiving acceptance and live activation require separate evidence.
 
 | Shared reference | Finance sender | Receiving owner | Check and acceptance evidence |
 |---|---|---|---|
@@ -10,6 +10,6 @@ The policy decision approved four controls. The prepared charter successors carr
 
 Elena Brooks owns acceptance of Operations' receiving procedure. Simone Carter owns Sales receiving evidence. Daniel Park owns Finance receiving evidence. Sales §§2A and 11 carry the department-wide instruction that applies when a Sales sender is assigned. No general collector or bank access is assigned to Sales. Sales roles that originate leads, coordinate signatures, administer records or send renewal notices have no new standing collection authority. Audrey and Felix keep their existing assignment and transfer duties. Rebecca’s renewal notice and Arjun’s signing reminders are separate workflows. A Sales representative or executive applies §11 only within an authorized collection assignment.
 
-Branch directory and head evidence: Operations 2814da6d82f91155d2dec2e59229f7a5ba448f8b and Sales bd2ae59a14f4712ecf7ca1d7371eee60d2524d4d. The compiled Sales dossier and department Word matched their published Git blob IDs before editing. The Operations working department charter and Sales Markdown were retrieved and matched to the exact filed blobs. The approved and archived files remain baseline. These local copies are review successors. The Operations branch had no individual receiving charter or chart. The shared register on the changelog branch is maintained centrally by the filing owner.
+Branch directory and head evidence: Operations 2814da6d82f91155d2dec2e59229f7a5ba448f8b and Sales bd2ae59a14f4712ecf7ca1d7371eee60d2524d4d. The compiled Sales dossier and department Word matched their published Git blob IDs before editing. The Operations working department charter and Sales Markdown were retrieved and matched to the exact filed blobs. The approved and archived files remain baseline. The ledger instructions are approved for design. The Operations branch had no individual receiving charter or chart. The shared register on the changelog branch is maintained centrally by the filing owner.
 
 Sources: Finance F03 Elise Warren v0.01 “Three handoffs, three receipts”; Finance F04 Anthony Mercer v0.01 §§4–5 “Assign the customer conversation” and “Release against the current record”; Finance review tracker, “Finance receiving,” “Operations receiving,” and “Reciprocal Sales handoffs”; Sales Department Charter v0.12 §§2A and 11; Operations Department Charter v0.01 “Signed agreement and deposit confirmation”; Founder decision, 6 December 2026.

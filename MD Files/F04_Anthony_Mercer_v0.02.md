@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Anthony Mercer
 
-**v0.02 · Ledger revision pending Founder approval · 6 December 2026.** The underlying role-design approval was recorded on 5 December. The Founder approved the four ledger controls on 6 December. [FIN-004 draft letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx).
+**v0.02 · Founder Approved for Role Design · 6 December 2026.** The underlying role design was approved 5 December. The Founder approved this ledger revision and the four safeguards 6 December. [Approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx).
 
 
 F04 · Collections Specialist · v0.02  
@@ -355,16 +355,13 @@ I first match the business name to its legal payer and account ID. I review the 
 
 ```mermaid
 flowchart TD
-  A["Anthony checks payer history and due balance"] --> B{"Enough evidence?"}
-  B -->|Yes| C["Refresh cash, disputes, sender and link"]
-  C --> D{"Still supported?"}
-  D -->|Yes| E["Named sender submits once if still due"]
-  D -->|Changed or unclear| F["Anthony cancels or Elise resolves cash"]
-  B -->|Unclear| F
-  F -->|Corrected version| A
+ A["Check payer, history and collectible amount"] --> B{"Feed current, amount still due and version claimed?"}
+ B -->|Yes| C["Named sender submits once and records reference"]
+ B -->|No or changed| D["Cancel settled notice or hold affected lines with Elise"]
+ D -->|Cleared| A
 ```
 
-FIN-004 identifies the two ledger checks. Record both checks, time, evidence, disposition and next owner on the shared task.
+The sender and I verify payment-feed freshness and claim the current notice version once. Changed facts reopen the check. A credible payment or feed gap holds affected lines with Elise. Once submission begins, I reconcile its reference before any retry. FIN-004 v0.01 governs the two checks.
 
 ## Overall decision flow
 

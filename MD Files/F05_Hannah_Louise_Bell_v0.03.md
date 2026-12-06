@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Hannah Louise Bell
 
-**v0.03 · Ledger revision pending Founder approval · 6 December 2026.** The underlying role-design approval was recorded on 5 December. The Founder approved the four ledger controls on 6 December. [FIN-004 draft letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx).
+**v0.03 · Founder Approved for Role Design · 6 December 2026.** The underlying role design was approved 5 December. The Founder approved this ledger revision and the four safeguards 6 December. [Approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx).
 
 F05 · Pricing and Cash Analyst · v0.03
 Approved Finance parent v0.04
@@ -275,16 +275,13 @@ I identify the legal payer and customer account before using invoice history. I 
 
 ```mermaid
 flowchart TD
-  A["Hannah verifies payer and dated history"] --> B{"Enough evidence?"}
-  B -->|Yes| C["Refresh postings before forecast handoff"]
-  C --> D{"Still supported?"}
-  D -->|Yes| E["Owen or Miles receives dated revision"]
-  D -->|Changed or unclear| F["Elise resolves uncertain application"]
-  B -->|Unclear| F
-  F -->|Corrected version| A
+ A["Review account postings and cash history"] --> B{"Affected posting current and verified?"}
+ B -->|Yes| C["Send dated forecast to Owen or Miles"]
+ B -->|No or changed| D["Disclose feed gap and pending amount to Owen"]
+ D -->|Cleared| A
 ```
 
-FIN-004 identifies the two ledger checks. Record both checks, time, evidence, disposition and next owner on the shared task.
+I carry the last successful source update, known gaps and affected amounts into the forecast. I separate verified cash from unverified reports. Owen sees the exception and next update in the existing report. FIN-004 v0.01 governs the two checks.
 
 # Overall decision flow
 

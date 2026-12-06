@@ -1,6 +1,6 @@
 # Finance Department Charter
 
-**v0.05 · Ledger revision pending Founder approval · 6 December 2026.** The underlying role-design approval was recorded on 5 December. The Founder approved the four ledger controls on 6 December. [FIN-004 draft letter](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Drafts/SiteSee_FIN-004_Customer_Ledger_Checks_v0.00.docx).
+**v0.05 · Founder Approved for Role Design · 6 December 2026.** The underlying role design was approved 5 December. The Founder approved this ledger revision and the four safeguards 6 December. [Approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx).
 
 
 SiteSee AI • Department design • 5 December 2026
@@ -238,16 +238,13 @@ Daniel records the Founder’s four approved controls in the Finance implementat
 
 ```mermaid
 flowchart TD
-  A["Finance verifies payer and obligation"] --> B{"Enough evidence?"}
-  B -->|Yes| C["Refresh the order or notice before release"]
-  C --> D{"Still supported?"}
-  D -->|Yes| E["Mateo or named sender acts once"]
-  D -->|Changed or unclear| F["Elise or Helen resolves the difference"]
-  B -->|Unclear| F
-  F -->|Corrected version| A
+ A["Match customer and obligation"] --> B{"Source current and exact action version eligible?"}
+ B -->|Yes| C["Mateo or sender releases once"]
+ B -->|No or changed| D["Elise resolves affected items. Helen tracks age."]
+ D -->|Cleared| A
 ```
 
-FIN-004 identifies the two ledger checks. Record both checks, time, evidence, disposition and next owner on the shared task.
+Elise owns affected receipt exceptions. Helen reviews their age, feed gaps, prevented repeats and confirmed incorrect notices in the daily report. Daniel investigates recurring causes. Technology must demonstrate feed freshness and conditional release before activation. FIN-004 v0.01 governs the two checks.
 
 ## Overall decision flow
 

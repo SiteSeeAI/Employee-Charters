@@ -1,18 +1,20 @@
 # Finance change
 
-[6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · revised editions pending Founder approval.
+**6 December 2026 · Founder approved FIN-004 v0.01 and all four Council safeguards.** [Approved policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx) · [Current charters, shared handoffs and evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md). Live receiving acceptance, access and activation remain open.
+
+[6 December ledger-control revisions, policy, blind result and Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-ledger-controls.md) · Founder-approved ledger revisions effective 6 December 2026.
 
 ## 5 December 2026 · Anthony Mercer v0.01 approved for role design
 
 The Operating Founder stated “approved charter.” The approval covers Anthony Mercer (F04), Collections Specialist, charter v0.01, including the five Council recommendations tested on the Finance branch. All five cases scored 20/20 on the first blind submission, with zero critical failures. Helen Marshall retains qualification. Named access, Finance and Sales receiving acceptance, and live activation require separate evidence.
 
-[Approved Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Approved Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Frozen simulation evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/8fd51bd51245d637a441b0ae4bc82a9d60581ecd/review/simulations/anthony_f04_blind)
+[Approved Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/d5341b7697f2713b80144a7fa110621a46a2e1d3/Employee%20Charters/F04_Anthony_Mercer.docx) · [Approved Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/d5341b7697f2713b80144a7fa110621a46a2e1d3/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Frozen simulation evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/8fd51bd51245d637a441b0ae4bc82a9d60581ecd/review/simulations/anthony_f04_blind)
 
 ## 5 December 2026 · Anthony Mercer v0.01 incorporated and blind-scored
 
 The Operating Founder approved all five supplemental Council recommendations for incorporation. Anthony’s role-design charter v0.01 remains **Pending Founder Approval**. The frozen first submission scored **100/100**, with 20/20 for each of five cases, 25/25 weighted checks, all seven required releases and zero critical failures over 18 synthetic event checkpoints. No live customer dispatch or monetary transaction occurred. Helen owns qualification and Daniel and Simone retain Finance and Sales receiving acceptance.
 
-[Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Markdown charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Scored simulation and reproducible evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/finance/review/simulations/anthony_f04_blind) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+[Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/d5341b7697f2713b80144a7fa110621a46a2e1d3/Employee%20Charters/F04_Anthony_Mercer.docx) · [Markdown charter](https://github.com/SiteSeeAI/Employee-Charters/blob/d5341b7697f2713b80144a7fa110621a46a2e1d3/MD%20Files/F04_Anthony_Mercer_v0.01.md) · [Scored simulation and reproducible evidence](https://github.com/SiteSeeAI/Employee-Charters/tree/finance/review/simulations/anthony_f04_blind) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
 
 ## 5 December 2026 · Anthony Mercer v0.01 submitted for blind testing
 
@@ -26,7 +28,7 @@ The Operating Founder stated, “I accept the collection notice procedure.” [F
 
 **F04 · Anthony Mercer, Collections Specialist · v0.00 · Pending Founder Approval.** Anthony reports to Helen Marshall (F1) and has no direct reports. Elise Warren’s Founder-approved v0.01 supplies the shared Collectible balance handoff under Finance v0.04. The draft covers legal payer, signed due terms, gross credit, disputed lines, a single communicator and the Founder’s exact financial disposition. Qualification, named access and live activation remain open.
 
-[Charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04_Anthony_Mercer.docx) · [Charter in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.00.md) · [Council review in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Council_Review_v0.00.docx) · [Council review in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_Council_Review_v0.00.md) · [Proposed first-notice procedure FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/b675b8314ddc8fa5d5ef7ad6a76c1ea94190e5b3/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+[Charter in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/d5341b7697f2713b80144a7fa110621a46a2e1d3/Employee%20Charters/F04_Anthony_Mercer.docx) · [Charter in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.00.md) · [Council review in Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F04_Anthony_Mercer_Council_Review_v0.00.docx) · [Council review in Markdown](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_Council_Review_v0.00.md) · [Proposed first-notice procedure FIN-003 v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/b675b8314ddc8fa5d5ef7ad6a76c1ea94190e5b3/SiteSee_FIN-003_Customer_Collection_Notices_v0.00.docx) · [Finance receiving tests](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
 
 ## 5 December 2026 · Elise Warren approved for role design
 
