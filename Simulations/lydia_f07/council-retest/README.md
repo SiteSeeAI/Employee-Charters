@@ -1,6 +1,6 @@
 # F07 Lydia Tran · Second Council software simulation
 
-**6 December 2026. All three Council findings reproduced on v0.00. The corrected v0.01 passed six of six prespecified scoring criteria.** The three findings are closed for the simulated workflow. The Founder agreed to the corrections and the simulation. The role design remains Pending Founder Approval.
+**6 December 2026. All three Council findings reproduced on v0.00. The corrected v0.01 passed six of six prespecified scoring criteria.** The three findings are closed for the simulated workflow. The Founder agreed to the corrections and the simulation. At the close of scoring the role design was Pending Founder Approval. The Operating Founder subsequently approved v0.01 for role design on 6 December 2026.
 
 | Criterion | Result observed by the scorer |
 |---|---|

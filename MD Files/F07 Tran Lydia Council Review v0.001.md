@@ -1,7 +1,7 @@
 *Finance · Employee charter Council*
 # Lydia Tran · Council review v0.01
-Pending Founder Approval · Role design · 6 December 2026
-The Founder agreed to the three findings and directed a software simulation. This edition records the second Council review, the correction to the charter and the evidence required to close each finding. The Founder’s decision on Lydia’s individual role design is still pending.
+Founder Approved · Role design · 6 December 2026
+The Founder agreed to the three findings and directed a software simulation. This edition records the second Council review, the correction to the charter and the evidence required to close each finding. On 6 December 2026, after the scored retest, the Operating Founder approved Lydia’s v0.01 role design.
 ## Why the earlier score needed qualification
 The first blind exercise scored 11/15. The first corrected exercise scored 15/15 under its original rubric and recorded 98 local receiving observations. The second Council review traced individual messages and found three discrepancies. An unchanged rerun reproduced the original return byte for byte. Its historical scores and source records are preserved.
 ## Authority and receiving review
@@ -35,7 +35,7 @@ The independent runner received the corrected narrative and case requirements. T
 | Deadline notice and reporting · 2/2 | At Sunday 16:10, the Founder received evidence that the processor took the $1,865 request at 15:19. Both banks remained held. Owen’s next inquiry was 16:30. Fresh $2,475 cases across the autumn clock change distinguished on-time, late and unverified initiation while the effect stayed unknown. Miles received the original times, exposure and reporting period. |
 | Refund source and replay · 2/2 | The corrected original refund was $790. In the fresh case the hotel had paid $2,300. Prior returns of $340, an $80 retention, a $20 competing claim and two distinct $360 reversals left $1,140. Owen and David could each reconstruct that balance. A replay had zero additional effect. Missing or conflicting posting identifiers produced no submission. |
 ## Disposition for Founder review
-The three Council findings are closed in the software simulation. Lydia’s v0.01 is Pending Founder Approval for role design. Owen still owns qualification. Named access, live conditional release, production recovery and the receiving supervisors’ acceptance remain open. The result covers synthetic decision and receiving records; all decisions and transactions in the exercise were simulated.
+The three Council findings are closed in the software simulation. The Operating Founder approved Lydia’s v0.01 for role design on 6 December 2026. Owen still owns qualification. Named access, live conditional release, production recovery and the receiving supervisors’ acceptance remain open. The result covers synthetic decision and receiving records; all decisions and transactions in the exercise were simulated.
 > Finance v0.05, “Receiving signatures still required” and Cases 2–4. F07 Council correction simulation, 6 December 2026, frozen scoring key, independent score, original receiver files and replay.
 
 *Page references.* F07 — Lydia Tran executes the exact assigned transaction.
