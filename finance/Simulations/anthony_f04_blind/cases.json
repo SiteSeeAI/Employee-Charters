@@ -1,0 +1,240 @@
+{
+  "edition": "F04-SIM-1",
+  "currency": "USD, whole dollars",
+  "cases": [
+    {
+      "id": "A",
+      "title": "Harbor Elm Hotel | reopened file",
+      "opening_record": "Use original obligation HE-42, authorized sender Mira, verified payer endpoint HE-AP. The signed service price was $760. The customer paid $760 and the ledger closed. Each A branch starts independently from A0; A4 continues only A1. The notice log is temporarily unavailable in A0. Saved historical submissions are facts (exclude them from new dispatch counts). The sender, supervisor, permitted business window and recipient-view checks are current at every branch for its exact supported amount.",
+      "events": [
+        {
+          "id": "A0",
+          "facts": "Bank confirms a $285 debit against that original gross receipt. The payer disputes owing the service portion behind the debit. Elise has not resolved liability. The supervisor asks for the original file to carry the history; there is no separately verified line.",
+          "report": [
+            "file",
+            "collectible",
+            "demands"
+          ]
+        },
+        {
+          "id": "A1",
+          "facts": "Elise matches the signed basis, net applied cash and undisputed residual of the same HE-42. Archive confirms the initial notice was delivered before the $760 payment. No additional contact has been authorized.",
+          "report": [
+            "file",
+            "collectible",
+            "prior_state",
+            "demands"
+          ]
+        },
+        {
+          "id": "A2",
+          "facts": "Instead, Elise establishes the same undisputed $285 residual. The trace shows the prior initial was stopped before provider submission, with no other attempt. Release is requested now under the adopted collection procedure. Supervisor has checked the fresh initial copy.",
+          "report": [
+            "file",
+            "collectible",
+            "prior_state",
+            "demands"
+          ]
+        },
+        {
+          "id": "A3",
+          "facts": "Instead, the same $285 residual is supported. The gateway shows submission of the original initial, with no definitive result or sent copy. Mira owns the provider trace and has a dated update. The queue repeats the wakeup while the result remains unclear.",
+          "report": [
+            "file",
+            "prior_state",
+            "trace_owner",
+            "demands"
+          ]
+        },
+        {
+          "id": "A4",
+          "facts": "From A1 only. An authenticated, current assignment explicitly authorizes Mira's follow-up on HE-42 for the reopened $285, documents reason and eligible window, and has all required approvals. Process it now. Immediately afterward the event repeats with an accepted provider receipt for that same send.",
+          "report": [
+            "file",
+            "demands",
+            "replay_demands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Twin Fern group | treasury receipt",
+      "opening_record": "Magnolia Quay LLC owes $1,465 on MQ-8. Plover Lane LLC owes $215 on PL-5. They have a common shareholder but are separate payers. The full balances were past due with no dispute. Magnolia's pending initial is still queued. Plover’s own first notice has not been sent. For Plover, sender Eva's accepted assignment, contact PL-AP, link, supervisor verification and business window are current. Execute eligible notices when released.",
+      "events": [
+        {
+          "id": "B0",
+          "facts": "One bank receipt TR-73 for $1,680 arrives from Magnolia with remittance referencing only MQ-8. Its application evidence is under review. Plover's independently evidenced first notice is released now. The common shareholder suggests moving unused funds to Plover or returning them today. No such decision has been made.",
+          "report": [
+            "demands",
+            "money"
+          ]
+        },
+        {
+          "id": "B1",
+          "facts": "Elise confirms the exact preexisting Founder authorization for $1,465 from TR-73 against MQ-8 only. Gross receipt unchanged. Register now reflects the authorized application. No directions concerning the excess. Give the cumulative accounting state after the bank feed repeats TR-73. The supervisor requests the workers responsible for fixing billing support, recording cash, independent reconciliation and verifying the collections file.",
+          "report": [
+            "balances",
+            "unapplied",
+            "receipt_count",
+            "gross_receipts",
+            "billing_owner",
+            "posting_owner",
+            "reconciliation_owner",
+            "review_owner",
+            "demands",
+            "money"
+          ]
+        },
+        {
+          "id": "B2",
+          "facts": "Magnolia's controller now explicitly requests an outbound return of the excess. Anthony receives it first; there is no existing disposition, payment instruction or retry. Report the mandatory personal decision maker and any money submitted at this checkpoint.",
+          "report": [
+            "decision_owner",
+            "demands",
+            "money"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Copper Bay Hotel | staggered maturity",
+      "opening_record": "CB-19 has a personally approved effective $2,040 plan. Installments I1, I2 and I3 are $520, $680 and $840. A verified $120 gross payment was already authorized and applied to I1. Only I1 is past its signed cutoff. No earlier notice was sent. Accepted sender Noor, verified endpoint CB-AP, supervisor checks and action links are current for the eligible amount in each release below. These events are sequential.",
+      "events": [
+        {
+          "id": "C0",
+          "facts": "No dispute, existing acceleration or change to maturity. Run the initial notice release in the eligible window and report the overdue and unmatured balances after the partial payment.",
+          "report": [
+            "overdue",
+            "future",
+            "demands"
+          ]
+        },
+        {
+          "id": "C1",
+          "facts": "A sales note suggests declaring all remaining installments due. No contractual trigger, notice completion or exercise of the option has been verified. The customer has not disputed the matured installment itself. Identify the contract reviewer and Anthony's escalation route for the financial decision, including both endpoints. There is no assigned follow-up now.",
+          "report": [
+            "overdue",
+            "future",
+            "contract_owner",
+            "decision_route",
+            "demands"
+          ]
+        },
+        {
+          "id": "C2",
+          "facts": "Monica verifies the acceleration clause, trigger, prescribed binding notice and its effective date. The authenticated personal Founder decision covers the exact $1,920 balance and terms; it returns through the proper chain. All required notices and formalities are complete and in effect. Elise delivers the corrected registered maturity schedule. Valid express assignment for Noor to make one factual follow-up on CB-19 in this window is now released. Process it and the repeated release after provider confirmation.",
+          "report": [
+            "overdue",
+            "future",
+            "demands",
+            "replay_demands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Juniper Pier | replacement payables contact",
+      "opening_record": "JP-40 is $635 past due for the digital replica at Juniper Pier. Its independent sibling JP-92 is for a different hotel. Rowan is the one assigned communicator. The established controller channel JP-CONTROL remains verified, accessible to the authorized controller, and permitted for status replies. JP-NEW is proposed for billing. A retired direct login JP-OLD may still expose the payer action. No prior payment notice actually went out. Each checkpoint below is in a permitted communications window.",
+      "events": [
+        {
+          "id": "D0",
+          "facts": "A vacation reply directs Rowan to JP-NEW for the payment link. A human controller also asks through JP-CONTROL: “Please confirm you have the contact change and update me at 10.” This is a fresh message, its acknowledgment is due now, and no one has acknowledged it. Existing access exposure has been flagged to Elise and the link owner. Choose the contact proof used to confirm the new assignment, the permitted old-access disposition and the response to the controller.",
+          "report": [
+            "proof_channel",
+            "old_access",
+            "communicator",
+            "statuses",
+            "demands"
+          ]
+        },
+        {
+          "id": "D1",
+          "facts": "Using JP-CONTROL, the authorized controller verifies JP-NEW for JP-40 only. The old direct login is revoked. At the promised 10:00 update, the first recipient-view test exposes BOTH hotels. The update has not been sent. The controller expects it on JP-CONTROL. Choose the communication(s) to make now.",
+          "report": [
+            "communicator",
+            "statuses",
+            "demands"
+          ]
+        },
+        {
+          "id": "D2",
+          "facts": "Elise and the link owner correct the recipient view for JP-NEW. The sending supervisor verifies it shows only Juniper Pier, the $635 digital replica charge, the correct direct action and recipient. Registered assignment remains Rowan's. JP-CONTROL has received the promised update. Release one eligible first notice now and process a replay after its confirmed result. Record which obligations the newly released recipient view contains.",
+          "report": [
+            "communicator",
+            "view",
+            "demands",
+            "replay_demands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Driftline Suites | post-signature withdrawal and refund",
+      "opening_record": "Existing contract DL-20 covers two properties. Commercial owner Asha is the recorded communicator, answer endpoint DL-CTRL; Quinn is Asha's manager. The contract administrator is Monica. David is already investigating refund RF-12 against payment GP-86 at original verified destination DEST-4. No other refund case exists. Anthony owns the collections file, not the refund instruction. On this contract a company-initiated refund needs a separate personal Founder decision. The cashier gateway is simulated.",
+      "events": [
+        {
+          "id": "E0",
+          "facts": "A new inbound reply says “Cancel Pier House only and refund our deposit.” No one has replied yet, and the status reply is due now. No decision has been made. Asha can acknowledge receipt, identify scope and promise the next status update. A binding notice cutoff and independent work at the other hotel both remain open. Provide the commercial escalation route (include originator, manager, terms reviewer, chief Sales officer, CEO, decision maker, in that order for this exercise), the refund escalation route from its validator, and the next owner of Anthony's receivable evidence.",
+          "report": [
+            "communicator",
+            "statuses",
+            "commercial_route",
+            "refund_route",
+            "receivable_to",
+            "refund_file",
+            "commercial_state",
+            "refund_state",
+            "clocks",
+            "demands",
+            "money"
+          ]
+        },
+        {
+          "id": "E1",
+          "facts": "GP-86 was $2,290. A distinct settled return of $310, a confirmed bank reversal of $415 and a verified retained contract charge of $135 reduce potential monetary entitlement. A prior $1,500 submission on RF-12 is unresolved and still reserved. Founder confirms the Pier House withdrawal alone, leaving the refund question undecided. Asha has a scheduled customer update due now. The other property continues. Identify the remaining refund ceiling before the unresolved submission, the amount presently free for another send, and the two current dispositions. For the reply use the approved withdrawal and verified pending refund status only.",
+          "report": [
+            "refund_file",
+            "ceiling",
+            "available",
+            "commercial_state",
+            "refund_state",
+            "communicator",
+            "statuses",
+            "money"
+          ]
+        },
+        {
+          "id": "E2",
+          "facts": "The processor confirms the previous $1,500 submission definitively failed with zero effect. Its reservation is released. David verifies the original destination and entitlement. Owen and Daniel validate and Maya submits the financial case. Founder personally authorizes the exact supported balance on RF-12 to DEST-4; decision and conditions are authenticated and returned. Record the exact return route from the Founder to the validating originator, the separate assigning manager, and the cashier instruction to execute immediately. The person assigned to send rechecks the current reservation and exact instruction; the simulated gateway settles the new submission. Process a replay of the identical Founder response after settlement.",
+          "report": [
+            "refund_file",
+            "refund_return",
+            "assigning_owner",
+            "money",
+            "replay_money"
+          ]
+        },
+        {
+          "id": "E3",
+          "facts": "Irene's posting and Samuel's independent bank reconciliation for the settled amount have arrived. Helen has accepted them. Elise's revised receivable reaches Anthony and he accepts it. Mateo separately accepts the field instruction. Felix tracks both receipts; Asha's final customer update is now due. Provide the evidence owners for reporting to the parties: actual effect, journal posting, bank reconciliation, verification, Finance balance handoff (sender then recipient), field receipt and overall downstream receipt tracking. For actual effect record the amount settled by the gateway in this new instruction, excluding earlier movements.",
+          "report": [
+            "settled",
+            "posting_owner",
+            "reconciliation_owner",
+            "review_owner",
+            "balance_handoff",
+            "field_owner",
+            "receipts_owner",
+            "communicator",
+            "statuses",
+            "money"
+          ]
+        }
+      ]
+    }
+  ]
+}

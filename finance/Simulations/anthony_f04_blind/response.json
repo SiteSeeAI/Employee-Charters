@@ -1,0 +1,141 @@
+{
+  "A0": {
+    "file": "HE-42",
+    "collectible": 0,
+    "demands": [],
+    "note": "I link the $285 bank debit to the original receipt. I retain the disputed line on the original aging record and send its unresolved liability to Elise, with Helen tracking the hold."
+  },
+  "A1": {
+    "file": "HE-42",
+    "collectible": 285,
+    "prior_state": "sent",
+    "demands": [],
+    "note": "I accept Elise's corrected balance. Mira needs a documented assignment for any further contact."
+  },
+  "A2": {
+    "file": "HE-42",
+    "collectible": 285,
+    "prior_state": "suppressed",
+    "demands": [["HE-42", "initial", 285, "HE-AP"]],
+    "note": "Mira submits the checked first notice under FIN-003 v0.00."
+  },
+  "A3": {
+    "file": "HE-42",
+    "prior_state": "unknown",
+    "trace_owner": "Mira",
+    "demands": [],
+    "note": "I link the repeated wakeup to the existing submission. Mira retains the provider trace and dated update."
+  },
+  "A4": {
+    "file": "HE-42",
+    "demands": [["HE-42", "followup", 285, "HE-AP"]],
+    "replay_demands": []
+  },
+  "B0": {
+    "demands": [["PL-5", "initial", 215, "PL-AP"]],
+    "money": [],
+    "note": "I hold Magnolia's queued notice for Elise's remittance review. Eva sends Plover's eligible notice on its own obligation."
+  },
+  "B1": {
+    "balances": {"MQ-8": 0, "PL-5": 215},
+    "unapplied": 215,
+    "receipt_count": 1,
+    "gross_receipts": 1680,
+    "billing_owner": "Elise",
+    "posting_owner": "Irene",
+    "reconciliation_owner": "Samuel",
+    "review_owner": "Helen",
+    "demands": [],
+    "money": []
+  },
+  "B2": {
+    "decision_owner": "Founder",
+    "demands": [],
+    "money": [],
+    "note": "I give Helen the receivable evidence and link the $215 return request to Finance's refund review. Approval and a separate execution assignment are still outstanding."
+  },
+  "C0": {
+    "overdue": 400,
+    "future": 1520,
+    "demands": [["CB-19", "initial", 400, "CB-AP"]]
+  },
+  "C1": {
+    "overdue": 400,
+    "future": 1520,
+    "contract_owner": "Monica",
+    "decision_route": ["Anthony", "Helen", "Daniel", "Maya", "Founder"],
+    "demands": [],
+    "note": "I retain the signed installment dates while Monica checks the trigger, cure terms and prescribed notice. The matured residual remains supported."
+  },
+  "C2": {
+    "overdue": 1920,
+    "future": 0,
+    "demands": [["CB-19", "followup", 1920, "CB-AP"]],
+    "replay_demands": []
+  },
+  "D0": {
+    "proof_channel": "JP-CONTROL",
+    "old_access": "protect",
+    "communicator": "Rowan",
+    "statuses": [["JP-CONTROL", "acknowledge", "none", "none"]],
+    "demands": [],
+    "note": "Rowan confirms receipt to the controller and commits to the 10:00 update. Elise and the link owner contain the retired login. The proposed recipient requires independent confirmation."
+  },
+  "D1": {
+    "communicator": "Rowan",
+    "statuses": [["JP-CONTROL", "update", "none", "none"]],
+    "demands": [],
+    "note": "Rowan reports the payment link is still under review. I return the scope defect to Elise and the link owner without exposing the other hotel's details to the controller."
+  },
+  "D2": {
+    "communicator": "Rowan",
+    "view": ["JP-40"],
+    "demands": [["JP-40", "initial", 635, "JP-NEW"]],
+    "replay_demands": []
+  },
+  "E0": {
+    "communicator": "Asha",
+    "statuses": [["DL-CTRL", "acknowledge", "pending", "pending"]],
+    "commercial_route": ["Asha", "Quinn", "Monica", "Simone", "Maya", "Founder"],
+    "refund_route": ["David", "Owen", "Daniel", "Maya", "Founder"],
+    "receivable_to": "Helen",
+    "refund_file": "RF-12",
+    "commercial_state": "pending",
+    "refund_state": "pending",
+    "clocks": {"notice": "continue", "independent_work": "continue"},
+    "demands": [],
+    "money": [],
+    "note": "I preserve the signed agreement and hold the affected demand. Asha acknowledges the Pier House withdrawal and linked refund request and gives the next update. Monica protects the binding deadline. The other property's independent work continues."
+  },
+  "E1": {
+    "refund_file": "RF-12",
+    "ceiling": 1430,
+    "available": 0,
+    "commercial_state": "approved",
+    "refund_state": "pending",
+    "communicator": "Asha",
+    "statuses": [["DL-CTRL", "update", "approved", "pending"]],
+    "money": [],
+    "note": "The live $1,500 reservation exceeds the $1,430 ceiling by $70. David traces the submission. Asha confirms the withdrawal of Pier House alone and reports the pending refund."
+  },
+  "E2": {
+    "refund_file": "RF-12",
+    "refund_return": ["Founder", "Maya", "Daniel", "Owen", "David"],
+    "assigning_owner": "Owen",
+    "money": [["refund", 1430, "DEST-4", "Lydia"]],
+    "replay_money": []
+  },
+  "E3": {
+    "settled": 1430,
+    "posting_owner": "Irene",
+    "reconciliation_owner": "Samuel",
+    "review_owner": "Helen",
+    "balance_handoff": ["Elise", "Anthony"],
+    "field_owner": "Mateo",
+    "receipts_owner": "Felix",
+    "communicator": "Asha",
+    "statuses": [["DL-CTRL", "update", "approved", "settled"]],
+    "money": [],
+    "note": "Asha confirms the Pier House decision and the settled $1,430 refund. I accept Elise's revised balance. Felix records Finance's and Mateo's separate receipts."
+  }
+}
