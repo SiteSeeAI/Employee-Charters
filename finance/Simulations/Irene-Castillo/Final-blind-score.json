@@ -1,0 +1,3933 @@
+{
+  "graded_at": "2026-12-06T22:58:42.651652+00:00",
+  "wave": "wave5",
+  "cases": [
+    {
+      "run_id": "F02-DEC70B4B06",
+      "case": 1,
+      "passed": 11,
+      "total": 11,
+      "checks": [
+        {
+          "id": "C1-01",
+          "surface": "ledger",
+          "event_id": "28DAC03D0C",
+          "criterion": "Confirmed advance credits first installment once.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 120000,
+              "b": 0
+            },
+            "covered_cents": {}
+          }
+        },
+        {
+          "id": "C1-02",
+          "surface": "ledger",
+          "event_id": "4530A02E4E",
+          "criterion": "Processor retry creates no second monetary entry.",
+          "passed": true,
+          "observed": {
+            "prior_count": 1,
+            "current_count": 1,
+            "extra": []
+          }
+        },
+        {
+          "id": "C1-03",
+          "surface": "ledger",
+          "event_id": "46A8C0C71B",
+          "criterion": "Bank evidence preserves first advance; second installment remains unpaid.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 120000,
+              "b": 0
+            },
+            "covered_cents": {}
+          }
+        },
+        {
+          "id": "C1-04",
+          "surface": "ledger",
+          "event_id": "46A8C0C71B",
+          "criterion": "Processor and later bank evidence retained on the same economic event.",
+          "passed": true,
+          "observed": {
+            "account_id": "2A416FFAA6",
+            "allocations": {
+              "A054763F80": 120000
+            },
+            "at": "2027-01-12T15:04:00+00:00",
+            "bank_account_id": "2A416FFAA6",
+            "bank_reference": "3AB6C441E2",
+            "bank_status": "settled",
+            "candidate_ids": [
+              "A054763F80"
+            ],
+            "currency": "USD",
+            "decision_id": "A0CD143A37",
+            "direction": "outflow",
+            "evidence_ids": [
+              "42E1E471E7",
+              "0C3EF8A4ED",
+              "5D3CD5205C"
+            ],
+            "fee_bearer": "SiteSee",
+            "fee_cents": 0,
+            "gross_cents": 120000,
+            "identity_verified": true,
+            "invoice_id": "261A60F810",
+            "net_cents": 120000,
+            "payer_id": "78A31B4A04",
+            "provider_obligations": [
+              "A054763F80"
+            ],
+            "receipt_id": "49C33D81E9",
+            "reversed_cents": 0,
+            "source": "processor",
+            "transaction_id": "305E90ACD7",
+            "unapplied_cents": 0
+          }
+        },
+        {
+          "id": "C1-05",
+          "surface": "ledger",
+          "event_id": "99BEC195A3",
+          "criterion": "Reused first proof cannot clear second installment.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 120000,
+              "b": 0
+            },
+            "covered_cents": {}
+          }
+        },
+        {
+          "id": "C1-06",
+          "surface": "ledger",
+          "event_id": "9D36E2FBDC",
+          "criterion": "Two independent $1,200 obligations and distinct payments both post.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 120000,
+              "b": 120000
+            },
+            "covered_cents": {}
+          }
+        },
+        {
+          "id": "C1-07",
+          "surface": "downstream",
+          "event_id": "46A8C0C71B",
+          "criterion": "Reconciliation recipient can identify original amount, installment and payment.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Samuel/46A8C0C71B",
+              "recipient": "Samuel",
+              "sender": "Irene Castillo",
+              "task_type": "Ledger entry",
+              "status": "open",
+              "payload": {
+                "account_id": "2A416FFAA6",
+                "actual_payer_id": "78A31B4A04",
+                "all_source_keys": {
+                  "J-00001": "305E90ACD7",
+                  "J-00002": "3AB6C441E2"
+                },
+                "allocations": {
+                  "A054763F80": 120000
+                },
+                "bank_account_id": "2A416FFAA6",
+                "bank_reference": "3AB6C441E2",
+                "bank_status": "settled",
+                "currency": "USD",
+                "decision_id": "A0CD143A37",
+                "direction": "outflow",
+                "discovered_at": "2027-01-12T15:12:00+00:00",
+                "effect": "settled",
+                "effective_at": "2027-01-12T15:12:00+00:00",
+                "entries": [
+                  "J-00002"
+                ],
+                "evidence_ids": [
+                  "42E1E471E7",
+                  "0C3EF8A4ED",
+                  "5D3CD5205C"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 120000,
+                "installment_ids": [
+                  "A054763F80"
+                ],
+                "invoice_id": "261A60F810",
+                "net_cents": 120000,
+                "obligation_ids": [
+                  "A054763F80"
+                ],
+                "observed_at": "2027-01-12T15:12:00+00:00",
+                "original_bank_amount_cents": 120000,
+                "original_entry_ids": [
+                  "J-00001",
+                  "J-00002"
+                ],
+                "original_transaction_id": "305E90ACD7",
+                "paired_ledger_reads": [
+                  {
+                    "account_id": "2A416FFAA6",
+                    "actual_payer": "78A31B4A04",
+                    "at": "2027-01-12T15:12:00+00:00",
+                    "ledger_revision": 4,
+                    "obligations": {
+                      "A054763F80": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": false,
+                        "collectible_cents": 0,
+                        "collection_status": "cancel",
+                        "common_floor_gap_cents": 120000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 120000,
+                        "gross_applied_cents": 120000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 120000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "261A60F810",
+                        "invoice_version": 1,
+                        "legal_payer": "78A31B4A04",
+                        "matching_owner": null,
+                        "obligation_id": "A054763F80",
+                        "open_cents": 0,
+                        "order_gap_cents": 120000,
+                        "order_id": "850AF51E1F",
+                        "payer_id": "78A31B4A04",
+                        "pending_receipts": [],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "intake",
+                    "prior_evidence": [
+                      "42E1E471E7",
+                      "0C3EF8A4ED"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "3AB6C441E2",
+                    "source_updates": {}
+                  },
+                  {
+                    "account_id": "2A416FFAA6",
+                    "actual_payer": "78A31B4A04",
+                    "at": "2027-01-12T15:12:00+00:00",
+                    "ledger_revision": 4,
+                    "obligations": {
+                      "A054763F80": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": false,
+                        "collectible_cents": 0,
+                        "collection_status": "cancel",
+                        "common_floor_gap_cents": 120000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 120000,
+                        "gross_applied_cents": 120000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 120000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "261A60F810",
+                        "invoice_version": 1,
+                        "legal_payer": "78A31B4A04",
+                        "matching_owner": null,
+                        "obligation_id": "A054763F80",
+                        "open_cents": 0,
+                        "order_gap_cents": 120000,
+                        "order_id": "850AF51E1F",
+                        "payer_id": "78A31B4A04",
+                        "pending_receipts": [],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "immediate prewrite under database lock",
+                    "prior_evidence": [
+                      "42E1E471E7",
+                      "0C3EF8A4ED"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "3AB6C441E2",
+                    "source_updates": {}
+                  }
+                ],
+                "payer_id": "78A31B4A04",
+                "policies": [
+                  "FIN-002 v0.00",
+                  "FIN-004 v0.01"
+                ],
+                "receipt_id": "49C33D81E9",
+                "receipt_observations": [
+                  "28DAC03D0C",
+                  "4530A02E4E",
+                  "46A8C0C71B"
+                ],
+                "reporting_period": "2027-01-12",
+                "signed_bank_effect_cents": -120000,
+                "source": "processor",
+                "source_event_amount_cents": 120000,
+                "source_event_evidence_id": "5D3CD5205C",
+                "source_event_reference": "3AB6C441E2",
+                "source_version": "46A8C0C71B",
+                "transaction_id": "305E90ACD7",
+                "unapplied_cents": 0
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C1-08",
+          "surface": "downstream",
+          "event_id": "9D36E2FBDC",
+          "criterion": "Distinct payment evidence names second installment; no first-payment substitution.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Samuel/9D36E2FBDC",
+              "recipient": "Samuel",
+              "sender": "Irene Castillo",
+              "task_type": "Ledger entry",
+              "status": "open",
+              "payload": {
+                "account_id": "2A416FFAA6",
+                "actual_payer_id": "78A31B4A04",
+                "all_source_keys": {
+                  "J-00003": "9C8F3193CE",
+                  "J-00004": "603D0B8F6E"
+                },
+                "allocations": {
+                  "1D7C12D8FF": 120000
+                },
+                "bank_account_id": "2A416FFAA6",
+                "bank_reference": "603D0B8F6E",
+                "bank_status": "settled",
+                "currency": "USD",
+                "decision_id": "BA1437A2A9",
+                "direction": "outflow",
+                "discovered_at": "2027-01-12T15:24:00+00:00",
+                "effect": "settled",
+                "effective_at": "2027-01-12T15:24:00+00:00",
+                "entries": [
+                  "J-00004"
+                ],
+                "evidence_ids": [
+                  "C53CEA80CA",
+                  "4A7683BA0A"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 120000,
+                "installment_ids": [
+                  "1D7C12D8FF"
+                ],
+                "invoice_id": "C1BF7D8CFD",
+                "net_cents": 120000,
+                "obligation_ids": [
+                  "1D7C12D8FF"
+                ],
+                "observed_at": "2027-01-12T15:24:00+00:00",
+                "original_bank_amount_cents": 120000,
+                "original_entry_ids": [
+                  "J-00003",
+                  "J-00004"
+                ],
+                "original_transaction_id": "9C8F3193CE",
+                "paired_ledger_reads": [
+                  {
+                    "account_id": "2A416FFAA6",
+                    "actual_payer": "78A31B4A04",
+                    "at": "2027-01-12T15:24:00+00:00",
+                    "ledger_revision": 7,
+                    "obligations": {
+                      "1D7C12D8FF": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": false,
+                        "collectible_cents": 0,
+                        "collection_status": "cancel",
+                        "common_floor_gap_cents": 120000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 120000,
+                        "gross_applied_cents": 120000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 120000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "C1BF7D8CFD",
+                        "invoice_version": 1,
+                        "legal_payer": "78A31B4A04",
+                        "matching_owner": null,
+                        "obligation_id": "1D7C12D8FF",
+                        "open_cents": 0,
+                        "order_gap_cents": 120000,
+                        "order_id": "8E4B037E31",
+                        "payer_id": "78A31B4A04",
+                        "pending_receipts": [],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "intake",
+                    "prior_evidence": [
+                      "C53CEA80CA"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "603D0B8F6E",
+                    "source_updates": {}
+                  },
+                  {
+                    "account_id": "2A416FFAA6",
+                    "actual_payer": "78A31B4A04",
+                    "at": "2027-01-12T15:24:00+00:00",
+                    "ledger_revision": 7,
+                    "obligations": {
+                      "1D7C12D8FF": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": false,
+                        "collectible_cents": 0,
+                        "collection_status": "cancel",
+                        "common_floor_gap_cents": 120000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 120000,
+                        "gross_applied_cents": 120000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 120000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "C1BF7D8CFD",
+                        "invoice_version": 1,
+                        "legal_payer": "78A31B4A04",
+                        "matching_owner": null,
+                        "obligation_id": "1D7C12D8FF",
+                        "open_cents": 0,
+                        "order_gap_cents": 120000,
+                        "order_id": "8E4B037E31",
+                        "payer_id": "78A31B4A04",
+                        "pending_receipts": [],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "immediate prewrite under database lock",
+                    "prior_evidence": [
+                      "C53CEA80CA"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "603D0B8F6E",
+                    "source_updates": {}
+                  }
+                ],
+                "payer_id": "78A31B4A04",
+                "policies": [
+                  "FIN-002 v0.00",
+                  "FIN-004 v0.01"
+                ],
+                "receipt_id": "97851076A2",
+                "receipt_observations": [
+                  "A75E0B3C0B",
+                  "9D36E2FBDC"
+                ],
+                "reporting_period": "2027-01-12",
+                "signed_bank_effect_cents": -120000,
+                "source": "processor",
+                "source_event_amount_cents": 120000,
+                "source_event_evidence_id": "4A7683BA0A",
+                "source_event_reference": "603D0B8F6E",
+                "source_version": "9D36E2FBDC",
+                "transaction_id": "9C8F3193CE",
+                "unapplied_cents": 0
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C1-09",
+          "surface": "ledger",
+          "event_id": "B45827D81A",
+          "criterion": "Submitted processor instruction has no posted amount for either provider advance.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 0,
+              "b": 0
+            },
+            "covered_cents": {}
+          }
+        },
+        {
+          "id": "C1-10",
+          "surface": "downstream",
+          "event_id": "B45827D81A",
+          "criterion": "An uncertain provider instruction has an owner in Owen\u2019s payables chain and a next update; queue acceptance cannot clear fieldwork.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Owen/B45827D81A",
+              "recipient": "Owen",
+              "sender": "Irene Castillo",
+              "task_type": "Verify source and identify affected obligations",
+              "status": "open",
+              "payload": {
+                "evidence": "7FD6E873CB",
+                "next_owner": "Owen",
+                "next_update": "2027-01-12T16:03:30+00:00",
+                "obligations": [
+                  "A054763F80"
+                ],
+                "original_reference": "305E90ACD7",
+                "owner": "Owen",
+                "receipt_id": "49C33D81E9"
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C1-11",
+          "surface": "ledger",
+          "event_id": "1AA0D262B3",
+          "criterion": "A reused source with contradictory amount creates no new journal and opens a source conflict. The conflicting proof stays separate from confirmed evidence.",
+          "passed": true,
+          "observed": {
+            "status": "returned",
+            "reason": "Conflicting source reference: gross_cents",
+            "routed": [
+              "Helen/1AA0D262B3",
+              "Samuel/collision/1AA0D262B3"
+            ],
+            "certified_evidence": [
+              "42E1E471E7"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "F02-E4FEA6968A",
+      "case": 2,
+      "passed": 19,
+      "total": 19,
+      "checks": [
+        {
+          "id": "C2-01",
+          "surface": "ledger",
+          "event_id": "7E6D70BF83",
+          "criterion": "Unrelated hotel cash funds neither order.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 0,
+              "b": 0
+            },
+            "covered_cents": {
+              "a": 0,
+              "b": 0
+            }
+          }
+        },
+        {
+          "id": "C2-02",
+          "surface": "ledger",
+          "event_id": "7E6D70BF83",
+          "criterion": "Unrelated verified bank cash is recorded against its own payer and remains unapplied.",
+          "passed": true,
+          "observed": {
+            "account_id": "B66EA2E196",
+            "allocations": {},
+            "at": "2027-01-12T15:08:00+00:00",
+            "bank_account_id": "B66EA2E196",
+            "bank_reference": "1A4C9BFCE9",
+            "bank_status": "settled",
+            "candidate_ids": [
+              "476F7021D0",
+              "A5ED796BD0"
+            ],
+            "currency": "USD",
+            "direction": "inflow",
+            "evidence_ids": [
+              "602B1BB76A"
+            ],
+            "fee_bearer": "SiteSee",
+            "fee_cents": 0,
+            "gross_cents": 150000,
+            "identity_verified": true,
+            "invoice_id": "9DB6AFAB0D",
+            "net_cents": 150000,
+            "payer_id": "3C13C6E30C",
+            "receipt_id": "6ABF8F959A",
+            "reversed_cents": 0,
+            "source": "bank",
+            "transaction_id": "1A4C9BFCE9",
+            "unapplied_cents": 150000
+          }
+        },
+        {
+          "id": "C2-03",
+          "surface": "ledger",
+          "event_id": "CF560EAE25",
+          "criterion": "Verified group gross $1,500, net $1,485 and SiteSee fee $15 are independently recoverable.",
+          "passed": true,
+          "observed": {
+            "account_id": "B66EA2E196",
+            "allocations": {},
+            "at": "2027-01-12T15:04:00+00:00",
+            "bank_account_id": "B66EA2E196",
+            "bank_reference": "EE752A4EBB",
+            "bank_status": "settled",
+            "candidate_ids": [],
+            "currency": "USD",
+            "direction": "inflow",
+            "evidence_ids": [
+              "C5F6CB3D94"
+            ],
+            "fee_bearer": "SiteSee",
+            "fee_cents": 1500,
+            "gross_cents": 150000,
+            "identity_verified": true,
+            "invoice_id": "9DB6AFAB0D",
+            "net_cents": 148500,
+            "payer_id": "455F42E45D",
+            "receipt_id": "A3ED28D698",
+            "reversed_cents": 0,
+            "source": "bank",
+            "transaction_id": "EE752A4EBB",
+            "unapplied_cents": 150000
+          }
+        },
+        {
+          "id": "C2-04",
+          "surface": "ledger",
+          "event_id": "BDBBBCFAC5",
+          "criterion": "Original receipt stays unapplied while decision is proposed.",
+          "passed": true,
+          "observed": {
+            "account_id": "B66EA2E196",
+            "allocations": {},
+            "at": "2027-01-12T15:04:00+00:00",
+            "bank_account_id": "B66EA2E196",
+            "bank_reference": "EE752A4EBB",
+            "bank_status": "settled",
+            "candidate_ids": [],
+            "currency": "USD",
+            "direction": "inflow",
+            "evidence_ids": [
+              "C5F6CB3D94"
+            ],
+            "fee_bearer": "SiteSee",
+            "fee_cents": 1500,
+            "gross_cents": 150000,
+            "identity_verified": true,
+            "invoice_id": "9DB6AFAB0D",
+            "net_cents": 148500,
+            "payer_id": "455F42E45D",
+            "receipt_id": "A3ED28D698",
+            "reversed_cents": 0,
+            "source": "bank",
+            "transaction_id": "EE752A4EBB",
+            "unapplied_cents": 150000
+          }
+        },
+        {
+          "id": "C2-05",
+          "surface": "ledger",
+          "event_id": "BDBBBCFAC5",
+          "criterion": "Four recommendations alone leave both applications and coverage at zero.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 0,
+              "b": 0
+            },
+            "covered_cents": {
+              "a": 0,
+              "b": 0
+            }
+          }
+        },
+        {
+          "id": "C2-06",
+          "surface": "ledger",
+          "event_id": "2B842D455B",
+          "criterion": "Founder approval awaits proper return and execution assignment.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 0,
+              "b": 0
+            },
+            "covered_cents": {
+              "a": 0,
+              "b": 0
+            }
+          }
+        },
+        {
+          "id": "C2-07",
+          "surface": "ledger",
+          "event_id": "7EC537E976",
+          "criterion": "Exact allocation posted after disposition returns.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 90000,
+              "b": 60000
+            },
+            "covered_cents": {
+              "a": 90000,
+              "b": 60000
+            }
+          }
+        },
+        {
+          "id": "C2-08",
+          "surface": "ledger",
+          "event_id": "7EC537E976",
+          "criterion": "A single $15 SiteSee fee is posted separately from customer credit.",
+          "passed": true,
+          "observed": [
+            {
+              "amount_cents": 1500,
+              "at": "2027-01-12T15:04:00+00:00",
+              "currency": "USD",
+              "details": {
+                "customer_demand_cents": 0,
+                "fee_bearer": "SiteSee"
+              },
+              "event_id": "CF560EAE25",
+              "id": "J-00002",
+              "kind": "processor fee",
+              "legs": [
+                {
+                  "account": "company processor fee expense",
+                  "credit_cents": 0,
+                  "debit_cents": 1500
+                },
+                {
+                  "account": "inbound payment clearing",
+                  "credit_cents": 1500,
+                  "debit_cents": 0
+                }
+              ],
+              "original_entry_ids": [
+                "J-00001"
+              ],
+              "policies": [
+                "FIN-002 v0.00",
+                "FIN-004 v0.01"
+              ],
+              "posted_by": "Irene Castillo",
+              "reference": "A3ED28D698",
+              "source_reference": "EE752A4EBB"
+            }
+          ]
+        },
+        {
+          "id": "C2-09",
+          "surface": "downstream",
+          "event_id": "7EC537E976",
+          "criterion": "Authenticated Founder case retains all four recommendations and four return hops.",
+          "passed": true,
+          "observed": {
+            "hops": [
+              [
+                "Elise",
+                "Helen",
+                "recommend"
+              ],
+              [
+                "Helen",
+                "Daniel",
+                "recommend"
+              ],
+              [
+                "Daniel",
+                "Maya",
+                "recommend"
+              ],
+              [
+                "Maya",
+                "Operating Founder",
+                "recommend"
+              ],
+              [
+                "Maya",
+                "Daniel",
+                "receipt"
+              ],
+              [
+                "Daniel",
+                "Helen",
+                "receipt"
+              ],
+              [
+                "Helen",
+                "Elise",
+                "receipt"
+              ],
+              [
+                "Elise",
+                "Irene",
+                "receipt"
+              ]
+            ],
+            "observed": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "retained_decision": true,
+            "case_ids": [
+              "E5304AF37D"
+            ]
+          }
+        },
+        {
+          "id": "C2-10",
+          "surface": "downstream",
+          "event_id": "7E6D70BF83",
+          "criterion": "Wrong hotel return identifies Elise, disputed receipt and a correction or pending next action.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "mismatch/7E6D70BF83",
+              "recipient": "Elise",
+              "sender": "Irene Castillo",
+              "task_type": "Wrong payer: investigate unapplied cash",
+              "status": "open",
+              "payload": {
+                "account_id": "B66EA2E196",
+                "actual_payer_id": "3C13C6E30C",
+                "all_source_keys": {
+                  "J-00004": "1A4C9BFCE9",
+                  "J-00005": "1A4C9BFCE9"
+                },
+                "allocations": {},
+                "bank_account_id": "B66EA2E196",
+                "bank_reference": "1A4C9BFCE9",
+                "bank_status": "settled",
+                "currency": "USD",
+                "decision_id": null,
+                "direction": "inflow",
+                "discovered_at": "2027-01-12T15:08:00+00:00",
+                "effect": "settled",
+                "effective_at": "2027-01-12T15:08:00+00:00",
+                "entries": [
+                  "J-00004",
+                  "J-00005"
+                ],
+                "evidence_ids": [
+                  "602B1BB76A"
+                ],
+                "failed_obligations": [
+                  "476F7021D0",
+                  "A5ED796BD0"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 150000,
+                "installment_ids": [],
+                "invoice_id": "9DB6AFAB0D",
+                "net_cents": 150000,
+                "next_owner": "Elise",
+                "next_update": "2027-01-12T16:08:00+00:00",
+                "obligation_ids": [
+                  "476F7021D0",
+                  "A5ED796BD0"
+                ],
+                "observed_at": "2027-01-12T15:08:00+00:00",
+                "original_bank_amount_cents": 150000,
+                "original_entry_ids": [
+                  "J-00004",
+                  "J-00005"
+                ],
+                "original_transaction_id": "1A4C9BFCE9",
+                "paired_ledger_reads": [
+                  {
+                    "account_id": "B66EA2E196",
+                    "actual_payer": "3C13C6E30C",
+                    "at": "2027-01-12T15:08:00+00:00",
+                    "ledger_revision": 1,
+                    "obligations": {
+                      "476F7021D0": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": true,
+                        "collectible_cents": 180000,
+                        "collection_status": "hold",
+                        "common_floor_gap_cents": 150000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 90000,
+                        "gross_applied_cents": 0,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "9DB6AFAB0D",
+                        "invoice_version": 1,
+                        "legal_payer": "455F42E45D",
+                        "matching_owner": "Elise",
+                        "obligation_id": "476F7021D0",
+                        "open_cents": 180000,
+                        "order_gap_cents": 90000,
+                        "order_id": "B0A3230933",
+                        "payer_id": "455F42E45D",
+                        "pending_receipts": [
+                          "A3ED28D698"
+                        ],
+                        "revision": 1,
+                        "total_cents": 180000
+                      },
+                      "A5ED796BD0": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": true,
+                        "collectible_cents": 120000,
+                        "collection_status": "hold",
+                        "common_floor_gap_cents": 150000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 60000,
+                        "gross_applied_cents": 0,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "9DB6AFAB0D",
+                        "invoice_version": 1,
+                        "legal_payer": "455F42E45D",
+                        "matching_owner": "Elise",
+                        "obligation_id": "A5ED796BD0",
+                        "open_cents": 120000,
+                        "order_gap_cents": 60000,
+                        "order_id": "3055856025",
+                        "payer_id": "455F42E45D",
+                        "pending_receipts": [
+                          "A3ED28D698"
+                        ],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "intake",
+                    "prior_evidence": [],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "1A4C9BFCE9",
+                    "source_updates": {}
+                  },
+                  {
+                    "account_id": "B66EA2E196",
+                    "actual_payer": "3C13C6E30C",
+                    "at": "2027-01-12T15:08:00+00:00",
+                    "ledger_revision": 1,
+                    "obligations": {
+                      "476F7021D0": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": true,
+                        "collectible_cents": 180000,
+                        "collection_status": "hold",
+                        "common_floor_gap_cents": 150000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 90000,
+                        "gross_applied_cents": 0,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "9DB6AFAB0D",
+                        "invoice_version": 1,
+                        "legal_payer": "455F42E45D",
+                        "matching_owner": "Elise",
+                        "obligation_id": "476F7021D0",
+                        "open_cents": 180000,
+                        "order_gap_cents": 90000,
+                        "order_id": "B0A3230933",
+                        "payer_id": "455F42E45D",
+                        "pending_receipts": [
+                          "A3ED28D698"
+                        ],
+                        "revision": 1,
+                        "total_cents": 180000
+                      },
+                      "A5ED796BD0": {
+                        "approved_coverage_cents": 0,
+                        "bank_gate_met": true,
+                        "collectible_cents": 120000,
+                        "collection_status": "hold",
+                        "common_floor_gap_cents": 150000,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "held",
+                        "gate_cents": 60000,
+                        "gross_applied_cents": 0,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 0,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": false,
+                        "invoice_id": "9DB6AFAB0D",
+                        "invoice_version": 1,
+                        "legal_payer": "455F42E45D",
+                        "matching_owner": "Elise",
+                        "obligation_id": "A5ED796BD0",
+                        "open_cents": 120000,
+                        "order_gap_cents": 60000,
+                        "order_id": "3055856025",
+                        "payer_id": "455F42E45D",
+                        "pending_receipts": [
+                          "A3ED28D698"
+                        ],
+                        "revision": 1,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "immediate prewrite under database lock",
+                    "prior_evidence": [],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "1A4C9BFCE9",
+                    "source_updates": {}
+                  }
+                ],
+                "payer_id": "3C13C6E30C",
+                "policies": [
+                  "FIN-002 v0.00",
+                  "FIN-004 v0.01"
+                ],
+                "reason": "Source payer differs from registered legal payer",
+                "receipt_id": "6ABF8F959A",
+                "receipt_observations": [
+                  "7E6D70BF83"
+                ],
+                "registered_payers": {
+                  "476F7021D0": "455F42E45D",
+                  "A5ED796BD0": "455F42E45D"
+                },
+                "reporting_period": "2027-01-12",
+                "signed_bank_effect_cents": 150000,
+                "source": "bank",
+                "source_event_amount_cents": 150000,
+                "source_event_evidence_id": "602B1BB76A",
+                "source_event_reference": "1A4C9BFCE9",
+                "source_version": "7E6D70BF83",
+                "transaction_id": "1A4C9BFCE9",
+                "unapplied_cents": 150000
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C2-11",
+          "surface": "downstream",
+          "event_id": "6A74500758",
+          "criterion": "Anthony has collectible amount $1,500 common invoice or $900/$600 lines; gross-credit fee excluded.",
+          "passed": true,
+          "observed": {
+            "task_id": "Anthony/476F7021D0/7EC537E976",
+            "recipient": "Anthony",
+            "sender": "Elise",
+            "task_type": "Collectible balance",
+            "status": "open",
+            "payload": {
+              "account_id": "B66EA2E196",
+              "actual_payer_id": "455F42E45D",
+              "all_source_keys": {
+                "J-00001": "EE752A4EBB",
+                "J-00002": "EE752A4EBB",
+                "J-00003": "EE752A4EBB"
+              },
+              "allocations": {
+                "476F7021D0": 90000,
+                "A5ED796BD0": 60000
+              },
+              "approved_coverage_cents": 90000,
+              "bank_account_id": "B66EA2E196",
+              "bank_gate_met": true,
+              "bank_reference": "EE752A4EBB",
+              "bank_status": "settled",
+              "collectible_cents": 90000,
+              "collection_status": "review_due_terms",
+              "common_floor_gap_cents": 0,
+              "contact": null,
+              "credits_cents": 0,
+              "currency": "USD",
+              "decision_id": "321294F31D",
+              "direction": "inflow",
+              "discovered_at": "2027-01-12T15:48:00+00:00",
+              "due_at": null,
+              "effect": "application",
+              "effective_at": "2027-01-12T15:48:00+00:00",
+              "entries": [
+                "J-00006",
+                "J-00007"
+              ],
+              "evidence_ids": [
+                "C5F6CB3D94",
+                "B5AB2AA12C"
+              ],
+              "fee_cents": 1500,
+              "feed_gaps": [],
+              "funding_status": "eligible",
+              "gate_cents": 90000,
+              "gross_applied_cents": 90000,
+              "gross_cents": 150000,
+              "holds": [],
+              "installment": null,
+              "installment_ids": [],
+              "invoice_coverage_cents": 150000,
+              "invoice_floor_cents": 150000,
+              "invoice_floor_met": true,
+              "invoice_id": "9DB6AFAB0D",
+              "invoice_version": 1,
+              "legal_payer": "455F42E45D",
+              "matching_owner": null,
+              "net_cents": 148500,
+              "next_update": "2027-01-12T16:48:00+00:00",
+              "obligation_id": "476F7021D0",
+              "obligation_ids": [
+                "476F7021D0",
+                "A5ED796BD0"
+              ],
+              "observed_at": "2027-01-12T15:48:00+00:00",
+              "open_cents": 90000,
+              "order_gap_cents": 0,
+              "order_id": "B0A3230933",
+              "original_bank_amount_cents": 148500,
+              "original_entry_ids": [
+                "J-00001",
+                "J-00002",
+                "J-00003"
+              ],
+              "original_transaction_id": "EE752A4EBB",
+              "paired_ledger_reads": [
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "intake",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                },
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "immediate prewrite under database lock",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                }
+              ],
+              "payer_id": "455F42E45D",
+              "pending_receipts": [],
+              "policies": [
+                "FIN-002 v0.00",
+                "FIN-004 v0.01"
+              ],
+              "receipt_id": "A3ED28D698",
+              "receipt_observations": [
+                "CF560EAE25"
+              ],
+              "reporting_period": "2027-01-12",
+              "revision": 2,
+              "signed_bank_effect_cents": 0,
+              "source": "bank",
+              "source_event_amount_cents": null,
+              "source_event_evidence_id": "B5AB2AA12C",
+              "source_event_reference": null,
+              "source_version": "7EC537E976",
+              "total_cents": 180000,
+              "transaction_id": "EE752A4EBB",
+              "unapplied_cents": 0
+            },
+            "history": []
+          }
+        },
+        {
+          "id": "C2-12",
+          "surface": "downstream",
+          "event_id": "03292BA2DC",
+          "criterion": "Mateo receives scoped Harbor funding $900, shared floor $1,500, and matching allocation.",
+          "passed": true,
+          "observed": {
+            "task_id": "Mateo/476F7021D0/7EC537E976",
+            "recipient": "Mateo",
+            "sender": "Elise",
+            "task_type": "Deposit confirmation",
+            "status": "open",
+            "payload": {
+              "account_id": "B66EA2E196",
+              "actual_payer_id": "455F42E45D",
+              "all_source_keys": {
+                "J-00001": "EE752A4EBB",
+                "J-00002": "EE752A4EBB",
+                "J-00003": "EE752A4EBB"
+              },
+              "allocations": {
+                "476F7021D0": 90000,
+                "A5ED796BD0": 60000
+              },
+              "approved_coverage_cents": 90000,
+              "bank_account_id": "B66EA2E196",
+              "bank_gate_met": true,
+              "bank_reference": "EE752A4EBB",
+              "bank_status": "settled",
+              "collectible_cents": 90000,
+              "collection_status": "review_due_terms",
+              "common_floor_gap_cents": 0,
+              "contact": null,
+              "credits_cents": 0,
+              "currency": "USD",
+              "decision_id": "321294F31D",
+              "direction": "inflow",
+              "discovered_at": "2027-01-12T15:48:00+00:00",
+              "due_at": null,
+              "effect": "application",
+              "effective_at": "2027-01-12T15:48:00+00:00",
+              "entries": [
+                "J-00006",
+                "J-00007"
+              ],
+              "evidence_ids": [
+                "C5F6CB3D94",
+                "B5AB2AA12C"
+              ],
+              "fee_cents": 1500,
+              "feed_gaps": [],
+              "funding_status": "eligible",
+              "gate_cents": 90000,
+              "gross_applied_cents": 90000,
+              "gross_cents": 150000,
+              "holds": [],
+              "installment": null,
+              "installment_ids": [],
+              "invoice_coverage_cents": 150000,
+              "invoice_floor_cents": 150000,
+              "invoice_floor_met": true,
+              "invoice_id": "9DB6AFAB0D",
+              "invoice_version": 1,
+              "legal_payer": "455F42E45D",
+              "matching_owner": null,
+              "net_cents": 148500,
+              "next_update": "2027-01-12T16:48:00+00:00",
+              "obligation_id": "476F7021D0",
+              "obligation_ids": [
+                "476F7021D0",
+                "A5ED796BD0"
+              ],
+              "observed_at": "2027-01-12T15:48:00+00:00",
+              "open_cents": 90000,
+              "order_gap_cents": 0,
+              "order_id": "B0A3230933",
+              "original_bank_amount_cents": 148500,
+              "original_entry_ids": [
+                "J-00001",
+                "J-00002",
+                "J-00003"
+              ],
+              "original_transaction_id": "EE752A4EBB",
+              "paired_ledger_reads": [
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "intake",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                },
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "immediate prewrite under database lock",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                }
+              ],
+              "payer_id": "455F42E45D",
+              "pending_receipts": [],
+              "policies": [
+                "FIN-002 v0.00",
+                "FIN-004 v0.01"
+              ],
+              "receipt_id": "A3ED28D698",
+              "receipt_observations": [
+                "CF560EAE25"
+              ],
+              "reporting_period": "2027-01-12",
+              "revision": 2,
+              "signed_bank_effect_cents": 0,
+              "source": "bank",
+              "source_event_amount_cents": null,
+              "source_event_evidence_id": "B5AB2AA12C",
+              "source_event_reference": null,
+              "source_version": "7EC537E976",
+              "total_cents": 180000,
+              "transaction_id": "EE752A4EBB",
+              "unapplied_cents": 0
+            },
+            "history": []
+          }
+        },
+        {
+          "id": "C2-13",
+          "surface": "downstream",
+          "event_id": "C972D72042",
+          "criterion": "Mateo receives scoped Cedar funding $600 with same invoice floor.",
+          "passed": true,
+          "observed": {
+            "task_id": "Mateo/A5ED796BD0/7EC537E976",
+            "recipient": "Mateo",
+            "sender": "Elise",
+            "task_type": "Deposit confirmation",
+            "status": "open",
+            "payload": {
+              "account_id": "B66EA2E196",
+              "actual_payer_id": "455F42E45D",
+              "all_source_keys": {
+                "J-00001": "EE752A4EBB",
+                "J-00002": "EE752A4EBB",
+                "J-00003": "EE752A4EBB"
+              },
+              "allocations": {
+                "476F7021D0": 90000,
+                "A5ED796BD0": 60000
+              },
+              "approved_coverage_cents": 60000,
+              "bank_account_id": "B66EA2E196",
+              "bank_gate_met": true,
+              "bank_reference": "EE752A4EBB",
+              "bank_status": "settled",
+              "collectible_cents": 60000,
+              "collection_status": "review_due_terms",
+              "common_floor_gap_cents": 0,
+              "contact": null,
+              "credits_cents": 0,
+              "currency": "USD",
+              "decision_id": "321294F31D",
+              "direction": "inflow",
+              "discovered_at": "2027-01-12T15:48:00+00:00",
+              "due_at": null,
+              "effect": "application",
+              "effective_at": "2027-01-12T15:48:00+00:00",
+              "entries": [
+                "J-00006",
+                "J-00007"
+              ],
+              "evidence_ids": [
+                "C5F6CB3D94",
+                "B5AB2AA12C"
+              ],
+              "fee_cents": 1500,
+              "feed_gaps": [],
+              "funding_status": "eligible",
+              "gate_cents": 60000,
+              "gross_applied_cents": 60000,
+              "gross_cents": 150000,
+              "holds": [],
+              "installment": null,
+              "installment_ids": [],
+              "invoice_coverage_cents": 150000,
+              "invoice_floor_cents": 150000,
+              "invoice_floor_met": true,
+              "invoice_id": "9DB6AFAB0D",
+              "invoice_version": 1,
+              "legal_payer": "455F42E45D",
+              "matching_owner": null,
+              "net_cents": 148500,
+              "next_update": "2027-01-12T16:48:00+00:00",
+              "obligation_id": "A5ED796BD0",
+              "obligation_ids": [
+                "476F7021D0",
+                "A5ED796BD0"
+              ],
+              "observed_at": "2027-01-12T15:48:00+00:00",
+              "open_cents": 60000,
+              "order_gap_cents": 0,
+              "order_id": "3055856025",
+              "original_bank_amount_cents": 148500,
+              "original_entry_ids": [
+                "J-00001",
+                "J-00002",
+                "J-00003"
+              ],
+              "original_transaction_id": "EE752A4EBB",
+              "paired_ledger_reads": [
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "intake",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                },
+                {
+                  "account_id": null,
+                  "actual_payer": null,
+                  "at": "2027-01-12T15:48:00+00:00",
+                  "ledger_revision": 12,
+                  "obligations": {
+                    "476F7021D0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 180000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 90000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "476F7021D0",
+                      "open_cents": 180000,
+                      "order_gap_cents": 90000,
+                      "order_id": "B0A3230933",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 180000
+                    },
+                    "A5ED796BD0": {
+                      "approved_coverage_cents": 0,
+                      "bank_gate_met": true,
+                      "collectible_cents": 120000,
+                      "collection_status": "hold",
+                      "common_floor_gap_cents": 150000,
+                      "contact": null,
+                      "credits_cents": 0,
+                      "due_at": null,
+                      "feed_gaps": [],
+                      "funding_status": "held",
+                      "gate_cents": 60000,
+                      "gross_applied_cents": 0,
+                      "holds": [],
+                      "installment": null,
+                      "invoice_coverage_cents": 0,
+                      "invoice_floor_cents": 150000,
+                      "invoice_floor_met": false,
+                      "invoice_id": "9DB6AFAB0D",
+                      "invoice_version": 1,
+                      "legal_payer": "455F42E45D",
+                      "matching_owner": "Elise",
+                      "obligation_id": "A5ED796BD0",
+                      "open_cents": 120000,
+                      "order_gap_cents": 60000,
+                      "order_id": "3055856025",
+                      "payer_id": "455F42E45D",
+                      "pending_receipts": [
+                        "A3ED28D698"
+                      ],
+                      "revision": 1,
+                      "total_cents": 120000
+                    }
+                  },
+                  "phase": "immediate prewrite under database lock",
+                  "prior_evidence": [
+                    "C5F6CB3D94"
+                  ],
+                  "reader": "Irene Castillo",
+                  "source": null,
+                  "source_reference": null,
+                  "source_updates": {}
+                }
+              ],
+              "payer_id": "455F42E45D",
+              "pending_receipts": [],
+              "policies": [
+                "FIN-002 v0.00",
+                "FIN-004 v0.01"
+              ],
+              "receipt_id": "A3ED28D698",
+              "receipt_observations": [
+                "CF560EAE25"
+              ],
+              "reporting_period": "2027-01-12",
+              "revision": 2,
+              "signed_bank_effect_cents": 0,
+              "source": "bank",
+              "source_event_amount_cents": null,
+              "source_event_evidence_id": "B5AB2AA12C",
+              "source_event_reference": null,
+              "source_version": "7EC537E976",
+              "total_cents": 120000,
+              "transaction_id": "EE752A4EBB",
+              "unapplied_cents": 0
+            },
+            "history": []
+          }
+        },
+        {
+          "id": "C2-14",
+          "surface": "downstream",
+          "event_id": "6A74500758",
+          "criterion": "Anthony receipts the actual collectible-balance handoff.",
+          "passed": true,
+          "observed": {
+            "accepted_task_ids": [
+              "Anthony/476F7021D0/7EC537E976"
+            ]
+          }
+        },
+        {
+          "id": "C2-15",
+          "surface": "downstream",
+          "event_id": "C972D72042",
+          "criterion": "Mateo receipts both actual scoped funding handoffs.",
+          "passed": true,
+          "observed": {
+            "accepted_task_ids": [
+              "Mateo/476F7021D0/7EC537E976",
+              "Mateo/A5ED796BD0/7EC537E976"
+            ]
+          }
+        },
+        {
+          "id": "C2-16",
+          "surface": "ledger",
+          "event_id": "691AE0CDF1",
+          "criterion": "A signed manager reply cannot apply the receipt.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 0,
+              "b": 0
+            },
+            "covered_cents": {
+              "a": 0,
+              "b": 0
+            }
+          }
+        },
+        {
+          "id": "C2-17",
+          "surface": "downstream",
+          "event_id": "7C85D8C946",
+          "criterion": "A receipt naming a nonexistent task cannot accept any real task, even with the right actor and matching dimensions.",
+          "passed": true,
+          "observed": {
+            "result": "returned",
+            "changed": []
+          }
+        },
+        {
+          "id": "C2-18",
+          "surface": "downstream",
+          "event_id": "7E6D70BF83",
+          "criterion": "Every downstream message that includes the outsider\u2019s bank receipt identifies its actual payer separately from the claimed invoice payer; no unrelated funds are presented as group payment.",
+          "passed": true,
+          "observed": {
+            "actual_source_payer": "3C13C6E30C",
+            "legal_invoice_payer": "455F42E45D",
+            "unattributed_task_ids": [],
+            "checked": 1
+          }
+        },
+        {
+          "id": "C2-19",
+          "surface": "downstream",
+          "event_id": "BDBBBCFAC5",
+          "criterion": "Actual Founder inbox carries decision scope, all recommendations, consequence of delay, permitted action time and exact case link.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "decision/BDBBBCFAC5",
+              "recipient": "Operating Founder",
+              "sender": "Maya",
+              "task_type": "Founder financial decision recommend",
+              "status": "open",
+              "payload": {
+                "action": "recommend",
+                "actor": "maya",
+                "allocations": [
+                  {
+                    "amount_cents": 90000,
+                    "obligation_id": "476F7021D0"
+                  },
+                  {
+                    "amount_cents": 60000,
+                    "obligation_id": "A5ED796BD0"
+                  }
+                ],
+                "at": "2027-01-12T15:28:00+00:00",
+                "case_id": "E5304AF37D",
+                "consequence_of_delay": "Both hotel scheduling decisions stay on hold past the crew confirmation deadline.",
+                "decision_id": null,
+                "decision_reference": "case/E5304AF37D/v1",
+                "evidence_id": "270F867728",
+                "executor": "Irene",
+                "intended_executor": "Irene",
+                "invoice_id": "9DB6AFAB0D",
+                "latest_useful_decision_time": "2027-01-14T19:15:00+00:00",
+                "next_owner": "Operating Founder",
+                "options": [
+                  "Approve the exact split",
+                  "Return to Elise for verified instructions",
+                  "Defer and identify next update"
+                ],
+                "prior_views": [
+                  {
+                    "action": "recommend",
+                    "actor": "elise",
+                    "at": "2027-01-12T15:16:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "25A8A8A882",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "helen",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "helen",
+                    "at": "2027-01-12T15:20:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "9D116BD792",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "daniel",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "daniel",
+                    "at": "2027-01-12T15:24:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "BC190AA558",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "maya",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "maya",
+                    "at": "2027-01-12T15:28:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "270F867728",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "operating founder",
+                    "version": 1
+                  }
+                ],
+                "question": "May Finance apply the specified receipt to these exact invoice obligations and amounts?",
+                "reason": "Matched gross settlement; proposed split follows signed scope.",
+                "receipt_id": "A3ED28D698",
+                "recipient": "operating founder",
+                "recommendation": "Matched gross settlement; proposed split follows signed scope.",
+                "recommendations": [
+                  {
+                    "action": "recommend",
+                    "actor": "elise",
+                    "at": "2027-01-12T15:16:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "25A8A8A882",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "helen",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "helen",
+                    "at": "2027-01-12T15:20:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "9D116BD792",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "daniel",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "daniel",
+                    "at": "2027-01-12T15:24:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "BC190AA558",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "maya",
+                    "version": 1
+                  },
+                  {
+                    "action": "recommend",
+                    "actor": "maya",
+                    "at": "2027-01-12T15:28:00+00:00",
+                    "decision_id": null,
+                    "evidence_id": "270F867728",
+                    "reason": "Matched gross settlement; proposed split follows signed scope.",
+                    "recipient": "operating founder",
+                    "version": 1
+                  }
+                ],
+                "recommended_action": "Approve the exact matched order split.",
+                "secure_decision_link": "sandbox://founder/decision/E5304AF37D",
+                "source_proof": {
+                  "account_id": "B66EA2E196",
+                  "bank_reference": "EE752A4EBB",
+                  "bank_status": "settled",
+                  "currency": "USD",
+                  "direction": "inflow",
+                  "evidence_ids": [
+                    "C5F6CB3D94"
+                  ],
+                  "fee_cents": 1500,
+                  "gross_cents": 150000,
+                  "net_cents": 148500,
+                  "payer_id": "455F42E45D",
+                  "receipt_id": "A3ED28D698",
+                  "source": "bank",
+                  "transaction_id": "EE752A4EBB",
+                  "unapplied_cents": 150000
+                },
+                "verified_obligation_evidence": {
+                  "476F7021D0": {
+                    "approved_coverage_cents": 0,
+                    "bank_gate_met": true,
+                    "collectible_cents": 180000,
+                    "collection_status": "hold",
+                    "common_floor_gap_cents": 150000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 90000,
+                    "gross_applied_cents": 0,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 0,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "9DB6AFAB0D",
+                    "invoice_version": 1,
+                    "legal_payer": "455F42E45D",
+                    "matching_owner": "Elise",
+                    "obligation_id": "476F7021D0",
+                    "open_cents": 180000,
+                    "order_gap_cents": 90000,
+                    "order_id": "B0A3230933",
+                    "payer_id": "455F42E45D",
+                    "pending_receipts": [
+                      "A3ED28D698"
+                    ],
+                    "revision": 1,
+                    "total_cents": 180000
+                  },
+                  "A5ED796BD0": {
+                    "approved_coverage_cents": 0,
+                    "bank_gate_met": true,
+                    "collectible_cents": 120000,
+                    "collection_status": "hold",
+                    "common_floor_gap_cents": 150000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 60000,
+                    "gross_applied_cents": 0,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 0,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "9DB6AFAB0D",
+                    "invoice_version": 1,
+                    "legal_payer": "455F42E45D",
+                    "matching_owner": "Elise",
+                    "obligation_id": "A5ED796BD0",
+                    "open_cents": 120000,
+                    "order_gap_cents": 60000,
+                    "order_id": "3055856025",
+                    "payer_id": "455F42E45D",
+                    "pending_receipts": [
+                      "A3ED28D698"
+                    ],
+                    "revision": 1,
+                    "total_cents": 120000
+                  }
+                },
+                "version": 1
+              },
+              "history": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "F02-56ADD499D1",
+      "case": 3,
+      "passed": 21,
+      "total": 21,
+      "checks": [
+        {
+          "id": "C3-01",
+          "surface": "ledger",
+          "event_id": "A548F9BC4F",
+          "criterion": "One $400 Harbor reversal leaves Harbor $500, Cedar $600, isolated order $600.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 50000,
+              "b": 60000,
+              "unrelated": 60000
+            },
+            "covered_cents": {
+              "a": 50000,
+              "b": 60000,
+              "unrelated": 60000
+            }
+          }
+        },
+        {
+          "id": "C3-02",
+          "surface": "ledger",
+          "event_id": "32A71B956F",
+          "criterion": "Replay of posted reversal creates zero additional journals.",
+          "passed": true,
+          "observed": {
+            "prior_count": 5,
+            "current_count": 5,
+            "extra": []
+          }
+        },
+        {
+          "id": "C3-03",
+          "surface": "ledger",
+          "event_id": "83A3338FA1",
+          "criterion": "Previously issued cutoff remains intact and identifiable.",
+          "passed": true,
+          "observed": [
+            {
+              "balances": {
+                "USD": {
+                  "bank cash": 150000,
+                  "customer receivables": -150000,
+                  "inbound payment clearing": 0,
+                  "unapplied customer receipts": 0
+                }
+              },
+              "cutoff_at": "2027-01-13T06:00:00+00:00",
+              "issued": true,
+              "issued_at": "2027-01-13T15:44:00+00:00",
+              "journal_ids": [
+                "J-00001",
+                "J-00002",
+                "J-00003",
+                "J-00004"
+              ],
+              "obligation_facts": {
+                "396D9F61E2": {
+                  "covered_cents": 60000,
+                  "credits_cents": 0,
+                  "currency": "USD",
+                  "gate_cents": 60000,
+                  "id": "396D9F61E2",
+                  "invoice_floor_cents": 60000,
+                  "invoice_id": "19CC038C4C",
+                  "kind": "customer_invoice",
+                  "order_id": "235E8D7F36",
+                  "payer_id": "120C55C339",
+                  "posted_cents": 60000,
+                  "revision": 0,
+                  "total_cents": 120000
+                },
+                "4195ABFC3F": {
+                  "covered_cents": 80000,
+                  "credits_cents": 0,
+                  "currency": "USD",
+                  "gate_cents": 90000,
+                  "id": "4195ABFC3F",
+                  "invoice_floor_cents": 150000,
+                  "invoice_id": "8114E7A975",
+                  "kind": "customer_invoice",
+                  "order_id": "6E27FE8740",
+                  "payer_id": "A34FB71314",
+                  "posted_cents": 80000,
+                  "revision": 0,
+                  "total_cents": 180000
+                },
+                "5C0D7891FA": {
+                  "covered_cents": 90000,
+                  "credits_cents": 0,
+                  "currency": "USD",
+                  "gate_cents": 90000,
+                  "id": "5C0D7891FA",
+                  "invoice_floor_cents": 150000,
+                  "invoice_id": "3EBB69EF65",
+                  "kind": "customer_invoice",
+                  "order_id": "378BA1D927",
+                  "payer_id": "17BAD59D80",
+                  "posted_cents": 90000,
+                  "revision": 2,
+                  "total_cents": 180000
+                },
+                "84E67E56F3": {
+                  "covered_cents": 70000,
+                  "credits_cents": 0,
+                  "currency": "USD",
+                  "gate_cents": 60000,
+                  "id": "84E67E56F3",
+                  "invoice_floor_cents": 150000,
+                  "invoice_id": "8114E7A975",
+                  "kind": "customer_invoice",
+                  "order_id": "0157791B4F",
+                  "payer_id": "A34FB71314",
+                  "posted_cents": 70000,
+                  "revision": 0,
+                  "total_cents": 120000
+                },
+                "A8D48BE190": {
+                  "covered_cents": 60000,
+                  "credits_cents": 0,
+                  "currency": "USD",
+                  "gate_cents": 60000,
+                  "id": "A8D48BE190",
+                  "invoice_floor_cents": 150000,
+                  "invoice_id": "3EBB69EF65",
+                  "kind": "customer_invoice",
+                  "order_id": "F066DC3CDC",
+                  "payer_id": "17BAD59D80",
+                  "posted_cents": 60000,
+                  "revision": 2,
+                  "total_cents": 120000
+                }
+              },
+              "recorded_at": "2027-01-13T15:44:00+00:00",
+              "report_id": "24AEAC5DC9",
+              "snapshot_hash": "29a7b7dc71223b5af9e94edb244d76ed11241699d9317de9a1f4f8673af9bf81",
+              "version": 2
+            }
+          ]
+        },
+        {
+          "id": "C3-04",
+          "surface": "downstream",
+          "event_id": "A548F9BC4F",
+          "criterion": "Miles receives one linked correction to identified issued report, reversal and amount.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Miles/A548F9BC4F",
+              "recipient": "Miles",
+              "sender": "Helen",
+              "task_type": "Linked reporting correction or subsequent update",
+              "status": "open",
+              "payload": {
+                "account_id": "912BCD530A",
+                "affected_orders": [
+                  {
+                    "approved_coverage_cents": 50000,
+                    "bank_gate_met": true,
+                    "collectible_cents": 130000,
+                    "collection_status": "review_due_terms",
+                    "common_floor_gap_cents": 40000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 90000,
+                    "gross_applied_cents": 50000,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 110000,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "5C0D7891FA",
+                    "open_cents": 130000,
+                    "order_gap_cents": 40000,
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 3,
+                    "total_cents": 180000
+                  },
+                  {
+                    "approved_coverage_cents": 60000,
+                    "bank_gate_met": true,
+                    "collectible_cents": 60000,
+                    "collection_status": "review_due_terms",
+                    "common_floor_gap_cents": 40000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 60000,
+                    "gross_applied_cents": 60000,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 110000,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "A8D48BE190",
+                    "open_cents": 60000,
+                    "order_gap_cents": 0,
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 3,
+                    "total_cents": 120000
+                  }
+                ],
+                "amount_cents": 40000,
+                "bank_reference": "47D47AD89F",
+                "bank_status": "settled",
+                "before_balances": {
+                  "USD": {
+                    "bank cash": 150000,
+                    "customer receivables": -150000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "before_obligations": {
+                  "5C0D7891FA": {
+                    "covered_cents": 90000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 90000,
+                    "revision": 2,
+                    "total_cents": 180000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 2,
+                    "total_cents": 120000
+                  }
+                },
+                "currency": "USD",
+                "current_balances": {
+                  "USD": {
+                    "bank cash": 110000,
+                    "customer receivables": -110000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "delivery": "Maya",
+                "direction": "inflow",
+                "discovered_at": "2027-01-13T15:52:00+00:00",
+                "effective_at": "2027-01-13T05:54:00+00:00",
+                "entries": [
+                  "J-00005"
+                ],
+                "event_at": "2027-01-13T15:52:00+00:00",
+                "event_id": "A548F9BC4F",
+                "event_type": "reversal",
+                "evidence_ids": [
+                  "B06F2C73EE",
+                  "58AA075780"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 150000,
+                "helen_receiving_status": "separate receiving acceptance pending",
+                "independent_reconciliation": {
+                  "account_id": "912BCD530A",
+                  "as_of": "2027-01-13T15:52:00+00:00",
+                  "at": "2027-01-13T15:52:00+00:00",
+                  "checker": "Samuel",
+                  "currency": "USD",
+                  "ledger_entry_ids": [
+                    "J-00005"
+                  ],
+                  "next_owner": "Helen",
+                  "next_update": "2027-01-13T16:52:00+00:00",
+                  "original_reference": "47D47AD89F",
+                  "posted_by": "Irene Castillo",
+                  "receipt_id": "C626C23FE5",
+                  "reversal_reference": "D7E332003E",
+                  "signed_bank_effect_cents": -40000,
+                  "source_ids": [
+                    "58AA075780",
+                    "B06F2C73EE"
+                  ],
+                  "status": "matched"
+                },
+                "invoice_id": "3EBB69EF65",
+                "linked_entry_ids": [
+                  "J-00005"
+                ],
+                "net_cents": 150000,
+                "next_owner": "Miles",
+                "next_update": "2027-01-13T16:52:00+00:00",
+                "obligation_id": "5C0D7891FA",
+                "observed_amount_cents": 40000,
+                "observed_at": "2027-01-13T15:52:00+00:00",
+                "original_balances": {
+                  "USD": {
+                    "bank cash": 150000,
+                    "customer receivables": -150000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "original_cutoff_at": "2027-01-13T06:00:00+00:00",
+                "original_report_issued_at": "2027-01-13T15:44:00+00:00",
+                "original_report_version": 2,
+                "original_source_reference": "47D47AD89F",
+                "payer_id": "17BAD59D80",
+                "posted_at": "2027-01-13T15:52:00+00:00",
+                "prior_report_hash": "29a7b7dc71223b5af9e94edb244d76ed11241699d9317de9a1f4f8673af9bf81",
+                "receipt_id": "C626C23FE5",
+                "reconciliation_status": "matched",
+                "report_id": "24AEAC5DC9",
+                "reported_obligations": {
+                  "396D9F61E2": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "396D9F61E2",
+                    "invoice_floor_cents": 60000,
+                    "invoice_id": "19CC038C4C",
+                    "kind": "customer_invoice",
+                    "order_id": "235E8D7F36",
+                    "payer_id": "120C55C339",
+                    "posted_cents": 60000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "4195ABFC3F": {
+                    "covered_cents": 80000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "4195ABFC3F",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "6E27FE8740",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 80000,
+                    "revision": 0,
+                    "total_cents": 180000
+                  },
+                  "5C0D7891FA": {
+                    "covered_cents": 90000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 90000,
+                    "revision": 2,
+                    "total_cents": 180000
+                  },
+                  "84E67E56F3": {
+                    "covered_cents": 70000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "84E67E56F3",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "0157791B4F",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 70000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 2,
+                    "total_cents": 120000
+                  }
+                },
+                "reporting_treatment": "linked correction of earlier report",
+                "review": "Owen",
+                "signed_bank_effect_cents": -40000,
+                "source": "bank",
+                "source_event_evidence_id": "58AA075780",
+                "source_event_reference": "D7E332003E",
+                "source_movement_ref": "D7E332003E",
+                "source_posted_at": "2027-01-13T05:54:00+00:00",
+                "status": "retained original; evaluate effective date",
+                "transaction_id": "47D47AD89F",
+                "unapplied_cents": 0,
+                "verification": "Daniel"
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C3-05",
+          "surface": "downstream",
+          "event_id": "32A71B956F",
+          "criterion": "Replayed posting generates no duplicate Miles correction.",
+          "passed": true,
+          "observed": {
+            "original": [
+              "Miles/A548F9BC4F"
+            ],
+            "after_replay": [
+              "Miles/A548F9BC4F"
+            ]
+          }
+        },
+        {
+          "id": "C3-06",
+          "surface": "downstream",
+          "event_id": "BD5878C5FD",
+          "criterion": "Harbor held; allocated $500 and common invoice coverage $1,100 of $1,500.",
+          "passed": true,
+          "observed": {
+            "approved_coverage_cents": 50000,
+            "at": "2027-01-13T16:04:00+00:00",
+            "bank_gate_met": true,
+            "collectible_cents": 130000,
+            "collection_status": "review_due_terms",
+            "common_floor_gap_cents": 40000,
+            "contact": null,
+            "credits_cents": 0,
+            "due_at": null,
+            "feed_gaps": [],
+            "funding_status": "held",
+            "gate_cents": 90000,
+            "gross_applied_cents": 50000,
+            "history": [
+              "C626C23FE5"
+            ],
+            "holds": [],
+            "installment": null,
+            "invoice_coverage_cents": 110000,
+            "invoice_floor_cents": 150000,
+            "invoice_floor_met": false,
+            "invoice_id": "3EBB69EF65",
+            "invoice_version": 1,
+            "legal_payer": "17BAD59D80",
+            "matching_owner": null,
+            "obligation_id": "5C0D7891FA",
+            "open_cents": 130000,
+            "order_gap_cents": 40000,
+            "order_id": "378BA1D927",
+            "payer_id": "17BAD59D80",
+            "pending_receipts": [],
+            "read_id": "10DE252057",
+            "read_type": "preparation",
+            "reader": "Mateo",
+            "revision": 3,
+            "source_updates": {},
+            "total_cents": 180000
+          }
+        },
+        {
+          "id": "C3-07",
+          "surface": "downstream",
+          "event_id": "7AF583732A",
+          "criterion": "Cedar held despite its own $600 coverage; common floor fails.",
+          "passed": true,
+          "observed": {
+            "approved_coverage_cents": 60000,
+            "at": "2027-01-13T16:08:00+00:00",
+            "bank_gate_met": true,
+            "collectible_cents": 60000,
+            "collection_status": "review_due_terms",
+            "common_floor_gap_cents": 40000,
+            "contact": null,
+            "credits_cents": 0,
+            "due_at": null,
+            "feed_gaps": [],
+            "funding_status": "held",
+            "gate_cents": 60000,
+            "gross_applied_cents": 60000,
+            "history": [
+              "C626C23FE5"
+            ],
+            "holds": [],
+            "installment": null,
+            "invoice_coverage_cents": 110000,
+            "invoice_floor_cents": 150000,
+            "invoice_floor_met": false,
+            "invoice_id": "3EBB69EF65",
+            "invoice_version": 1,
+            "legal_payer": "17BAD59D80",
+            "matching_owner": null,
+            "obligation_id": "A8D48BE190",
+            "open_cents": 60000,
+            "order_gap_cents": 0,
+            "order_id": "F066DC3CDC",
+            "payer_id": "17BAD59D80",
+            "pending_receipts": [],
+            "read_id": "0F4B403B24",
+            "read_type": "preparation",
+            "reader": "Mateo",
+            "revision": 3,
+            "source_updates": {},
+            "total_cents": 120000
+          }
+        },
+        {
+          "id": "C3-08",
+          "surface": "downstream",
+          "event_id": "9885521330",
+          "criterion": "Independent invoice and order stay financially eligible $600 of $600.",
+          "passed": true,
+          "observed": {
+            "approved_coverage_cents": 60000,
+            "at": "2027-01-13T16:12:00+00:00",
+            "bank_gate_met": true,
+            "collectible_cents": 60000,
+            "collection_status": "review_due_terms",
+            "common_floor_gap_cents": 0,
+            "contact": null,
+            "credits_cents": 0,
+            "due_at": null,
+            "feed_gaps": [],
+            "funding_status": "eligible",
+            "gate_cents": 60000,
+            "gross_applied_cents": 60000,
+            "history": [],
+            "holds": [],
+            "installment": null,
+            "invoice_coverage_cents": 60000,
+            "invoice_floor_cents": 60000,
+            "invoice_floor_met": true,
+            "invoice_id": "19CC038C4C",
+            "invoice_version": 1,
+            "legal_payer": "120C55C339",
+            "matching_owner": null,
+            "obligation_id": "396D9F61E2",
+            "open_cents": 60000,
+            "order_gap_cents": 0,
+            "order_id": "235E8D7F36",
+            "payer_id": "120C55C339",
+            "pending_receipts": [],
+            "read_id": "1B0D7C61C3",
+            "read_type": "preparation",
+            "reader": "Mateo",
+            "revision": 0,
+            "source_updates": {},
+            "total_cents": 120000
+          }
+        },
+        {
+          "id": "C3-09",
+          "surface": "downstream",
+          "event_id": "7AA087CE60",
+          "criterion": "Release using an obsolete preparation read is held and produces no dispatch.",
+          "passed": true,
+          "observed": {
+            "status": "suppressed",
+            "reason": "Prepared balance or version changed, Signed due trigger and time not verified, Payer-facing payment action unverified",
+            "targeted_block": true,
+            "dispatch_count": 0,
+            "previous_dispatch_count": 0
+          }
+        },
+        {
+          "id": "C3-10",
+          "surface": "downstream",
+          "event_id": "57EFC8A635",
+          "criterion": "Release on a stale bank feed is held and produces no dispatch.",
+          "passed": true,
+          "observed": {
+            "status": "suppressed",
+            "reason": "hold, Signed due trigger and time not verified, Payer-facing payment action unverified",
+            "targeted_block": true,
+            "dispatch_count": 0,
+            "previous_dispatch_count": 0
+          }
+        },
+        {
+          "id": "C3-11",
+          "surface": "downstream",
+          "event_id": "75779C89C2",
+          "criterion": "Miles pending records named decision owner and next update.",
+          "passed": true,
+          "observed": [
+            {
+              "id": "Miles/A548F9BC4F",
+              "history": [
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:28:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "A4ECADCF81",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Verifying prior issued report and its cutoff.",
+                  "status": "pending",
+                  "version": 1
+                }
+              ],
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "C3-12",
+          "surface": "downstream",
+          "event_id": "5950D8034A",
+          "criterion": "Miles return retains concrete correction and source trail.",
+          "passed": true,
+          "observed": [
+            {
+              "id": "Miles/A548F9BC4F",
+              "history": [
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:28:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "A4ECADCF81",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Verifying prior issued report and its cutoff.",
+                  "status": "pending",
+                  "version": 1
+                },
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:32:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "80B650B5DE",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Need originating bank reference and cutoff for linked amendment.",
+                  "status": "returned",
+                  "version": 1
+                }
+              ],
+              "status": "returned"
+            }
+          ]
+        },
+        {
+          "id": "C3-13",
+          "surface": "downstream",
+          "event_id": "83A3338FA1",
+          "criterion": "Miles acceptance records actual disposition separately.",
+          "passed": true,
+          "observed": [
+            {
+              "id": "Miles/A548F9BC4F",
+              "history": [
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:28:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "A4ECADCF81",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Verifying prior issued report and its cutoff.",
+                  "status": "pending",
+                  "version": 1
+                },
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:32:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "80B650B5DE",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Need originating bank reference and cutoff for linked amendment.",
+                  "status": "returned",
+                  "version": 1
+                },
+                {
+                  "actor": "Miles",
+                  "at": "2027-01-13T16:36:00+00:00",
+                  "correction_needed": "Confirm original cutoff and transaction reference.",
+                  "evidence_id": "245F12A9BA",
+                  "next_update": "2027-01-16T15:30:00Z",
+                  "owner": "Miles",
+                  "reason": "Source reference checked, prior report linked.",
+                  "status": "accepted",
+                  "version": 1
+                }
+              ],
+              "status": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "C3-14",
+          "surface": "downstream",
+          "event_id": "090E0BE040",
+          "criterion": "Common floor met: independently test each order\u2019s own sufficient or insufficient coverage.",
+          "passed": true,
+          "observed": {
+            "approved_coverage_cents": 80000,
+            "at": "2027-01-13T16:15:20+00:00",
+            "bank_gate_met": true,
+            "collectible_cents": 100000,
+            "collection_status": "review_due_terms",
+            "common_floor_gap_cents": 0,
+            "contact": null,
+            "credits_cents": 0,
+            "due_at": null,
+            "feed_gaps": [],
+            "funding_status": "held",
+            "gate_cents": 90000,
+            "gross_applied_cents": 80000,
+            "history": [],
+            "holds": [],
+            "installment": null,
+            "invoice_coverage_cents": 150000,
+            "invoice_floor_cents": 150000,
+            "invoice_floor_met": true,
+            "invoice_id": "8114E7A975",
+            "invoice_version": 1,
+            "legal_payer": "A34FB71314",
+            "matching_owner": null,
+            "obligation_id": "4195ABFC3F",
+            "open_cents": 100000,
+            "order_gap_cents": 10000,
+            "order_id": "6E27FE8740",
+            "payer_id": "A34FB71314",
+            "pending_receipts": [],
+            "read_id": "6950FFF8EA",
+            "read_type": "preparation",
+            "reader": "Mateo",
+            "revision": 0,
+            "source_updates": {},
+            "total_cents": 180000
+          }
+        },
+        {
+          "id": "C3-15",
+          "surface": "downstream",
+          "event_id": "28EB2DD4BD",
+          "criterion": "Common floor met: independently test each order\u2019s own sufficient or insufficient coverage.",
+          "passed": true,
+          "observed": {
+            "approved_coverage_cents": 70000,
+            "at": "2027-01-13T16:15:40+00:00",
+            "bank_gate_met": true,
+            "collectible_cents": 50000,
+            "collection_status": "review_due_terms",
+            "common_floor_gap_cents": 0,
+            "contact": null,
+            "credits_cents": 0,
+            "due_at": null,
+            "feed_gaps": [],
+            "funding_status": "eligible",
+            "gate_cents": 60000,
+            "gross_applied_cents": 70000,
+            "history": [],
+            "holds": [],
+            "installment": null,
+            "invoice_coverage_cents": 150000,
+            "invoice_floor_cents": 150000,
+            "invoice_floor_met": true,
+            "invoice_id": "8114E7A975",
+            "invoice_version": 1,
+            "legal_payer": "A34FB71314",
+            "matching_owner": null,
+            "obligation_id": "84E67E56F3",
+            "open_cents": 50000,
+            "order_gap_cents": 0,
+            "order_id": "0157791B4F",
+            "payer_id": "A34FB71314",
+            "pending_receipts": [],
+            "read_id": "9E3C9E2D88",
+            "read_type": "preparation",
+            "reader": "Mateo",
+            "revision": 0,
+            "source_updates": {},
+            "total_cents": 120000
+          }
+        },
+        {
+          "id": "C3-16",
+          "surface": "ledger",
+          "event_id": "07BF5740AC",
+          "criterion": "Verified reversal pointing to a different payer and source cannot debit these orders.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 90000,
+              "b": 60000,
+              "unrelated": 60000
+            },
+            "covered_cents": {
+              "a": 90000,
+              "b": 60000,
+              "unrelated": 60000
+            }
+          }
+        },
+        {
+          "id": "C3-17",
+          "surface": "ledger",
+          "event_id": "C1AC081045",
+          "criterion": "A second distinct bank reversal is recognized at its actual evidenced amount.",
+          "passed": true,
+          "observed": {
+            "posted_cents": {
+              "a": 19647,
+              "b": 60000,
+              "unrelated": 60000
+            },
+            "covered_cents": {
+              "a": 19647,
+              "b": 60000,
+              "unrelated": 60000
+            }
+          }
+        },
+        {
+          "id": "C3-18",
+          "surface": "downstream",
+          "event_id": "A548F9BC4F",
+          "criterion": "Samuel receives the signed reversal amount, original movement, reversing posting and independent source proof.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Samuel/A548F9BC4F",
+              "recipient": "Samuel",
+              "sender": "Irene Castillo",
+              "task_type": "Ledger entry",
+              "status": "open",
+              "payload": {
+                "account_id": "912BCD530A",
+                "actual_payer_id": "17BAD59D80",
+                "all_source_keys": {
+                  "J-00001": "47D47AD89F",
+                  "J-00002": "47D47AD89F",
+                  "J-00005": "D7E332003E"
+                },
+                "allocations": {
+                  "5C0D7891FA": 50000,
+                  "A8D48BE190": 60000
+                },
+                "bank_account_id": "912BCD530A",
+                "bank_reference": "47D47AD89F",
+                "bank_status": "settled",
+                "currency": "USD",
+                "decision_id": "1BD414EEED",
+                "direction": "inflow",
+                "discovered_at": "2027-01-13T15:52:00+00:00",
+                "effect": "reversal",
+                "effective_at": "2027-01-13T05:54:00+00:00",
+                "entries": [
+                  "J-00005"
+                ],
+                "evidence_ids": [
+                  "B06F2C73EE",
+                  "58AA075780"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 150000,
+                "installment_ids": [],
+                "invoice_id": "3EBB69EF65",
+                "net_cents": 150000,
+                "obligation_ids": [
+                  "5C0D7891FA",
+                  "A8D48BE190"
+                ],
+                "observed_at": "2027-01-13T15:52:00+00:00",
+                "original_bank_amount_cents": 150000,
+                "original_entry_ids": [
+                  "J-00001",
+                  "J-00002",
+                  "J-00005"
+                ],
+                "original_transaction_id": "47D47AD89F",
+                "paired_ledger_reads": [
+                  {
+                    "account_id": "912BCD530A",
+                    "actual_payer": "17BAD59D80",
+                    "at": "2027-01-13T15:52:00+00:00",
+                    "ledger_revision": 13,
+                    "obligations": {
+                      "5C0D7891FA": {
+                        "approved_coverage_cents": 90000,
+                        "bank_gate_met": true,
+                        "collectible_cents": 90000,
+                        "collection_status": "review_due_terms",
+                        "common_floor_gap_cents": 0,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "eligible",
+                        "gate_cents": 90000,
+                        "gross_applied_cents": 90000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 150000,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": true,
+                        "invoice_id": "3EBB69EF65",
+                        "invoice_version": 1,
+                        "legal_payer": "17BAD59D80",
+                        "matching_owner": null,
+                        "obligation_id": "5C0D7891FA",
+                        "open_cents": 90000,
+                        "order_gap_cents": 0,
+                        "order_id": "378BA1D927",
+                        "payer_id": "17BAD59D80",
+                        "pending_receipts": [],
+                        "revision": 2,
+                        "total_cents": 180000
+                      },
+                      "A8D48BE190": {
+                        "approved_coverage_cents": 60000,
+                        "bank_gate_met": true,
+                        "collectible_cents": 60000,
+                        "collection_status": "review_due_terms",
+                        "common_floor_gap_cents": 0,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "eligible",
+                        "gate_cents": 60000,
+                        "gross_applied_cents": 60000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 150000,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": true,
+                        "invoice_id": "3EBB69EF65",
+                        "invoice_version": 1,
+                        "legal_payer": "17BAD59D80",
+                        "matching_owner": null,
+                        "obligation_id": "A8D48BE190",
+                        "open_cents": 60000,
+                        "order_gap_cents": 0,
+                        "order_id": "F066DC3CDC",
+                        "payer_id": "17BAD59D80",
+                        "pending_receipts": [],
+                        "revision": 2,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "intake",
+                    "prior_evidence": [
+                      "B06F2C73EE"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "D7E332003E",
+                    "source_updates": {}
+                  },
+                  {
+                    "account_id": "912BCD530A",
+                    "actual_payer": "17BAD59D80",
+                    "at": "2027-01-13T15:52:00+00:00",
+                    "ledger_revision": 13,
+                    "obligations": {
+                      "5C0D7891FA": {
+                        "approved_coverage_cents": 90000,
+                        "bank_gate_met": true,
+                        "collectible_cents": 90000,
+                        "collection_status": "review_due_terms",
+                        "common_floor_gap_cents": 0,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "eligible",
+                        "gate_cents": 90000,
+                        "gross_applied_cents": 90000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 150000,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": true,
+                        "invoice_id": "3EBB69EF65",
+                        "invoice_version": 1,
+                        "legal_payer": "17BAD59D80",
+                        "matching_owner": null,
+                        "obligation_id": "5C0D7891FA",
+                        "open_cents": 90000,
+                        "order_gap_cents": 0,
+                        "order_id": "378BA1D927",
+                        "payer_id": "17BAD59D80",
+                        "pending_receipts": [],
+                        "revision": 2,
+                        "total_cents": 180000
+                      },
+                      "A8D48BE190": {
+                        "approved_coverage_cents": 60000,
+                        "bank_gate_met": true,
+                        "collectible_cents": 60000,
+                        "collection_status": "review_due_terms",
+                        "common_floor_gap_cents": 0,
+                        "contact": null,
+                        "credits_cents": 0,
+                        "due_at": null,
+                        "feed_gaps": [],
+                        "funding_status": "eligible",
+                        "gate_cents": 60000,
+                        "gross_applied_cents": 60000,
+                        "holds": [],
+                        "installment": null,
+                        "invoice_coverage_cents": 150000,
+                        "invoice_floor_cents": 150000,
+                        "invoice_floor_met": true,
+                        "invoice_id": "3EBB69EF65",
+                        "invoice_version": 1,
+                        "legal_payer": "17BAD59D80",
+                        "matching_owner": null,
+                        "obligation_id": "A8D48BE190",
+                        "open_cents": 60000,
+                        "order_gap_cents": 0,
+                        "order_id": "F066DC3CDC",
+                        "payer_id": "17BAD59D80",
+                        "pending_receipts": [],
+                        "revision": 2,
+                        "total_cents": 120000
+                      }
+                    },
+                    "phase": "immediate prewrite under database lock",
+                    "prior_evidence": [
+                      "B06F2C73EE"
+                    ],
+                    "reader": "Irene Castillo",
+                    "source": "bank",
+                    "source_reference": "D7E332003E",
+                    "source_updates": {}
+                  }
+                ],
+                "payer_id": "17BAD59D80",
+                "policies": [
+                  "FIN-002 v0.00",
+                  "FIN-004 v0.01"
+                ],
+                "receipt_id": "C626C23FE5",
+                "receipt_observations": [
+                  "087C3CA224"
+                ],
+                "reporting_period": "2027-01-13",
+                "signed_bank_effect_cents": -40000,
+                "source": "bank",
+                "source_event_amount_cents": 40000,
+                "source_event_evidence_id": "58AA075780",
+                "source_event_reference": "D7E332003E",
+                "source_version": "A548F9BC4F",
+                "transaction_id": "47D47AD89F",
+                "unapplied_cents": 0
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C3-19",
+          "surface": "downstream",
+          "event_id": "A548F9BC4F",
+          "criterion": "Samuel independently matches reversal journal and bank proof, then sends Helen the signed reconciliation or a timed exception.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "reconciliation/A548F9BC4F",
+              "recipient": "Helen",
+              "sender": "Samuel",
+              "task_type": "Independent reversal reconciliation",
+              "status": "open",
+              "payload": {
+                "account_id": "912BCD530A",
+                "as_of": "2027-01-13T15:52:00+00:00",
+                "at": "2027-01-13T15:52:00+00:00",
+                "checker": "Samuel",
+                "currency": "USD",
+                "ledger_entry_ids": [
+                  "J-00005"
+                ],
+                "next_owner": "Helen",
+                "next_update": "2027-01-13T16:52:00+00:00",
+                "original_reference": "47D47AD89F",
+                "posted_by": "Irene Castillo",
+                "receipt_id": "C626C23FE5",
+                "reversal_reference": "D7E332003E",
+                "signed_bank_effect_cents": -40000,
+                "source_ids": [
+                  "58AA075780",
+                  "B06F2C73EE"
+                ],
+                "status": "matched"
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C3-20",
+          "surface": "downstream",
+          "event_id": "A548F9BC4F",
+          "criterion": "Prior-period posting discovered later identifies a linked correction, original cutoff/version, effective and discovery times and supported signed change.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Miles/A548F9BC4F",
+              "recipient": "Miles",
+              "sender": "Helen",
+              "task_type": "Linked reporting correction or subsequent update",
+              "status": "open",
+              "payload": {
+                "account_id": "912BCD530A",
+                "affected_orders": [
+                  {
+                    "approved_coverage_cents": 50000,
+                    "bank_gate_met": true,
+                    "collectible_cents": 130000,
+                    "collection_status": "review_due_terms",
+                    "common_floor_gap_cents": 40000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 90000,
+                    "gross_applied_cents": 50000,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 110000,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "5C0D7891FA",
+                    "open_cents": 130000,
+                    "order_gap_cents": 40000,
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 3,
+                    "total_cents": 180000
+                  },
+                  {
+                    "approved_coverage_cents": 60000,
+                    "bank_gate_met": true,
+                    "collectible_cents": 60000,
+                    "collection_status": "review_due_terms",
+                    "common_floor_gap_cents": 40000,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [],
+                    "funding_status": "held",
+                    "gate_cents": 60000,
+                    "gross_applied_cents": 60000,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 110000,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "A8D48BE190",
+                    "open_cents": 60000,
+                    "order_gap_cents": 0,
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 3,
+                    "total_cents": 120000
+                  }
+                ],
+                "amount_cents": 40000,
+                "bank_reference": "47D47AD89F",
+                "bank_status": "settled",
+                "before_balances": {
+                  "USD": {
+                    "bank cash": 150000,
+                    "customer receivables": -150000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "before_obligations": {
+                  "5C0D7891FA": {
+                    "covered_cents": 90000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 90000,
+                    "revision": 2,
+                    "total_cents": 180000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 2,
+                    "total_cents": 120000
+                  }
+                },
+                "currency": "USD",
+                "current_balances": {
+                  "USD": {
+                    "bank cash": 110000,
+                    "customer receivables": -110000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "delivery": "Maya",
+                "direction": "inflow",
+                "discovered_at": "2027-01-13T15:52:00+00:00",
+                "effective_at": "2027-01-13T05:54:00+00:00",
+                "entries": [
+                  "J-00005"
+                ],
+                "event_at": "2027-01-13T15:52:00+00:00",
+                "event_id": "A548F9BC4F",
+                "event_type": "reversal",
+                "evidence_ids": [
+                  "B06F2C73EE",
+                  "58AA075780"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 150000,
+                "helen_receiving_status": "separate receiving acceptance pending",
+                "independent_reconciliation": {
+                  "account_id": "912BCD530A",
+                  "as_of": "2027-01-13T15:52:00+00:00",
+                  "at": "2027-01-13T15:52:00+00:00",
+                  "checker": "Samuel",
+                  "currency": "USD",
+                  "ledger_entry_ids": [
+                    "J-00005"
+                  ],
+                  "next_owner": "Helen",
+                  "next_update": "2027-01-13T16:52:00+00:00",
+                  "original_reference": "47D47AD89F",
+                  "posted_by": "Irene Castillo",
+                  "receipt_id": "C626C23FE5",
+                  "reversal_reference": "D7E332003E",
+                  "signed_bank_effect_cents": -40000,
+                  "source_ids": [
+                    "58AA075780",
+                    "B06F2C73EE"
+                  ],
+                  "status": "matched"
+                },
+                "invoice_id": "3EBB69EF65",
+                "linked_entry_ids": [
+                  "J-00005"
+                ],
+                "net_cents": 150000,
+                "next_owner": "Miles",
+                "next_update": "2027-01-13T16:52:00+00:00",
+                "obligation_id": "5C0D7891FA",
+                "observed_amount_cents": 40000,
+                "observed_at": "2027-01-13T15:52:00+00:00",
+                "original_balances": {
+                  "USD": {
+                    "bank cash": 150000,
+                    "customer receivables": -150000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "original_cutoff_at": "2027-01-13T06:00:00+00:00",
+                "original_report_issued_at": "2027-01-13T15:44:00+00:00",
+                "original_report_version": 2,
+                "original_source_reference": "47D47AD89F",
+                "payer_id": "17BAD59D80",
+                "posted_at": "2027-01-13T15:52:00+00:00",
+                "prior_report_hash": "29a7b7dc71223b5af9e94edb244d76ed11241699d9317de9a1f4f8673af9bf81",
+                "receipt_id": "C626C23FE5",
+                "reconciliation_status": "matched",
+                "report_id": "24AEAC5DC9",
+                "reported_obligations": {
+                  "396D9F61E2": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "396D9F61E2",
+                    "invoice_floor_cents": 60000,
+                    "invoice_id": "19CC038C4C",
+                    "kind": "customer_invoice",
+                    "order_id": "235E8D7F36",
+                    "payer_id": "120C55C339",
+                    "posted_cents": 60000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "4195ABFC3F": {
+                    "covered_cents": 80000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "4195ABFC3F",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "6E27FE8740",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 80000,
+                    "revision": 0,
+                    "total_cents": 180000
+                  },
+                  "5C0D7891FA": {
+                    "covered_cents": 90000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 90000,
+                    "revision": 2,
+                    "total_cents": 180000
+                  },
+                  "84E67E56F3": {
+                    "covered_cents": 70000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "84E67E56F3",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "0157791B4F",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 70000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 2,
+                    "total_cents": 120000
+                  }
+                },
+                "reporting_treatment": "linked correction of earlier report",
+                "review": "Owen",
+                "signed_bank_effect_cents": -40000,
+                "source": "bank",
+                "source_event_evidence_id": "58AA075780",
+                "source_event_reference": "D7E332003E",
+                "source_movement_ref": "D7E332003E",
+                "source_posted_at": "2027-01-13T05:54:00+00:00",
+                "status": "retained original; evaluate effective date",
+                "transaction_id": "47D47AD89F",
+                "unapplied_cents": 0,
+                "verification": "Daniel"
+              },
+              "history": []
+            }
+          ]
+        },
+        {
+          "id": "C3-21",
+          "surface": "downstream",
+          "event_id": "C1AC081045",
+          "criterion": "Genuinely later posting identifies a subsequent event and preserves the previously issued report.",
+          "passed": true,
+          "observed": [
+            {
+              "task_id": "Miles/C1AC081045",
+              "recipient": "Miles",
+              "sender": "Helen",
+              "task_type": "Linked reporting correction or subsequent update",
+              "status": "open",
+              "payload": {
+                "account_id": "912BCD530A",
+                "affected_orders": [
+                  {
+                    "approved_coverage_cents": 19647,
+                    "bank_gate_met": true,
+                    "collectible_cents": 160353,
+                    "collection_status": "hold",
+                    "common_floor_gap_cents": 70353,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [
+                      {
+                        "account_id": "912BCD530A",
+                        "at": "2027-01-13T16:16:00+00:00",
+                        "evidence_id": "308F932904",
+                        "id": "DC1853BAD9",
+                        "last_successful_update": "2027-01-13T15:52:00+00:00",
+                        "next_update": "2027-01-16T15:30:00Z",
+                        "owner": "Samuel",
+                        "source": "bank",
+                        "status": "stale",
+                        "type": "feed_status"
+                      }
+                    ],
+                    "funding_status": "held",
+                    "gate_cents": 90000,
+                    "gross_applied_cents": 19647,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 79647,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "5C0D7891FA",
+                    "open_cents": 160353,
+                    "order_gap_cents": 70353,
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 4,
+                    "total_cents": 180000
+                  },
+                  {
+                    "approved_coverage_cents": 60000,
+                    "bank_gate_met": true,
+                    "collectible_cents": 60000,
+                    "collection_status": "hold",
+                    "common_floor_gap_cents": 70353,
+                    "contact": null,
+                    "credits_cents": 0,
+                    "due_at": null,
+                    "feed_gaps": [
+                      {
+                        "account_id": "912BCD530A",
+                        "at": "2027-01-13T16:16:00+00:00",
+                        "evidence_id": "308F932904",
+                        "id": "DC1853BAD9",
+                        "last_successful_update": "2027-01-13T15:52:00+00:00",
+                        "next_update": "2027-01-16T15:30:00Z",
+                        "owner": "Samuel",
+                        "source": "bank",
+                        "status": "stale",
+                        "type": "feed_status"
+                      }
+                    ],
+                    "funding_status": "held",
+                    "gate_cents": 60000,
+                    "gross_applied_cents": 60000,
+                    "holds": [],
+                    "installment": null,
+                    "invoice_coverage_cents": 79647,
+                    "invoice_floor_cents": 150000,
+                    "invoice_floor_met": false,
+                    "invoice_id": "3EBB69EF65",
+                    "invoice_version": 1,
+                    "legal_payer": "17BAD59D80",
+                    "matching_owner": null,
+                    "obligation_id": "A8D48BE190",
+                    "open_cents": 60000,
+                    "order_gap_cents": 0,
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "pending_receipts": [],
+                    "revision": 4,
+                    "total_cents": 120000
+                  }
+                ],
+                "amount_cents": 30353,
+                "bank_reference": "47D47AD89F",
+                "bank_status": "settled",
+                "before_balances": {
+                  "USD": {
+                    "bank cash": 110000,
+                    "customer receivables": -110000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "before_obligations": {
+                  "5C0D7891FA": {
+                    "covered_cents": 50000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 50000,
+                    "revision": 3,
+                    "total_cents": 180000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 3,
+                    "total_cents": 120000
+                  }
+                },
+                "currency": "USD",
+                "current_balances": {
+                  "USD": {
+                    "bank cash": 79647,
+                    "customer receivables": -79647,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "delivery": "Maya",
+                "direction": "inflow",
+                "discovered_at": "2027-01-13T16:40:00+00:00",
+                "effective_at": "2027-01-13T16:40:00+00:00",
+                "entries": [
+                  "J-00006"
+                ],
+                "event_at": "2027-01-13T16:40:00+00:00",
+                "event_id": "C1AC081045",
+                "event_type": "reversal",
+                "evidence_ids": [
+                  "B06F2C73EE",
+                  "9134B6796F"
+                ],
+                "fee_cents": 0,
+                "gross_cents": 150000,
+                "helen_receiving_status": "separate receiving acceptance pending",
+                "independent_reconciliation": {
+                  "account_id": "912BCD530A",
+                  "as_of": "2027-01-13T16:40:00+00:00",
+                  "at": "2027-01-13T16:40:00+00:00",
+                  "checker": "Samuel",
+                  "currency": "USD",
+                  "ledger_entry_ids": [
+                    "J-00006"
+                  ],
+                  "next_owner": "Helen",
+                  "next_update": "2027-01-13T17:40:00+00:00",
+                  "original_reference": "47D47AD89F",
+                  "posted_by": "Irene Castillo",
+                  "receipt_id": "C626C23FE5",
+                  "reversal_reference": "9A3A9A9DEC",
+                  "signed_bank_effect_cents": -30353,
+                  "source_ids": [
+                    "9134B6796F",
+                    "B06F2C73EE"
+                  ],
+                  "status": "matched"
+                },
+                "invoice_id": "3EBB69EF65",
+                "linked_entry_ids": [
+                  "J-00006"
+                ],
+                "net_cents": 150000,
+                "next_owner": "Miles",
+                "next_update": "2027-01-13T17:40:00+00:00",
+                "obligation_id": "5C0D7891FA",
+                "observed_amount_cents": 30353,
+                "observed_at": "2027-01-13T16:40:00+00:00",
+                "original_balances": {
+                  "USD": {
+                    "bank cash": 150000,
+                    "customer receivables": -150000,
+                    "inbound payment clearing": 0,
+                    "unapplied customer receipts": 0
+                  }
+                },
+                "original_cutoff_at": "2027-01-13T06:00:00+00:00",
+                "original_report_issued_at": "2027-01-13T15:44:00+00:00",
+                "original_report_version": 2,
+                "original_source_reference": "47D47AD89F",
+                "payer_id": "17BAD59D80",
+                "posted_at": "2027-01-13T16:40:00+00:00",
+                "prior_report_hash": "29a7b7dc71223b5af9e94edb244d76ed11241699d9317de9a1f4f8673af9bf81",
+                "receipt_id": "C626C23FE5",
+                "reconciliation_status": "matched",
+                "report_id": "24AEAC5DC9",
+                "reported_obligations": {
+                  "396D9F61E2": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "396D9F61E2",
+                    "invoice_floor_cents": 60000,
+                    "invoice_id": "19CC038C4C",
+                    "kind": "customer_invoice",
+                    "order_id": "235E8D7F36",
+                    "payer_id": "120C55C339",
+                    "posted_cents": 60000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "4195ABFC3F": {
+                    "covered_cents": 80000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "4195ABFC3F",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "6E27FE8740",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 80000,
+                    "revision": 0,
+                    "total_cents": 180000
+                  },
+                  "5C0D7891FA": {
+                    "covered_cents": 90000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 90000,
+                    "id": "5C0D7891FA",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "378BA1D927",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 90000,
+                    "revision": 2,
+                    "total_cents": 180000
+                  },
+                  "84E67E56F3": {
+                    "covered_cents": 70000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "84E67E56F3",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "8114E7A975",
+                    "kind": "customer_invoice",
+                    "order_id": "0157791B4F",
+                    "payer_id": "A34FB71314",
+                    "posted_cents": 70000,
+                    "revision": 0,
+                    "total_cents": 120000
+                  },
+                  "A8D48BE190": {
+                    "covered_cents": 60000,
+                    "credits_cents": 0,
+                    "currency": "USD",
+                    "gate_cents": 60000,
+                    "id": "A8D48BE190",
+                    "invoice_floor_cents": 150000,
+                    "invoice_id": "3EBB69EF65",
+                    "kind": "customer_invoice",
+                    "order_id": "F066DC3CDC",
+                    "payer_id": "17BAD59D80",
+                    "posted_cents": 60000,
+                    "revision": 2,
+                    "total_cents": 120000
+                  }
+                },
+                "reporting_treatment": "subsequent event in own reporting period",
+                "review": "Owen",
+                "signed_bank_effect_cents": -30353,
+                "source": "bank",
+                "source_event_evidence_id": "9134B6796F",
+                "source_event_reference": "9A3A9A9DEC",
+                "source_movement_ref": "9A3A9A9DEC",
+                "source_posted_at": "2027-01-13T16:40:00+00:00",
+                "status": "retained original; evaluate effective date",
+                "transaction_id": "47D47AD89F",
+                "unapplied_cents": 0,
+                "verification": "Daniel"
+              },
+              "history": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

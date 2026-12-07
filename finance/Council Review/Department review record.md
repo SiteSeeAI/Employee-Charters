@@ -1,5 +1,7 @@
 # Finance department review tracker
 
+**7 December 2026 · Irene Castillo (F01), Ledger Specialist v0.01 · Founder Approved for Role Design.** The Founder approved role design contingent on all three corrections passing the fresh blind retest. That condition was met on 7 December 2026. The final blind retest passed 75/75 checks across all three cases, including 33 ledger checks and 42 recipient checks. Helen owns qualification. Named access, actual receiving acceptance and live activation remain open. [Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F01%20Castillo%20Irene%20Charter%20v0.001.docx) · [Council retest](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F01%20Castillo%20Irene%20Correction%20Retest%20v0.001.docx) · [Independent scores](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/Irene-Castillo/2026-12-07-retest/Score-sheet.md)
+
 On 6 December 2026 the Operating Founder approved Lydia Tran’s v0.01 Transaction Processor charter for role design after the independent software retest passed all six criteria. Owen T. Fischer owns qualification. Named payment-system access, live controls, receiving-supervisor acceptance and live activation remain open. [Scored simulation](../Simulations/lydia_f07/council-retest/README.md).
 
 [Employee charter register](Employee%20review%20register.md) · [Employee Markdown files](../MD%20Files) · [Superseded Finance records](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
