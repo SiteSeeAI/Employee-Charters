@@ -4,6 +4,7 @@ Use the suite folders for their runners, specimens, frozen keys, first returns, 
 
 | Suite | Evidence |
 |---|---|
+| [F02 · Samuel R. Turner](F02-Samuel/) | [Blind scorecard](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/F02-Samuel/F02_Samuel_R_Turner_Blind_Scorecard_v0.00.md), original and corrected source and receiver results, software and retained keys |
 | [Department deposit release](Department-verification.md) | [Department regression](verify_deposit.py) using Elise’s receiving model |
 | [F03 · Elise Warren](elise_f03/) | Billing, allocations and follow-up tests, original findings and 15-case retest |
 | [F04 · Anthony Mercer](anthony_f04_blind/) | Five blind cases, frozen submission, key and score |

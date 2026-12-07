@@ -4,6 +4,7 @@ Use the files below for the scenarios, owners and evidence required at each hand
 
 | Test plan | People involved | Filed simulation evidence |
 |---|---|---|
+| [F02 · Samuel R. Turner](F02_Samuel_R_Turner.md) | Helen, Samuel, Irene, Miles and the receiving departments | [Executed evidence](../Simulations/F02-Samuel/) |
 | [Department, Founder decisions and reporting](Department.md) | Daniel, Maya, Miles and both receiving departments | [Open evidence](../Simulations/Department-verification.md) |
 | [F03 · Elise Warren, billing and deposit coverage](F03-Elise-Warren.md) | Helen, Felix, Elise, Samuel, Mateo and the authorized sender | [Open evidence](../Simulations/elise_f03/) |
 | [F04 · Anthony Mercer, collections](F04-Anthony-Mercer.md) | Helen, Elise, Anthony and the authorized Sales communicator | [Open evidence](../Simulations/anthony_f04_blind/) |
