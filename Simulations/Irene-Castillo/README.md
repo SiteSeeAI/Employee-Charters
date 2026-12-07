@@ -1,5 +1,11 @@
 # Irene Castillo · Executed simulations and score sheets
 
+## 7 December 2026 · Corrected charter v0.01
+
+**7 December 2026 · Irene Castillo (F01), Ledger Specialist v0.01 · Founder Approved for Role Design.** The Founder approved role design contingent on all three corrections passing the fresh blind retest. That condition was met on 7 December 2026. The final blind retest passed 75/75 checks across all three cases, including 33 ledger checks and 42 recipient checks. Helen owns qualification. Named access, actual receiving acceptance and live activation remain open. [Word charter](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F01%20Castillo%20Irene%20Charter%20v0.001.docx) · [Council retest](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F01%20Castillo%20Irene%20Correction%20Retest%20v0.001.docx) · [Independent scores](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/Irene-Castillo/2026-12-07-retest/Score-sheet.md)
+
+The original December 6 scores below describe the earlier candidate. [December 7 reproducible package](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/Irene-Castillo/2026-12-07-retest/evidence.tar.xz).
+
 One point requires the specified result on its named ledger or receiving surface. A correct balance cannot compensate for a missing or misleading handoff. Each round used three separate SQLite databases. Repeated checks are reported by round and are not pooled.
 
 | Run | Cases 1, 2, 3 | Ledger | Downstream | Total |

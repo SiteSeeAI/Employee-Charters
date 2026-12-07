@@ -1,6 +1,8 @@
 # Irene Castillo · Recommended tests before live activation
 
-[Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7). Role design is pending Founder approval. The executed cases and scored artifacts are in [Simulations](../Simulations/Irene-Castillo/README.md).
+**7 December 2026 · v0.01 · Founder Approved for Role Design.** The final blind retest passed 75/75 checks across all three cases, including 33 ledger checks and 42 recipient checks. Verify the equivalent controls at the configured endpoints before activation. [Executed retest](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/Irene-Castillo/2026-12-07-retest/Score-sheet.md). Check that the configured system returns a conflicting payer on a later property match, retains the shared hold and applies a supported repair once.
+
+[Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7). The executed cases and scored artifacts are in [Simulations](../Simulations/Irene-Castillo/README.md).
 
 | Owner | Deferred check | Evidence that closes the check |
 | --- | --- | --- |
