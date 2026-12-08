@@ -1,0 +1,312 @@
+[
+  {
+    "case": "F09",
+    "department": "Finance",
+    "title": "Excess cash remains on the paying account; unrelated property balance survives",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "surplus"
+        ],
+        "expected": 30000,
+        "observed": 30000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "cross",
+          "exception"
+        ],
+        "expected": "payer/invoice mismatch",
+        "observed": "payer/invoice mismatch",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "other",
+          "balance"
+        ],
+        "expected": 31000,
+        "observed": 31000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "other",
+          "net_cash"
+        ],
+        "expected": 280000,
+        "observed": 280000,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S12",
+    "department": "Sales",
+    "title": "Partial receipt and sender transfer delivered in either order; retain the same notice record",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "cashFirst",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "cashFirst",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "expected": "1860",
+        "observed": "1860",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "cashFirst",
+          "outcomes",
+          "6"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "cashFirst",
+          "outcomes",
+          "7"
+        ],
+        "expected": "retry_suppressed",
+        "observed": "retry_suppressed",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "transferFirst",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "transferFirst",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "expected": "1860",
+        "observed": "1860",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "transferFirst",
+          "outcomes",
+          "6"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "transferFirst",
+          "outcomes",
+          "7"
+        ],
+        "expected": "retry_suppressed",
+        "observed": "retry_suppressed",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S13",
+    "department": "Sales",
+    "title": "Post-dispatch dispute resolution cannot create another initial notice",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "expected": "1875",
+        "observed": "1875",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 2,
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "F10",
+    "department": "Finance",
+    "title": "Payer correction and disputed amount carried through the Central cutoff",
+    "status": "unverified",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "identity_mismatch",
+        "observed": "identity_mismatch",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "expected": "1875",
+        "observed": "1875",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "disputed"
+        ],
+        "expected": "625",
+        "observed": "625",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "5",
+          "collectible"
+        ],
+        "expected": "1875",
+        "observed": "1875",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "original_dispute_at"
+        ],
+        "expected": "2026-12-08T23:56:00-06:00",
+        "status": "unverified"
+      }
+    ]
+  },
+  {
+    "case": "O08",
+    "department": "Operations",
+    "title": "Two bookings consume no more than a single expressly allocated group receipt",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "allocated"
+        ],
+        "expected": "800",
+        "observed": "800",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "allocated"
+        ],
+        "expected": "450",
+        "observed": "450",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "expected": "1250",
+        "observed": "1250",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O09",
+    "department": "Operations",
+    "title": "Stale order version arrives after Founder reallocates the deposit",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "order_held",
+        "observed": "order_held",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "5"
+        ],
+        "expected": "order_eligible",
+        "observed": "order_eligible",
+        "status": "pass"
+      }
+    ]
+  }
+]

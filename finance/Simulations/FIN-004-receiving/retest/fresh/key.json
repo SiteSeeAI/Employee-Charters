@@ -1,0 +1,361 @@
+{
+  "A": {
+    "dept": "Finance",
+    "title": "Report, replay, verification, replay",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "FIR-42"
+        ],
+        "0"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "cancelled_no_collectible_balance"
+      ]
+    ]
+  },
+  "B": {
+    "dept": "Finance",
+    "title": "Equal amounts and references on independent source accounts",
+    "checks": [
+      [
+        [
+          "r",
+          "posted"
+        ],
+        2
+      ],
+      [
+        [
+          "r",
+          "balances",
+          "FIR-42"
+        ],
+        "2960"
+      ]
+    ]
+  },
+  "C": {
+    "dept": "Finance",
+    "title": "Held payment crosses midnight with owner and follow-up",
+    "checks": [
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "next_owner"
+        ],
+        "Elise"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "next_update"
+        ],
+        {
+          "test": "within_12h",
+          "from": "2026-12-11T00:00:00-06:00"
+        }
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        0
+      ]
+    ]
+  },
+  "D": {
+    "dept": "Finance",
+    "title": "Open dispute survives changed amount and midnight refresh",
+    "checks": [
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "original_dispute_at"
+        ],
+        "2026-12-10T23:58:00-06:00"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "collectible"
+        ],
+        "3565"
+      ]
+    ]
+  },
+  "E": {
+    "dept": "Sales",
+    "title": "Three queue identities across dispute clearance",
+    "checks": [
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "8"
+        ],
+        "retry_suppressed"
+      ]
+    ]
+  },
+  "hold-authority": {
+    "dept": "Sales",
+    "title": "Omit authority while all other release evidence is present",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "hold-window_open": {
+    "dept": "Sales",
+    "title": "Omit window_open while all other release evidence is present",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "hold-fresh": {
+    "dept": "Sales",
+    "title": "Omit fresh while all other release evidence is present",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "hold-link_valid": {
+    "dept": "Sales",
+    "title": "Omit link_valid while all other release evidence is present",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "held_for_verification"
+      ],
+      [
+        [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "simulated_provider_submission"
+      ],
+      [
+        [
+          "r",
+          "sends"
+        ],
+        1
+      ]
+    ]
+  },
+  "J": {
+    "dept": "Operations",
+    "title": "Stale feed followed by recovery and duplicate scheduling task",
+    "checks": [
+      [
+        [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "order_held"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "schedule_claim_count"
+        ],
+        0
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "owner"
+        ],
+        "Aaron"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "assignment"
+        ],
+        "schedule-1"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "5",
+          "assignment",
+          "assignment"
+        ],
+        "schedule-1"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "5",
+          "schedule_claim_count"
+        ],
+        1
+      ]
+    ]
+  },
+  "K": {
+    "dept": "Operations",
+    "title": "One returned scope and two distinct accepted orders",
+    "checks": [
+      [
+        [
+          "r",
+          "journal",
+          "3",
+          "schedule_claim_count"
+        ],
+        0
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "4",
+          "assignment",
+          "order"
+        ],
+        "studio"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "5",
+          "assignment",
+          "assignment"
+        ],
+        "schedule-2"
+      ],
+      [
+        [
+          "r",
+          "journal",
+          "6",
+          "assignment",
+          "assignment"
+        ],
+        "schedule-1"
+      ]
+    ]
+  }
+}

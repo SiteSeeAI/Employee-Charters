@@ -1,0 +1,2 @@
+PASS 1. Feed gap held hotel 1. Independent hotel 2 continued. Later settlement blocked the stale claim.
+PASS 2. Payment posted after provider acceptance. Unknown result reconciled to one sent notice. Zero resends.

@@ -1,0 +1,629 @@
+{
+  "F09": {
+    "r": {
+      "cross": {
+        "exception": "payer/invoice mismatch"
+      },
+      "other": {
+        "balance": 31000,
+        "bank_conflicts": [],
+        "commitments": {
+          "Canal": [],
+          "East": [],
+          "Orchard": []
+        },
+        "credit": 0,
+        "fee": 0,
+        "funded": [],
+        "net_cash": 280000,
+        "postings": 1,
+        "reversals": 0,
+        "schedule": {
+          "Canal": "held",
+          "East": "held",
+          "Orchard": "held"
+        },
+        "version": 0
+      },
+      "surplus": 30000
+    }
+  },
+  "F10": {
+    "r": {
+      "balances": {
+        "INV-732": "2500"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T23:55:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-08T23:56:00-06:00",
+          "event": "dispute",
+          "invoice": "INV-732",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-08T23:57:00-06:00",
+          "event": "prepare",
+          "owner": "Elise",
+          "result": "identity_mismatch"
+        },
+        {
+          "at": "2026-12-08T23:58:00-06:00",
+          "collectible": "1875",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "625",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-09T08:00:00-06:00",
+          "collectible": "1875",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "625",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-09T08:01:00-06:00",
+          "collectible": "1875",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "625",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 2
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "dispute_recorded",
+        "identity_mismatch",
+        "first_check",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  },
+  "O08": {
+    "r": {
+      "balances": {
+        "INV-732": "1250"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "amount": "1250",
+          "at": "2026-12-08T09:01:00-06:00",
+          "event": "receipt",
+          "payer": "payer-72",
+          "ref": "B-29",
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "event": "allocate",
+          "ref": "B-29",
+          "result": "applied"
+        },
+        {
+          "allocated": "800",
+          "at": "2026-12-08T09:03:00-06:00",
+          "event": "release_order",
+          "order": "Orchard",
+          "result": "order_eligible"
+        },
+        {
+          "allocated": "450",
+          "at": "2026-12-08T09:04:00-06:00",
+          "event": "release_order",
+          "order": "Canal",
+          "result": "order_eligible"
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "received_applied",
+        "applied",
+        "order_eligible",
+        "order_eligible"
+      ],
+      "posted": 1,
+      "sends": 0
+    }
+  },
+  "O09": {
+    "r": {
+      "balances": {
+        "INV-732": "1250"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "amount": "1250",
+          "at": "2026-12-08T09:01:00-06:00",
+          "event": "receipt",
+          "payer": "payer-72",
+          "ref": "B-29",
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "event": "allocate",
+          "ref": "B-29",
+          "result": "applied"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "event": "allocate",
+          "ref": "B-29",
+          "result": "applied"
+        },
+        {
+          "allocated": "0",
+          "at": "2026-12-08T09:04:00-06:00",
+          "event": "release_order",
+          "order": "Orchard",
+          "result": "order_held"
+        },
+        {
+          "allocated": "450",
+          "at": "2026-12-08T09:05:00-06:00",
+          "event": "release_order",
+          "order": "Canal",
+          "result": "order_eligible"
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "received_applied",
+        "applied",
+        "applied",
+        "order_held",
+        "order_eligible"
+      ],
+      "posted": 1,
+      "sends": 0
+    }
+  },
+  "S12": {
+    "cashFirst": {
+      "balances": {
+        "INV-732": "1860"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "collectible": "2500",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "amount": "640",
+          "at": "2026-12-08T09:02:00-06:00",
+          "event": "receipt",
+          "payer": "payer-72",
+          "ref": "B-29",
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "held_for_verification",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:07:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [
+            "notice-816"
+          ],
+          "result": "retry_suppressed",
+          "version": 2
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "received_applied",
+        "first_check",
+        "held_for_verification",
+        "first_check",
+        "simulated_provider_submission",
+        "retry_suppressed"
+      ],
+      "posted": 1,
+      "sends": 1
+    },
+    "transferFirst": {
+      "balances": {
+        "INV-732": "1860"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "collectible": "2500",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "collectible": "2500",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "amount": "640",
+          "at": "2026-12-08T09:03:00-06:00",
+          "event": "receipt",
+          "payer": "payer-72",
+          "ref": "B-29",
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "stale_notice_recalculate",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:07:00-06:00",
+          "collectible": "1860",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "1860",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [
+            "notice-816"
+          ],
+          "result": "retry_suppressed",
+          "version": 2
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "first_check",
+        "received_applied",
+        "stale_notice_recalculate",
+        "first_check",
+        "simulated_provider_submission",
+        "retry_suppressed"
+      ],
+      "posted": 1,
+      "sends": 1
+    }
+  },
+  "S13": {
+    "r": {
+      "balances": {
+        "INV-732": "2500"
+      },
+      "journal": [
+        {
+          "at": "2026-12-08T09:00:00-06:00",
+          "event": "invoice",
+          "invoice": "INV-732",
+          "payer": "payer-72",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-08T09:01:00-06:00",
+          "event": "dispute",
+          "invoice": "INV-732",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-08T09:02:00-06:00",
+          "collectible": "1875",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "625",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:03:00-06:00",
+          "collectible": "1875",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "625",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "notice-816",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 2
+        },
+        {
+          "at": "2026-12-08T09:04:00-06:00",
+          "event": "dispute",
+          "invoice": "INV-732",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-08T09:05:00-06:00",
+          "collectible": "2500",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "INV-732",
+          "notice": "residual-new-initial",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [
+            "notice-816"
+          ],
+          "result": "first_check",
+          "version": 3
+        },
+        {
+          "at": "2026-12-08T09:06:00-06:00",
+          "collectible": "2500",
+          "customer_invoices": [
+            "INV-732"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "INV-732",
+          "next_owner": "Anthony",
+          "notice": "residual-new-initial",
+          "open": "2500",
+          "payer": "payer-72",
+          "pending_refs": [],
+          "prior_submissions": [
+            "notice-816"
+          ],
+          "result": "simulated_provider_submission",
+          "version": 3
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "dispute_recorded",
+        "first_check",
+        "simulated_provider_submission",
+        "dispute_recorded",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 2
+    }
+  }
+}

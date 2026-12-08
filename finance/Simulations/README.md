@@ -1,7 +1,19 @@
-# Finance deposit release verification
+# Finance simulations
 
-**Governing rule verified 5 December 2026.** Finance Department Charter v0.04 requires a verified deposit meeting the common invoice floor and the Founder’s exact allocation to each eligible work order. Payment alone cannot release a covered order. Mateo verifies scope and other Operations prerequisites separately.
+Use the suite folders for their runners, specimens, frozen keys, first returns, corrections and scoring evidence. Each suite’s instructions give the working directory and reproduction commands.
 
-The current department regression held both orders on the bank posting and after application to the invoice. A Harbor-only authorization made only Harbor eligible. Explicit allocations of $900 to Harbor and $600 to Cedar made both eligible. A distinct $400 reversal reduced the $1,500 group credit to $1,100 and held both. All 15 Elise design tests also passed.
+| Suite | Evidence |
+|---|---|
+| [F01 · Irene Castillo](Irene-Castillo/) | [Final blind retest and recipient checks](Irene-Castillo/2026-12-07-retest/Score-sheet.md) |
+| [F02 · Samuel R. Turner](F02-Samuel/) | [v0.01 blind scored retests](F02-Samuel/v0.01/Scorecard.md), Council probes and original v0.00 evidence |
+| [Department deposit release](Department-verification.md) | [Department regression](verify_deposit.py) using Elise’s receiving model |
+| [F03 · Elise Warren](elise_f03/) | Billing, allocations and follow-up tests, original findings and 15-case retest |
+| [F04 · Anthony Mercer](anthony_f04_blind/) | Five blind cases, frozen submission, key and score |
+| [F05 · Hannah Louise Bell](hannah_f05_blind/) | Three blind cases, rubric, frozen responses and scores |
+| [F07 · Lydia Tran](lydia_f07/) | First blind run, corrected fresh retest, receiver observations and [second Council simulation](lydia_f07/council-retest/README.md). |
+| [F06 · David Okafor](david_f06/) | Unmodified first results, corrected five-scenario run, 34 sequence assertions and 30 earlier regressions |
+| [FIN-004 · Collection reminder](FIN-004-reminder/) | Timing, suppressed dispatch, first result and grading |
+| [FIN-004 · Order release](FIN-004-release/) | Release checks and recorded results |
+| [FIN-004 · Cross-department receiving](FIN-004-receiving/) | [First return and scores](FIN-004-receiving/receiving/) and [corrected regression and fresh blind cases](FIN-004-receiving/retest/) |
 
-Run `python verify_deposit.py` in this directory. It exercises the current receiving model using synthetic bank and returned Founder decision records. The earlier Finance v0.01 model is kept in the archive solely to reproduce the superseded result.
+[Historical simulation evidence](Historical/) · [Recommended receiving tests](../Recommended%20Tests/) · [Standing Finance issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7)

@@ -1,0 +1,156 @@
+{
+  "groups_passed": 5,
+  "checks_passed": 34,
+  "observations": {
+    "receipt_allocation": {
+      "wrong first and replay": [
+        "hold",
+        "hold"
+      ],
+      "wrong amount and replay": [
+        "hold",
+        "hold"
+      ],
+      "no accepted allocation before a match": 0,
+      "correct job and replay": [
+        "accepted",
+        "existing"
+      ],
+      "combined transfer without explicit authority": "Combined allocation requires matching personal Founder authority",
+      "invalid, excess, valid, duplicate and second allocation": [
+        "hold",
+        "hold",
+        "accepted",
+        "existing",
+        "accepted"
+      ],
+      "combined confirmed count and sum (cents)": [
+        2,
+        240000
+      ]
+    },
+    "partial_refund": {
+      "available, outstanding reservation, released (cents)": [
+        [
+          0,
+          90000,
+          0
+        ],
+        [
+          0,
+          40000,
+          0
+        ],
+        [
+          30000,
+          0,
+          40000
+        ],
+        [
+          30000,
+          0,
+          40000
+        ]
+      ],
+      "posted deltas (cents)": [
+        0,
+        50000,
+        0,
+        0
+      ],
+      "qualified availability after $100 retention and $50 other claim": 15000,
+      "refund movement rows and sum": [
+        1,
+        50000
+      ]
+    },
+    "execution": {
+      "deferred": null,
+      "unverified signer": null,
+      "condition open": null,
+      "sent only to David": null,
+      "wrong assigner": null,
+      "stale disposition": null,
+      "David cannot execute": null,
+      "wrong job, same amount": null,
+      "blocked transfers reached processor": 0,
+      "two deliveries returned same original reference": true,
+      "processor submissions": 1
+    },
+    "order_coverage": {
+      "uncertainty: schedule and dispatch": {
+        "A": [
+          "held",
+          "held"
+        ],
+        "B": [
+          "held",
+          "held"
+        ],
+        "C": [
+          "funding gate clear",
+          "funding gate clear"
+        ]
+      },
+      "unmapped order owner and update": [
+        [
+          "B",
+          "Elise",
+          "15:15 Central"
+        ]
+      ],
+      "settlement: schedule and dispatch": {
+        "A": [
+          "held",
+          "held"
+        ],
+        "B": [
+          "held",
+          "held"
+        ],
+        "C": [
+          "funding gate clear",
+          "funding gate clear"
+        ]
+      },
+      "old no-effect event": "stale or replay",
+      "actual receipt states after stale event": {
+        "A": [
+          "held",
+          "held"
+        ],
+        "B": [
+          "held",
+          "held"
+        ],
+        "C": [
+          "funding gate clear",
+          "funding gate clear"
+        ]
+      },
+      "distinct recorded field receipts at settlement revision": 4,
+      "empty mapping requires named investigation": "verify dependent orders",
+      "empty mapping retained with update": [
+        "Elise",
+        "16:00 Central"
+      ]
+    },
+    "cumulative_advance": {
+      "new ledger movements (cents)": [
+        110000,
+        0,
+        10000
+      ],
+      "field readiness before full receipt": [
+        false,
+        false,
+        false
+      ],
+      "field readiness after full receipt": true,
+      "rows and total": [
+        2,
+        120000
+      ]
+    }
+  }
+}
