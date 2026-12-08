@@ -1,5 +1,7 @@
 # Samuel R. Turner · Final Finance dossier checkpoints
 
+**Role-design evidence · 7 December 2026.** The Founder accepted the Council recommendations. The current charter is v0.01, Pending Founder Approval. Use the [new scored results](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/F02-Samuel/v0.01/Scorecard.md) and [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F02_Samuel_R_Turner_Council_Retest_v0.001.docx) when testing the same controls on the configured systems. Daniel carries the items below to the final Finance dossier.
+
 7 December 2026 · F02 is the Reconciliation Specialist. Role design pending. Keep each item open until its owner attaches the dated result, exact configuration, artifact and receiving supervisor’s disposition. Daniel Park carries outstanding items into the final Finance dossier. [Standing Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
 
 | Open test | Responsible owner and evidence for closure |
