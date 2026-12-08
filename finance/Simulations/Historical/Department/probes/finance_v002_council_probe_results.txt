@@ -1,0 +1,4 @@
+P1 partial review: Maya requires complete ordered advice | notices: 0
+P2 report tick @09:02: (1, 'synthetic-receipt/2026-12-05/v1') | report channel attempts 0
+P3 first, contrary reply: recorded ; conflict requires Founder clarification
+P3 subsequent dispatch using earlier ready instruction: p1

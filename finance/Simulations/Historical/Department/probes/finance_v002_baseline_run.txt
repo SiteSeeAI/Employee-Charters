@@ -1,0 +1,23 @@
+test_01_wrong_invoice (__main__.TestFinance.test_01_wrong_invoice) ... ok
+test_02_explicit_group_allocation (__main__.TestFinance.test_02_explicit_group_allocation) ... ok
+test_03_posting_and_reversal_replay (__main__.TestFinance.test_03_posting_and_reversal_replay) ... ok
+test_04_ordered_advice_and_dissent (__main__.TestFinance.test_04_ordered_advice_and_dissent) ... ok
+test_05_founder_only_exact_authority (__main__.TestFinance.test_05_founder_only_exact_authority) ... ok
+test_06_return_chain_and_no_precedent_grant (__main__.TestFinance.test_06_return_chain_and_no_precedent_grant) ... ok
+test_07_uncertain_payment_and_changed_beneficiary (__main__.TestFinance.test_07_uncertain_payment_and_changed_beneficiary) ... ok
+test_08_one_advance_and_operating_receipt (__main__.TestFinance.test_08_one_advance_and_operating_receipt) ... ok
+test_09_concurrent_refund_reservations (__main__.TestFinance.test_09_concurrent_refund_reservations) ... ok
+test_10_partial_refund_and_return (__main__.TestFinance.test_10_partial_refund_and_return) ... ok
+test_11_every_calendar_day_and_quiet_day (__main__.TestFinance.test_11_every_calendar_day_and_quiet_day) ... ok
+test_12_incomplete_report_and_linked_correction (__main__.TestFinance.test_12_incomplete_report_and_linked_correction) ... ok
+test_13_nine_central_dst_and_holidays (__main__.TestFinance.test_13_nine_central_dst_and_holidays) ... ok
+test_14_nine_am_replay_and_late_truth (__main__.TestFinance.test_14_nine_am_replay_and_late_truth) ... ok
+test_15_immediate_sms_and_email_exact_copy (__main__.TestFinance.test_15_immediate_sms_and_email_exact_copy) ... ok
+test_16_independent_channel_failure_retry (__main__.TestFinance.test_16_independent_channel_failure_retry) ... ok
+test_17_uncertain_sms_across_restart (__main__.TestFinance.test_17_uncertain_sms_across_restart) ... ok
+test_18_founder_reply_once_and_stale_links (__main__.TestFinance.test_18_founder_reply_once_and_stale_links) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.047s
+
+OK

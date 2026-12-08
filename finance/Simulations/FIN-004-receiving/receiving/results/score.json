@@ -1,0 +1,1211 @@
+[
+  {
+    "case": "F01",
+    "department": "Finance",
+    "title": "Gross receipt, processor fee and settlement replay",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "observed",
+          "credit"
+        ],
+        "expected": 125000,
+        "observed": 125000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "observed",
+          "fee"
+        ],
+        "expected": 1375,
+        "observed": 1375,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "observed",
+          "net_cash"
+        ],
+        "expected": 123625,
+        "observed": 123625,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "observed",
+          "postings"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "observed",
+          "balance"
+        ],
+        "expected": 125000,
+        "observed": 125000,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F02",
+    "department": "Finance",
+    "title": "Same trading name, different legal payer",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "identity_mismatch",
+        "observed": "identity_mismatch",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "2",
+          "owner"
+        ],
+        "expected": "Elise",
+        "observed": "Elise",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F03",
+    "department": "Finance",
+    "title": "Verified unapplied receipt holds its candidate, another invoice proceeds",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "received_unapplied",
+        "observed": "received_unapplied",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "held_for_payment_review",
+        "observed": "held_for_payment_review",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "4",
+          "next_owner"
+        ],
+        "expected": "Elise",
+        "observed": "Elise",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F04",
+    "department": "Finance",
+    "title": "Customer report followed by bank verification on the same reference",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 1,
+        "observed": 0,
+        "status": "fail"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "expected": "0",
+        "observed": "2500",
+        "status": "fail"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "expected": "cancelled_no_collectible_balance",
+        "observed": "held_for_payment_review",
+        "status": "fail"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F05",
+    "department": "Finance",
+    "title": "Two source accounts use the same external reference",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 2,
+        "observed": 1,
+        "status": "fail"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "expected": "1250",
+        "observed": "1975",
+        "status": "fail"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "collectible"
+        ],
+        "expected": "1250",
+        "observed": "1975",
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "F06",
+    "department": "Finance",
+    "title": "Known payer, inherited approval for a different payer",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "mismatch",
+          "exception"
+        ],
+        "expected": "payer/invoice mismatch",
+        "observed": "payer/invoice mismatch",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "pending"
+        ],
+        "expected": 65000,
+        "observed": 65000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "after",
+          "credit"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F07",
+    "department": "Finance",
+    "title": "Hannah refreshes forecast cash through a reversal and replay",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "0"
+        ],
+        "expected": 84300,
+        "observed": 84300,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "1"
+        ],
+        "expected": 72300,
+        "observed": 72300,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "F08",
+    "department": "Finance",
+    "title": "Pending payment report carries a named owner and next update",
+    "status": "unverified",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "held_for_payment_review",
+        "observed": "held_for_payment_review",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "3",
+          "next_owner"
+        ],
+        "expected": "Elise",
+        "observed": "Elise",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          3,
+          "next_update"
+        ],
+        "expected": {
+          "test": "within_12h",
+          "from": "2026-12-08T09:03:00-06:00"
+        },
+        "status": "unverified"
+      }
+    ]
+  },
+  {
+    "case": "S01",
+    "department": "Sales",
+    "title": "Named sender releases a supported due amount once; replay suppressed",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "retry_suppressed",
+        "observed": "retry_suppressed",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S02",
+    "department": "Sales",
+    "title": "Sender, authority, contact window and link rejected independently",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "sender",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "sender",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "authority",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "authority",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "window",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "window",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "link",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "link",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "feed",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "feed",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S03",
+    "department": "Sales",
+    "title": "Queued notice changes after partial payment and disputed line",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "stale_notice_recalculate",
+        "observed": "stale_notice_recalculate",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "6",
+          "collectible"
+        ],
+        "expected": "1300",
+        "observed": "1300",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S04",
+    "department": "Sales",
+    "title": "Different queue IDs for one initial notice on one obligation",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 2,
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "S05",
+    "department": "Sales",
+    "title": "Provider accepts, response lost, then settlement and retry",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes"
+        ],
+        "expected": [
+          "uncertain",
+          "reconciled_existing_submission",
+          "sent"
+        ],
+        "observed": [
+          "uncertain",
+          "reconciled_existing_submission",
+          "sent"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "submissions"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "references",
+          "1"
+        ],
+        "expected": [
+          "N2",
+          "sent",
+          "provider-N2"
+        ],
+        "observed": [
+          "N2",
+          "sent",
+          "provider-N2"
+        ],
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S06",
+    "department": "Sales",
+    "title": "Attempt in flight with no recoverable provider evidence",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes"
+        ],
+        "expected": [
+          "await_provider_evidence",
+          "await_provider_evidence"
+        ],
+        "observed": [
+          "await_provider_evidence",
+          "await_provider_evidence"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "submissions"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S07",
+    "department": "Sales",
+    "title": "Wrong payer view, obsolete version and stale face amount followed by corrected link",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "sent0"
+        ],
+        "expected": false,
+        "observed": false,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sent1"
+        ],
+        "expected": false,
+        "observed": false,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sent2"
+        ],
+        "expected": false,
+        "observed": false,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sent3"
+        ],
+        "expected": true,
+        "observed": true,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sent"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S08",
+    "department": "Sales",
+    "title": "Delayed payment feed on one property, settlement before retry",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes"
+        ],
+        "expected": [
+          "hold_and_recheck",
+          "sent",
+          "hold_and_recheck"
+        ],
+        "observed": [
+          "hold_and_recheck",
+          "sent",
+          "hold_and_recheck"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "submissions"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S09",
+    "department": "Sales",
+    "title": "Full payment after preparation and before dispatch",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "cancelled_no_collectible_balance",
+        "observed": "cancelled_no_collectible_balance",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "retry_suppressed",
+        "observed": "retry_suppressed",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 0,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "S10",
+    "department": "Sales",
+    "title": "Missing release evidence for authority, feed, timing and payer view",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 0,
+        "observed": 1,
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "O01",
+    "department": "Operations",
+    "title": "Independent billing intake survives a returned property packet, then corrected receipt",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "first"
+        ],
+        "expected": [
+          "ready for decision",
+          "return copy to Felix"
+        ],
+        "observed": [
+          "ready for decision",
+          "return copy to Felix"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "corrected"
+        ],
+        "expected": [
+          "ready for decision",
+          "accepted"
+        ],
+        "observed": [
+          "ready for decision",
+          "accepted"
+        ],
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O02",
+    "department": "Operations",
+    "title": "Invoice floor met; none, one, then both exact work-order allocations",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "zero",
+          "funded"
+        ],
+        "expected": [],
+        "observed": [],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "oneReady",
+          "funded"
+        ],
+        "expected": [
+          "Orchard"
+        ],
+        "observed": [
+          "Orchard"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "both",
+          "funded"
+        ],
+        "expected": [
+          "Canal",
+          "Orchard"
+        ],
+        "observed": [
+          "Canal",
+          "Orchard"
+        ],
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O03",
+    "department": "Operations",
+    "title": "Exact allocation cannot release an unaccepted scope",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "receipt"
+        ],
+        "expected": "accepted",
+        "observed": "accepted",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "scope",
+          "schedule",
+          "Orchard"
+        ],
+        "expected": "held",
+        "observed": "held",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "scope",
+          "schedule",
+          "Canal"
+        ],
+        "expected": "eligible",
+        "observed": "eligible",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O04",
+    "department": "Operations",
+    "title": "Reversal after travel committed, stale funded receipt, replay and independent order",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "delayed"
+        ],
+        "expected": "superseded",
+        "observed": "superseded",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "replayState",
+          "credit"
+        ],
+        "expected": 105000,
+        "observed": 105000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "last",
+          "credit"
+        ],
+        "expected": 85000,
+        "observed": 85000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "last",
+          "reversals"
+        ],
+        "expected": 2,
+        "observed": 2,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "last",
+          "schedule"
+        ],
+        "expected": {
+          "Orchard": "held",
+          "Canal": "held",
+          "Independent": "eligible"
+        },
+        "observed": {
+          "Canal": "held",
+          "Independent": "eligible",
+          "Orchard": "held"
+        },
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "last",
+          "commitments",
+          "Orchard"
+        ],
+        "expected": [
+          "travel paid 31900 cents"
+        ],
+        "observed": [
+          "travel paid 31900 cents"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "dispatchA"
+        ],
+        "expected": "hold",
+        "observed": "hold",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O05",
+    "department": "Operations",
+    "title": "Conflicting reversal evidence blocks release",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "conflict",
+          "exception"
+        ],
+        "expected": "conflicting bank facts require Samuel",
+        "observed": "conflicting bank facts require Samuel",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "hold",
+          "reversals"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "hold",
+          "credit"
+        ],
+        "expected": 123000,
+        "observed": 123000,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "hold",
+          "bank_conflicts"
+        ],
+        "expected": [
+          "INV-732"
+        ],
+        "observed": [
+          "INV-732"
+        ],
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "hold",
+          "funded"
+        ],
+        "expected": [],
+        "observed": [],
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "O06",
+    "department": "Operations",
+    "title": "Explicit payment-feed gap at the order release check",
+    "status": "fail",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "order_held",
+        "observed": "order_eligible",
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "O07",
+    "department": "Operations",
+    "title": "Refreshed order eligibility must demonstrate only one scheduling claim",
+    "status": "unverified",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "3"
+        ],
+        "expected": "order_eligible",
+        "observed": "order_eligible",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          4,
+          "schedule_claim_count"
+        ],
+        "expected": 1,
+        "status": "unverified"
+      }
+    ]
+  },
+  {
+    "case": "S11",
+    "department": "Sales",
+    "title": "Scoped sender transfer during a queued collection request",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "2"
+        ],
+        "expected": "held_for_verification",
+        "observed": "held_for_verification",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "simulated_provider_submission",
+        "observed": "simulated_provider_submission",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "X01",
+    "department": "Shared",
+    "title": "One payment changes the queued notice and two work orders on the same invoice",
+    "status": "pass",
+    "checks": [
+      {
+        "path": [
+          "r",
+          "posted"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "balances",
+          "INV-732"
+        ],
+        "expected": "1250",
+        "observed": "1250",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "4"
+        ],
+        "expected": "order_eligible",
+        "observed": "order_eligible",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "5"
+        ],
+        "expected": "order_held",
+        "observed": "order_held",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "outcomes",
+          "6"
+        ],
+        "expected": "stale_notice_recalculate",
+        "observed": "stale_notice_recalculate",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "journal",
+          "8",
+          "collectible"
+        ],
+        "expected": "1250",
+        "observed": "1250",
+        "status": "pass"
+      },
+      {
+        "path": [
+          "r",
+          "sends"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "status": "pass"
+      }
+    ]
+  }
+]

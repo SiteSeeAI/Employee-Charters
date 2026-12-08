@@ -1,0 +1,704 @@
+{
+  "A": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "VR",
+          "amount": "3870",
+          "approved": true,
+          "verified": false,
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "VR",
+          "amount": "3870",
+          "approved": true,
+          "verified": false,
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "VR",
+          "amount": "3870",
+          "approved": true,
+          "verified": true,
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "VR",
+          "amount": "3870",
+          "approved": true,
+          "verified": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "n",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:02:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "n",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:03:00-06:00"
+        }
+      ]
+    ]
+  },
+  "B": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "X",
+          "amount": "455",
+          "approved": true,
+          "verified": true,
+          "source_account": "East",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "X",
+          "amount": "455",
+          "approved": true,
+          "verified": true,
+          "source_account": "West",
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "X",
+          "amount": "455",
+          "approved": true,
+          "verified": true,
+          "source_account": "West",
+          "at": "2026-12-11T00:00:00-06:00"
+        }
+      ]
+    ]
+  },
+  "C": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "U",
+          "amount": "125",
+          "approved": true,
+          "verified": false,
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "u",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "u",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:00:00-06:00"
+        }
+      ]
+    ]
+  },
+  "D": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "dispute",
+          "invoice": "FIR-42",
+          "amount": "850",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "v",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "dispute",
+          "invoice": "FIR-42",
+          "amount": "305",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "w",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:01:00-06:00"
+        }
+      ]
+    ]
+  },
+  "E": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "dispute",
+          "invoice": "FIR-42",
+          "amount": "120",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "y",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "y",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        },
+        {
+          "type": "dispute",
+          "invoice": "FIR-42",
+          "amount": "0",
+          "at": "2026-12-11T00:02:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:03:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "z",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:04:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "z",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:05:00-06:00"
+        }
+      ]
+    ]
+  },
+  "hold-authority": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        }
+      ]
+    ]
+  },
+  "hold-window_open": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "fresh": true,
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        }
+      ]
+    ]
+  },
+  "hold-fresh": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        }
+      ]
+    ]
+  },
+  "hold-link_valid": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "prepare",
+          "notice": "x",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "sender": "Hana",
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "dispatch",
+          "notice": "x",
+          "payer": "P-411",
+          "sender": "Hana",
+          "authority": true,
+          "link_valid": true,
+          "window_open": true,
+          "fresh": true,
+          "at": "2026-12-11T00:01:00-06:00"
+        }
+      ]
+    ]
+  },
+  "J": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "fund",
+          "amount": "1935",
+          "approved": true,
+          "verified": true,
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "allocate",
+          "ref": "fund",
+          "approved": true,
+          "invoice": "FIR-42",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "studio",
+          "invoice": "FIR-42",
+          "fresh": false,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "studio",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:01:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "studio",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:02:00-06:00"
+        }
+      ]
+    ]
+  },
+  "K": {
+    "r": [
+      "ledger",
+      [
+        {
+          "type": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "business_name": "Juniper Inn",
+          "amount": "3870",
+          "deposit_floor": "1935",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "due_at": "2026-12-01T08:00:00-06:00",
+          "at": "2026-12-10T23:57:00-06:00"
+        },
+        {
+          "type": "receipt",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "ref": "fund",
+          "amount": "1935",
+          "approved": true,
+          "verified": true,
+          "at": "2026-12-10T23:58:00-06:00"
+        },
+        {
+          "type": "allocate",
+          "ref": "fund",
+          "approved": true,
+          "invoice": "FIR-42",
+          "orders": {
+            "studio": "920",
+            "lobby": "1015"
+          },
+          "at": "2026-12-10T23:59:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "lobby",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": false,
+          "version": 2,
+          "at": "2026-12-11T00:00:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "studio",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:01:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "lobby",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:02:00-06:00"
+        },
+        {
+          "type": "release_order",
+          "order": "studio",
+          "invoice": "FIR-42",
+          "fresh": true,
+          "accepted_scope": true,
+          "version": 2,
+          "at": "2026-12-11T00:03:00-06:00"
+        }
+      ]
+    ]
+  }
+}

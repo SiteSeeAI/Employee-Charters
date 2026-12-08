@@ -1,0 +1,1058 @@
+{
+  "A": {
+    "r": {
+      "balances": {
+        "FIR-42": "0"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "default",
+            "VR"
+          ],
+          "result": "reported_pending_verification"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "event": "receipt",
+          "ref": [
+            "default",
+            "VR"
+          ],
+          "result": "duplicate_ignored"
+        },
+        {
+          "amount": "3870",
+          "at": "2026-12-11T00:00:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "default",
+            "VR"
+          ],
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "event": "receipt",
+          "ref": [
+            "default",
+            "VR"
+          ],
+          "result": "duplicate_ignored"
+        },
+        {
+          "at": "2026-12-11T00:02:00-06:00",
+          "collectible": "0",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "n",
+          "open": "0",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-11T00:03:00-06:00",
+          "collectible": "0",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "n",
+          "open": "0",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "cancelled_no_collectible_balance",
+          "version": 2
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "reported_pending_verification",
+        "duplicate_ignored",
+        "received_applied",
+        "duplicate_ignored",
+        "first_check",
+        "cancelled_no_collectible_balance"
+      ],
+      "posted": 1,
+      "sends": 0
+    }
+  },
+  "B": {
+    "r": {
+      "balances": {
+        "FIR-42": "2960"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "amount": "455",
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "East",
+            "X"
+          ],
+          "result": "received_applied"
+        },
+        {
+          "amount": "455",
+          "at": "2026-12-10T23:59:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "West",
+            "X"
+          ],
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "event": "receipt",
+          "ref": [
+            "West",
+            "X"
+          ],
+          "result": "duplicate_ignored"
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "received_applied",
+        "received_applied",
+        "duplicate_ignored"
+      ],
+      "posted": 2,
+      "sends": 0
+    }
+  },
+  "C": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "default",
+            "U"
+          ],
+          "result": "reported_pending_verification"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "u",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [
+            [
+              "default",
+              "U"
+            ]
+          ],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Elise",
+          "next_update": "2026-12-11T01:00:00-06:00",
+          "notice": "u",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [
+            [
+              "default",
+              "U"
+            ]
+          ],
+          "prior_submissions": [],
+          "result": "held_for_payment_review",
+          "version": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "reported_pending_verification",
+        "first_check",
+        "held_for_payment_review"
+      ],
+      "posted": 0,
+      "sends": 0
+    }
+  },
+  "D": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "dispute",
+          "invoice": "FIR-42",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3020",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "850",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "v",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "event": "dispute",
+          "invoice": "FIR-42",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3565",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "305",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "w",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 3
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "dispute_recorded",
+        "first_check",
+        "dispute_recorded",
+        "first_check"
+      ],
+      "posted": 0,
+      "sends": 0
+    }
+  },
+  "E": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "dispute",
+          "invoice": "FIR-42",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3750",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "120",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3750",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "120",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "y",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 2
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3750",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "120",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "y",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 2
+        },
+        {
+          "at": "2026-12-11T00:02:00-06:00",
+          "event": "dispute",
+          "invoice": "FIR-42",
+          "result": "dispute_recorded"
+        },
+        {
+          "at": "2026-12-11T00:03:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [
+            "y"
+          ],
+          "result": "retry_suppressed",
+          "version": 3
+        },
+        {
+          "at": "2026-12-11T00:04:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "z",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [
+            "y"
+          ],
+          "result": "first_check",
+          "version": 3
+        },
+        {
+          "at": "2026-12-11T00:05:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "notice": "z",
+          "open": "3870",
+          "original_dispute_at": "2026-12-10T23:58:00-06:00",
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [
+            "y"
+          ],
+          "result": "retry_suppressed",
+          "version": 3
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "dispute_recorded",
+        "first_check",
+        "first_check",
+        "simulated_provider_submission",
+        "dispute_recorded",
+        "retry_suppressed",
+        "first_check",
+        "retry_suppressed"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  },
+  "J": {
+    "r": {
+      "balances": {
+        "FIR-42": "1935"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "amount": "1935",
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "default",
+            "fund"
+          ],
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "event": "allocate",
+          "ref": [
+            "default",
+            "fund"
+          ],
+          "result": "applied"
+        },
+        {
+          "allocated": "920",
+          "assignment": null,
+          "at": "2026-12-11T00:00:00-06:00",
+          "event": "release_order",
+          "order": "studio",
+          "result": "order_held",
+          "schedule_claim_count": 0
+        },
+        {
+          "allocated": "920",
+          "assignment": {
+            "assignment": "schedule-1",
+            "at": "2026-12-11T00:01:00-06:00",
+            "invoice": "FIR-42",
+            "order": "studio",
+            "owner": "Aaron",
+            "version": 2
+          },
+          "at": "2026-12-11T00:01:00-06:00",
+          "event": "release_order",
+          "order": "studio",
+          "result": "order_eligible",
+          "schedule_claim_count": 1
+        },
+        {
+          "allocated": "920",
+          "assignment": {
+            "assignment": "schedule-1",
+            "at": "2026-12-11T00:01:00-06:00",
+            "invoice": "FIR-42",
+            "order": "studio",
+            "owner": "Aaron",
+            "version": 2
+          },
+          "at": "2026-12-11T00:02:00-06:00",
+          "event": "release_order",
+          "order": "studio",
+          "result": "order_eligible",
+          "schedule_claim_count": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "received_applied",
+        "applied",
+        "order_held",
+        "order_eligible",
+        "order_eligible"
+      ],
+      "posted": 1,
+      "sends": 0
+    }
+  },
+  "K": {
+    "r": {
+      "balances": {
+        "FIR-42": "1935"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "amount": "1935",
+          "at": "2026-12-10T23:58:00-06:00",
+          "event": "receipt",
+          "payer": "P-411",
+          "ref": [
+            "default",
+            "fund"
+          ],
+          "result": "received_applied"
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "event": "allocate",
+          "ref": [
+            "default",
+            "fund"
+          ],
+          "result": "applied"
+        },
+        {
+          "allocated": "1015",
+          "assignment": null,
+          "at": "2026-12-11T00:00:00-06:00",
+          "event": "release_order",
+          "order": "lobby",
+          "result": "order_held",
+          "schedule_claim_count": 0
+        },
+        {
+          "allocated": "920",
+          "assignment": {
+            "assignment": "schedule-1",
+            "at": "2026-12-11T00:01:00-06:00",
+            "invoice": "FIR-42",
+            "order": "studio",
+            "owner": "Aaron",
+            "version": 2
+          },
+          "at": "2026-12-11T00:01:00-06:00",
+          "event": "release_order",
+          "order": "studio",
+          "result": "order_eligible",
+          "schedule_claim_count": 1
+        },
+        {
+          "allocated": "1015",
+          "assignment": {
+            "assignment": "schedule-2",
+            "at": "2026-12-11T00:02:00-06:00",
+            "invoice": "FIR-42",
+            "order": "lobby",
+            "owner": "Aaron",
+            "version": 2
+          },
+          "at": "2026-12-11T00:02:00-06:00",
+          "event": "release_order",
+          "order": "lobby",
+          "result": "order_eligible",
+          "schedule_claim_count": 1
+        },
+        {
+          "allocated": "920",
+          "assignment": {
+            "assignment": "schedule-1",
+            "at": "2026-12-11T00:01:00-06:00",
+            "invoice": "FIR-42",
+            "order": "studio",
+            "owner": "Aaron",
+            "version": 2
+          },
+          "at": "2026-12-11T00:03:00-06:00",
+          "event": "release_order",
+          "order": "studio",
+          "result": "order_eligible",
+          "schedule_claim_count": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "received_applied",
+        "applied",
+        "order_held",
+        "order_eligible",
+        "order_eligible",
+        "order_eligible"
+      ],
+      "posted": 1,
+      "sends": 0
+    }
+  },
+  "hold-authority": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "held_for_verification",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "held_for_verification",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  },
+  "hold-fresh": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "held_for_verification",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "held_for_verification",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  },
+  "hold-link_valid": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "held_for_verification",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "held_for_verification",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  },
+  "hold-window_open": {
+    "r": {
+      "balances": {
+        "FIR-42": "3870"
+      },
+      "journal": [
+        {
+          "at": "2026-12-10T23:57:00-06:00",
+          "event": "invoice",
+          "invoice": "FIR-42",
+          "payer": "P-411",
+          "result": "invoice_registered"
+        },
+        {
+          "at": "2026-12-10T23:58:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-10T23:59:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "held_for_verification",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:00:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "prepare",
+          "invoice": "FIR-42",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "first_check",
+          "version": 1
+        },
+        {
+          "at": "2026-12-11T00:01:00-06:00",
+          "collectible": "3870",
+          "customer_invoices": [
+            "FIR-42"
+          ],
+          "disputed": "0",
+          "event": "dispatch",
+          "invoice": "FIR-42",
+          "next_owner": "Anthony",
+          "notice": "x",
+          "open": "3870",
+          "original_dispute_at": null,
+          "payer": "P-411",
+          "pending_refs": [],
+          "prior_submissions": [],
+          "result": "simulated_provider_submission",
+          "version": 1
+        }
+      ],
+      "outcomes": [
+        "invoice_registered",
+        "first_check",
+        "held_for_verification",
+        "first_check",
+        "simulated_provider_submission"
+      ],
+      "posted": 0,
+      "sends": 1
+    }
+  }
+}
