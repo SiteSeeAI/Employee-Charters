@@ -1,4 +1,7 @@
 # Miles Atkinson · Final Finance dossier checkpoints
+
+The Operating Founder adopted the January measurement terms on 9 December. Miles uses earned revenue, verifies the evidenced sales start and rebuilds the full comparison after the exclusive January 31 midnight Central cutoff. The actual source and receiving tests remain open. [Dated Founder decision](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/Founder_Decision_2026-12-09_January_Revenue_Objective.md).
+
 Founder Approved for Role Design on 9 December 2026. Focused software retest passed all five cases and 26 checks. Owen owns role readiness. All dates, accounts, customers and channel deliveries in the scored exercise are synthetic.
 
 | Deferred receiving test | Owner | Required closure evidence |
