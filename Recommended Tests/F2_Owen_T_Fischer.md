@@ -13,3 +13,16 @@
 | Daniel and Governance | Independently qualify Owen and an assigned backup, then verify named least-privilege read/assignment access, segregation and recovery. | Dated supervisor assessment, access owner and actual grants. Record Founder role-design decision, qualification, access, receiving acceptance and activation separately. Keep all unresolved items open in the final dossier. |
 
 The synthetic scoring evidence covers the model and sample recipient queues. No live bank, processor, hotel, provider, Founder mailbox, mobile endpoint or employee was exercised. The existing Finance issue also carries Hannah, David, Lydia and Miles’s individual open conditions.
+
+## Additions accepted by the Founder on 9 December 2026
+
+These four checks remain open through the final Finance dossier. Daniel records the source version, expected result, actual recipient copy and dated supervisor disposition for each.
+
+| Owner | Test | Evidence to close |
+|---|---|---|
+| Owen and Mateo, independently verified by Elena | Supply a settled final installment on the correct shoot. Then supply a short advance and an advance in the wrong currency. | Mateo holds fieldwork in each case. Only the full, verified, correctly allocated advance in the required currency can clear that assignment’s payment condition. Retain the held and accepted work-order copies. |
+| Owen and Daniel with the responsible policy owner | Remove or supersede an applicable letter in a test copy of the policy index. Exercise a photographer payout and a signed-contract withdrawal. | The preparer identifies the missing or obsolete authority. The decision owner independently rechecks the effective policy. The affected action stays held and its owner and next update reach the recipient. Preserve the applicable photographer or withdrawal letter alongside the Finance controls. |
+| Anika and Audrey with Hannah and Owen, accepted by Simone | Change an internal annex from one visit to two while the buyer’s authorized scope remains one visit. | Anika traces and corrects the internal edit. Audrey verifies the corrected one-visit attachment. Preserve the blocked two-visit send and the single correct buyer delivery. No financial decision rests on the typo alone. |
+| Samuel, Miles, Owen and Maya for reporting. The named Sales communicator and Simone for hotel correspondence. | Keep the statement missing at the promised 09:15 update. Keep hotel bank credit unconfirmed at the promised 11:26 update. | At each promised time inspect the actual delivered message, recipient, verified status, named owner and next update. Link the later statement correction or verified hotel receipt. Verify no repeat refund. |
+
+The v0.01 focused software exercise covers the original-attempt reservation sequence. Daniel, Helen, Owen and Technology still owe configured-system evidence for independent bank access, delayed and replayed notifications, concurrency and restart recovery. Preserve the original deadline and the unpaid residual until disposition.
