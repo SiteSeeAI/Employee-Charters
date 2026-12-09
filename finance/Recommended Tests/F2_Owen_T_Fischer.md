@@ -1,5 +1,5 @@
 # Owen T. Fischer · Final Finance dossier checkpoints
-9 December 2026. Role design pending Founder approval. Daniel Park owns this record through the final Finance dossier. All items below remain open. Record a due time and named next-update owner when scheduling each test. Reconcile against [Finance issue 7](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
+9 December 2026. v0.01 · Founder Approved for Role Design. Live activation remains on hold. Daniel Park owns this record through the final Finance dossier. All items below remain open. Record a due time and named next-update owner when scheduling each test. Reconcile against [Finance issue 7](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
 
 | Owner | Test at the configured receiving endpoint | Evidence required for closure |
 |---|---|---|
