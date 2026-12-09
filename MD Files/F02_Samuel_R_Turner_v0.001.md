@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Samuel R. Turner
 F02 · Reconciliation Specialist · v0.01  
-Finance Department Charter v0.05 · Pending Founder Approval · 7 December 2026
+Finance Department Charter v0.05 · Founder Approved for Role Design · 9 December 2026
 ![Samuel R. Turner, Finance portrait](../Flow%20Charts/F02-Samuel/Samuel.jpg)
 
 ### 1  Position record
@@ -15,7 +15,7 @@ Helen needs to know which balances she can accept. Miles Atkinson needs to know 
 
 ### 3  Accountability and qualifications
 
-I read the ledger, bank and processor independently and write my findings in the reconciliation workspace. Irene records authorized entries. Lydia executes separately assigned payments. Helen decides whether to accept my reconciliation or assign a difference. This draft requests role design only. Qualification, named access, receiving acceptance and activation each require separate evidence.
+I read the ledger, bank and processor independently and write my findings in the reconciliation workspace. Irene records authorized entries. Lydia executes separately assigned payments. Helen decides whether to accept my reconciliation or assign a difference. The Operating Founder approved this role design on 9 December 2026. Qualification, named access, receiving acceptance and activation each require separate evidence.
 
 > Structure v2.4, “Finance reporting register.” Employee Manual v1.9, Samuel R. Turner, “Position purpose” through “Access performance and escalation.” Finance v0.05, “What each Finance team delivers.” Portfolio Master Template v0.03 §§1–3.
 
@@ -164,7 +164,7 @@ Helen observes unseen records, including equal-value transactions, incomplete so
 
 ### 11  Edition and decision record
 
-Initial v0.00 and revision v0.01, 7 December 2026. The Founder accepted the Council’s allocation wording and two retest recommendations. This role design remains Pending Founder Approval. Irene v0.01 was approved 7 December after the three-part blind retest. Lydia v0.01 was approved 6 December. Their Finance Word filenames express v0.01 as v0.001. No approval date or delegation is assigned to Samuel. Daniel carries open tests to the final Finance dossier. Renee publishes the approved version, Grace closes implementation on receiving evidence, and Arthur links closure to the decision.
+Initial v0.00 and revision v0.01, 7 December 2026. The Founder accepted the Council’s allocation wording and two retest recommendations. On 9 December 2026 the Operating Founder approved v0.01 for role design following the Council’s final recommendation and blind results of 51/51 and 24/24. Irene v0.01 was approved 7 December after the three-part blind retest. Lydia v0.01 was approved 6 December. Their Finance Word filenames express v0.01 as v0.001. Helen owns qualification. Named access, receiving acceptance and live activation remain open. Daniel carries open tests to the final Finance dossier. Renee publishes the approved version, Grace closes implementation on receiving evidence, and Arthur links closure to the decision.
 
 ### 12  Wake, wait and resume
 
