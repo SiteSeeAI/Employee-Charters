@@ -13,3 +13,11 @@
 | Daniel, Simone, Elena, Renee, Grace and Arthur | Reconcile four specialist editions, Sales/Operations receiving language, open policy proposals and Helen’s role entry with the final dossier. | Exact-version receiving acceptance from the proper supervisors; archived editions; approved publication, implementation closure and linked decision. Qualification, access, receiving and operational activation each require their own evidence. |
  
 [Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7) · [Mateo receiving checkpoint #38](https://github.com/SiteSeeAI/Employee-Charters/issues/38).
+
+## Supplemental Council review · 9 December 2026 · Open before role-design approval
+
+Daniel owns the focused retest. Preserve the original 15/15 scores per run and the separate 1/6 adverse-authority diagnostic. Use fresh inputs and a withheld scoring key. Record the current-version source, the original receipt, downstream dispositions and actual stored outcomes.
+
+- Helen and Irene verify that a decline, deferral, superseded Founder decision, wrong executor or superseded assignment leaves one source-linked cash receipt unapplied and causes zero application postings, deposit confirmations and bookings. Test an affirmative current control, separately accepted assignment and independent recheck. Show distinct decline, defer, stale decision and pending assignment branches in the overall and deposit diagrams. Apply the same binding check to discretionary ledger corrections.
+- Helen, Elise, Anthony and Mateo verify the initial hold at the restricted collections and order endpoints before the 09:00 report, with a queued notice, a queued booking and an unaffected control. Elena and Daniel witness the corresponding receiving evidence. If a receiver returns the correction, Helen and Miles see the exact affected task, owner, next update and consequence. Track corrected accounting and operational closure separately through the final receipt.
+- Miles, Owen, Daniel and Maya verify that the pending decision in the delivered 09:00 report opens the exact current secure brief for the Founder. Keep the urgent SMS and email evidence on its separate case.
