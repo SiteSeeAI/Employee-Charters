@@ -5,7 +5,7 @@
 | Role | Current charter | Editable Word | Decision |
 |---|---|---|---|
 | F01 · Irene Castillo | [v0.01](../MD%20Files/F01%20Castillo%20Irene%20Charter%20v0.001.md) | [Word](../Employee%20Charters/F01_Irene_Castillo.docx) | Founder Approved for Role Design · 7 December 2026. [Retest](../Simulations/Irene-Castillo/2026-12-07-retest/Score-sheet.md). Live activation held. |
-| F02 · Samuel R. Turner | [v0.01](../MD%20Files/F02_Samuel_R_Turner_v0.001.md) | [Word](../Employee%20Charters/F02_Samuel_R_Turner.docx) | Pending Founder Approval for role design. Helen Marshall owns qualification. [Council reassessment](F02_Samuel_R_Turner_Council_Retest_v0.001.docx) and [independent retests](../Simulations/F02-Samuel/v0.01/Scorecard.md). Live activation held. |
+| F02 · Samuel R. Turner | [v0.01](../MD%20Files/F02_Samuel_R_Turner_v0.001.md) | [Word](../Employee%20Charters/F02_Samuel_R_Turner.docx) | Founder Approved for Role Design · 9 December 2026. Helen Marshall owns qualification. [Council reassessment](F02_Samuel_R_Turner_Council_Retest_v0.001.docx) and [independent retests](../Simulations/F02-Samuel/v0.01/Scorecard.md). Live activation held. |
 | F03 · Elise Warren | [v0.02](../MD%20Files/F03_Elise_Warren_v0.02.md) | [Word](../Employee%20Charters/F03_Elise_Warren.docx) | Founder Approved for Role Design, 6 December 2026. |
 | F04 · Anthony Mercer | [v0.02](../MD%20Files/F04_Anthony_Mercer_v0.02.md) | [Word](../Employee%20Charters/F04_Anthony_Mercer.docx) | Founder Approved for Role Design, 6 December 2026. |
 | F05 · Hannah Louise Bell | [v0.03](../MD%20Files/F05_Hannah_Louise_Bell_v0.03.md) | [Word](../Employee%20Charters/F05_Hannah_Louise_Bell.docx) | Founder Approved for Role Design, 6 December 2026. |
