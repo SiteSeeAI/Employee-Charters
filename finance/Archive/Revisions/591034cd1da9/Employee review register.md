@@ -1,0 +1,21 @@
+# Finance employee charter register
+
+**6 December 2026 · Founder approved FIN-004 v0.01 and all four Council safeguards.** [Approved policy](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx) · [Current charters, shared handoffs and evidence](../MD%20Files/FIN-004-ledger-controls.md). Live receiving acceptance, access and activation remain open.
+
+| Role | Current charter | Editable Word | Decision |
+|---|---|---|---|
+| F01 · Irene Castillo | [v0.01](../MD%20Files/F01%20Castillo%20Irene%20Charter%20v0.001.md) | [Word](../Employee%20Charters/F01_Irene_Castillo.docx) | Founder Approved for Role Design · 7 December 2026. [Retest](../Simulations/Irene-Castillo/2026-12-07-retest/Score-sheet.md). Live activation held. |
+| F02 · Samuel R. Turner | [v0.01](../MD%20Files/F02_Samuel_R_Turner_v0.001.md) | [Word](../Employee%20Charters/F02_Samuel_R_Turner.docx) | Founder Approved for Role Design · 9 December 2026. Helen Marshall owns qualification. [Council reassessment](F02_Samuel_R_Turner_Council_Retest_v0.001.docx) and [independent retests](../Simulations/F02-Samuel/v0.01/Scorecard.md). Live activation held. |
+| F03 · Elise Warren | [v0.02](../MD%20Files/F03_Elise_Warren_v0.02.md) | [Word](../Employee%20Charters/F03_Elise_Warren.docx) | Founder Approved for Role Design, 6 December 2026. |
+| F04 · Anthony Mercer | [v0.02](../MD%20Files/F04_Anthony_Mercer_v0.02.md) | [Word](../Employee%20Charters/F04_Anthony_Mercer.docx) | Founder Approved for Role Design, 6 December 2026. |
+| F05 · Hannah Louise Bell | [v0.03](../MD%20Files/F05_Hannah_Louise_Bell_v0.03.md) | [Word](../Employee%20Charters/F05_Hannah_Louise_Bell.docx) | Founder Approved for Role Design, 6 December 2026. |
+| F06 · David Okafor | [v0.02](../MD%20Files/F06_David_Okafor_v0.02.md) | [Word](../Employee%20Charters/F06_David_Okafor.docx) | Founder Approved for Role Design, 6 December 2026. [Council disposition](F06%20Okafor%20David%20Council%20Review%20v0.002.docx). Activation held. |
+| F07 · Lydia Tran | [v0.01](../MD%20Files/F07%20Tran%20Lydia%20Charter%20v0.001.md) | [Word](../Employee%20Charters/F07_Lydia_Tran.docx) | Founder Approved for Role Design, 6 December 2026. Qualification, named access and live activation remain open. |
+| F08 · Miles Atkinson | — | — | Drafting prompt issued. No standalone charter located as of 8 December 2026. |
+| F1 · Helen Marshall | — | — | No standalone charter located as of 8 December 2026. |
+| F2 · Owen T. Fischer | — | — | No standalone charter located as of 8 December 2026. |
+| CFO · Daniel Park | — | — | No standalone charter located as of 8 December 2026. |
+
+The [Finance Department Charter v0.05](../Department%20Charter/SiteSee_Finance_Department_Charter_v0.05.docx) identifies eleven roles. Seven have standalone Word charters. Daniel carries open qualification, access, receiving and activation checkpoints into the [final dossier review](Department%20review%20record.md#final-finance-dossier-checkpoints).
+
+[Earlier editions](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
