@@ -1,5 +1,5 @@
 # Miles Atkinson · Final Finance dossier checkpoints
-Pending Founder Approval for role design. Owen owns role readiness. All dates, accounts, customers and channel deliveries in the scored exercise are synthetic.
+Founder Approved for Role Design on 9 December 2026. Focused software retest passed all five cases and 26 checks. Owen owns role readiness. All dates, accounts, customers and channel deliveries in the scored exercise are synthetic.
 
 | Deferred receiving test | Owner | Required closure evidence |
 |---|---|---|

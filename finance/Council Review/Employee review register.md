@@ -11,7 +11,7 @@
 | F05 · Hannah Louise Bell | [v0.03](../MD%20Files/F05_Hannah_Louise_Bell_v0.03.md) | [Word](../Employee%20Charters/F05_Hannah_Louise_Bell.docx) | Founder Approved for Role Design, 6 December 2026. |
 | F06 · David Okafor | [v0.02](../MD%20Files/F06_David_Okafor_v0.02.md) | [Word](../Employee%20Charters/F06_David_Okafor.docx) | Founder Approved for Role Design, 6 December 2026. [Council disposition](F06%20Okafor%20David%20Council%20Review%20v0.002.docx). Activation held. |
 | F07 · Lydia Tran | [v0.01](../MD%20Files/F07%20Tran%20Lydia%20Charter%20v0.001.md) | [Word](../Employee%20Charters/F07_Lydia_Tran.docx) | Founder Approved for Role Design, 6 December 2026. Qualification, named access and live activation remain open. |
-| F08 · Miles Atkinson | [v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F08_Miles_Atkinson_v0.000.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F08_Miles_Atkinson.docx) | Pending Founder Approval. Owen owns role readiness. Live activation held. |
+| F08 · Miles Atkinson | [v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F08_Miles_Atkinson_v0.000.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F08_Miles_Atkinson.docx) | Founder Approved for Role Design, 9 December 2026. Five-case retest 5/5, 26/26 checks. Owen owns qualification. Live activation held. |
 | F08 · Miles Atkinson | — | — | Drafting prompt issued. No standalone charter located as of 8 December 2026. |
 | F1 · Helen Marshall | — | — | No standalone charter located as of 8 December 2026. |
 | F2 · Owen T. Fischer | — | — | No standalone charter located as of 8 December 2026. |
