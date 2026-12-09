@@ -10,7 +10,7 @@
 
 - [ ] Daniel and Elena: test wrong payer, a group payment with explicit work-order allocations, and a reversal after an irreversible commitment. Without a current Founder allocation no order releases. Check the common invoice’s 50% floor and a separately funded invoice.
 
-- [ ] Helen, Anthony and Simone: test gross $1,500 credit against $1,485 settlement and $15 SiteSee fee; verify collectible customer balance and one named hotel communicator. Felix must get independent receipts for billing and the corrected property deliverable.
+- [ ] Test a gross $1,500 credit against $1,485 settlement and a $15 SiteSee fee. An individually authorized Finance verifier checks the ledger at preparation and immediately before release. Helen verifies the result. Anthony receives only the current scoped result and alone may make any eligible collections contact. Simone verifies that Sales refers the matter without contacting the payer for collection. Felix must get independent receipts for billing and the corrected property deliverable.
 
 - [ ] Owen and Mateo: hold the shoot until verified advance receipt. Preserve the original complete-job clock through a missing expense receipt. Change the bank destination while an attempt is unknown, then exercise confirmed payment and confirmed no effect. Retain one obligation per installment and exact fresh authority where required.
 
@@ -30,4 +30,4 @@
 
 [Standing test record](https://github.com/SiteSeeAI/Employee-Charters/issues/7#issuecomment-7445555422)
 
-[Department charter and acceptance record](https://github.com/SiteSeeAI/Employee-Charters/blob/56af05e4b6ba445c14e660923641d55b80bd07b8/review/00_Finance_Charter_v0.05.md)
+[Current Finance department charter](../MD%20Files/00_Finance_Charter_v0.07.md) · [Earlier department charter and acceptance record](https://github.com/SiteSeeAI/Employee-Charters/blob/56af05e4b6ba445c14e660923641d55b80bd07b8/review/00_Finance_Charter_v0.05.md)
