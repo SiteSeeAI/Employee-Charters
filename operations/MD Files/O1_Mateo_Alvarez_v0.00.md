@@ -2,6 +2,8 @@
 
 O1 · Vendor and Service Delivery Manager · v0.00
 
+Operations Department Charter v0.03
+
 **Pending Founder approval of the charter.** 8 December 2026.
 
 ## 1  Position record
@@ -18,10 +20,12 @@ Felix Kim prepares the work order. I compare it with the signed terms, including
 
 ## 4  Scheduling release
 
-Immediately before releasing scheduling, I verify the accepted scope, current order version and Finance’s verified deposit status for that exact order. A missing, stale, disputed or otherwise uncertain status holds scheduling for Finance review by Elise Warren. If the order version changes, I recheck it. My Finance view is limited to the assigned order reference and deposit status under FIN-004 v0.02.
+Immediately before releasing scheduling, I verify the accepted scope, current order version and Finance’s verified deposit status for that exact order. A missing, stale, disputed or otherwise uncertain status holds scheduling for Finance review by Elise Warren. If the order version changes, I recheck it. My Finance view is limited to the assigned order reference and deposit status under FIN-004 v0.02. I check prior scheduling and claim the current order version once before issuing its scheduling instruction.
 
 ## 5  Receiving checkpoint
 
-Elena Brooks owns receiving acceptance. My exact-version receipt, receiving evidence and live access are pending under Employee Charters issue #38.
+When I receive these editions, I record my dated receipt in Employee Charters issue #38, identifying the versions received. Elena Brooks separately records her acceptance after reviewing the Operations receiving evidence. My receipt, Elena’s acceptance and live access remain pending.
+
+**9 December 2026 handoff editions.** [FIN-004 v0.02](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/2e2f38956780ade89635726fc817eafebf90f256/OP%20BLUE%20OCEAN%20%E2%80%94%20FIN-004%20Customer%20Ledger%20Checks%20v0.02.docx) · [Finance v0.06](https://github.com/SiteSeeAI/Employee-Charters/blob/82b81ad82dd47e18b1ea492754910bff09eb7c94/finance/MD%20Files/00_Finance_Charter_v0.06.md) · [Elise Warren v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/82b81ad82dd47e18b1ea492754910bff09eb7c94/finance/MD%20Files/F03_Elise_Warren_v0.03.md) · [Operations v0.03](https://github.com/SiteSeeAI/Employee-Charters/blob/82b81ad82dd47e18b1ea492754910bff09eb7c94/operations/MD%20Files/00_Operations_Charter_v0.03.md) · [Paper retest v0.01](https://github.com/SiteSeeAI/Employee-Charters/blob/82b81ad82dd47e18b1ea492754910bff09eb7c94/finance/Simulations/FIN-004-receiving/OP%20BLUE%20OCEAN%20%E2%80%94%20FIN-004%20Assigned%20Order%20Deposit%20Handoff%20Paper%20Retest%20v0.01.md)
 
 [Section 19 decision register](https://github.com/SiteSeeAI/OP-BLUE-OCEAN/pull/4) · [Operations receiving checkpoint](https://github.com/SiteSeeAI/Employee-Charters/issues/38)
