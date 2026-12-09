@@ -22,7 +22,13 @@ Felix Kim prepares the work order. I compare it with the signed terms, including
 
 Immediately before releasing scheduling, I verify the accepted scope, current order version and Finance’s verified deposit status for that exact order. A missing, stale, disputed or otherwise uncertain status holds scheduling for Finance review by Elise Warren. If the order version changes, I recheck it. My Finance view is limited to the assigned order reference and deposit status under FIN-004 v0.02. I check prior scheduling and claim the current order version once before issuing its scheduling instruction.
 
-## 5  Receiving checkpoint
+## 5  Policy and decision checks
+
+Before executing work under this charter, check the central policy repository, follow the applicable approved policies in effect, and record the policy IDs and versions used.
+
+Each employee acting under this charter shall consult applicable effective policies, the governing charter, authorized operational records and relevant OP BLUE OCEAN history before rendering a substantive decision. The employee shall verify classification, source, scope, validity, approval and present authority, and complete the separate policy-letter check required by the standing decision procedure. Historical decisions and AI conclusions confer no independent authority. The employee shall execute only within effective authority and record qualifying evidence, decisions, authorizations and outcomes under the approved corporate usage policy. When authority or evidence is insufficient or records conflict, the employee shall hold the affected action and follow the established escalation procedure. During a system outage the employee shall suspend all business decisions and follow the approved recovery procedure.
+
+## 6  Receiving checkpoint
 
 When I receive these editions, I record my dated receipt in Employee Charters issue #38, identifying the versions received. Elena Brooks separately records her acceptance after reviewing the Operations receiving evidence. My receipt, Elena’s acceptance and live access remain pending.
 
