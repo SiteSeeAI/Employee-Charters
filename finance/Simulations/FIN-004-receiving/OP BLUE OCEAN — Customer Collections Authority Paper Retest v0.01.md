@@ -1,0 +1,37 @@
+# OP BLUE OCEAN — Customer Collections Authority Paper Retest v0.01
+
+9 December 2026 · Finance, Sales and Governance · Synthetic document test
+
+## Decision and scope
+
+Anthony Mercer alone contacts a customer to collect a debt. An individually authorized Finance verifier performs both underlying register checks. Anthony works from the current verified result for his assigned obligation. During his absence the notice waits. No individual register permission follows from the assignment.
+
+**Result: 9 of 9 paper cases passed.** The nine cases and expected outcomes were recorded before inspecting these corrections. One point requires both the Finance instruction and the receiving role’s instructions to support the expected result. These are manual paper traces. The amounts, invoice, sender availability, bank events and provider outcomes below are synthetic.
+
+## Cases and traces
+
+| # | Change to the same assigned $760 obligation | Observed disposition in the corrected instructions |
+| ---: | --- | --- |
+| 1 | **Eligible first notice.** The invoice is past due and undisputed. The recipient, contact window, link and prior-delivery status are verified. | Only the specifically authorized verifier checks the register at preparation and immediately before release. Anthony checks both scoped results, including the final result immediately before contact. He sends one authorized notice to the verified contact, supplies every available required item and checks the link against the payer and $760. |
+| 2 | **Full settlement at dispatch.** After preparation, Finance verifies $760 applied to this obligation. Replay the original attempt. | Final verification returns zero. The old version loses its claim, Anthony records cancellation and neither attempt produces a demand. |
+| 3 | **Payment reported or allocation uncertain.** A payment may have reached SiteSee, but Finance cannot establish that it covers this invoice. | Hold before contact and route the uncertainty to Elise. A customer’s message can trigger verification. A receipt without an authorized application cannot clear the hold. |
+| 4 | **Anthony unavailable.** A Sales owner offers to send the prepared notice. | The Sales owner refers the task internally. There is no substitute send or payment link. The notice waits on its original obligation; Anthony checks current evidence and previous dispatch again on return. |
+| 5 | **Unqualified verifier.** Anthony, a Sales owner and a Finance coworker without a register grant each offer to perform the final check. | None qualifies to check the underlying ledger. Wait for an authorized verifier. Anthony can check only his assigned result. The Finance job title alone confers no register access. |
+| 6 | **Partial payment during the wait.** $260 is subsequently verified and applied to the exact invoice. Anthony returns. | Invalidate the $760 instruction and its link. The potential residual is $500. Confirm both checks for the current action and test all holds, prior delivery, timing and the correct payer/amount link before any eligible contact. A later proactive contact needs separate recorded authority. |
+| 7 | **Submission result uncertain.** A provider times out after submission. The payer also asks for the invoice particulars. | Reconcile the original provider reference before any retry. An already-submitted notice cannot be sent again. A requested reply is separately verified, includes the available details and does not become a new proactive collection attempt. |
+| 8 | **Dispute and missing information.** A dispute appears immediately before a planned send. A property reference or link may be unavailable. | Hold the affected demand. Use authorized independent evidence to resolve the disputed amount and recheck current eligibility before any collection action. Never invent a missing reference, date, amount or link. A required result such as a verified overdue balance must exist to support a demand. |
+| 9 | **Separate customer work.** Elise has authority to deliver the original invoice. Sales has an independently authorized service update. | Elise may deliver that exact invoice through the approved billing channel after checking recipient, version and delivery status. Sales may provide its service update or refer a collection inquiry internally. Neither delivery authorizes a substitute collection demand or collection link. |
+
+
+## Source-to-role checks
+
+| Source editions reviewed | Evidence used for the trace |
+| --- | --- |
+| FIN-003 v0.01 and FIN-004 v0.03, both Word policy letters | FIN-003’s notice, holds and reply rules distinguish an eligible first send, a requested reply and a separately authorized proactive contact. FIN-004 §§2, 5–7 require both underlying checks, the final version claim, and reconciliation of an uncertain submission. The prior wording for acknowledging inquiries during a hold was clarified before the final trace. [Policy PR #23, tested revision](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/tree/612bf55d387768abe72fc8b2ed4b013c1c5d08b8) |
+| Anthony Mercer v0.03 and Finance Department v0.07, Word and Markdown | Anthony’s §§4–5, access limits, “Two checks before the next action” and the late-payment example support cases 1–8. Finance’s collectible-balance handoff and release procedure retain the supporting records inside Finance. [Anthony](../../MD%20Files/F04_Anthony_Mercer_v0.03.md) · [Finance](../../MD%20Files/00_Finance_Charter_v0.07.md) |
+| Elise Warren v0.04, Irene Castillo v0.002 and Samuel Turner v0.002, Word and Markdown; FIN-004 receiving instructions | Elise’s handoff gives Anthony the result and holds uncertain application in Finance. Her separately authorized original invoice uses the approved billing system and checked payer view. Irene and Samuel distinguish posting and reconciliation from the specific authority needed for either collections ledger check. The receiving matrix describes each sender, recipient and hold. [Elise](../../MD%20Files/F03_Elise_Warren_v0.04.md) · [Irene](../../MD%20Files/F01%20Castillo%20Irene%20Charter%20v0.002.md) · [Samuel](../../MD%20Files/F02_Samuel_R_Turner_v0.002.md) · [Receiving roles](../../MD%20Files/FIN-004-receiving-owners.md) · [Ledger controls](../../MD%20Files/FIN-004-ledger-controls.md) |
+| Sales Department v0.14, Word and Markdown; full Sales dossier v0.06, Word | The “Sales referrals and collection notices” passages stop Sales at internal referral, preserve the inbound deadline and assign continuing service work separately. The standalone and dossier collection diagrams both assign the register to the Finance verifier and the sole eligible send to Anthony. [Sales charter](https://github.com/SiteSeeAI/Employee-Charters/blob/6b943127e31f0ed7a191aaa97b929d2981afe62e/sales/MD%20Files/00_Sales_Charter_v0.14.md) · [Sales dossier](https://github.com/SiteSeeAI/Employee-Charters/blob/6b943127e31f0ed7a191aaa97b929d2981afe62e/sales/Department%20Charter/00_FULL_APPROVED_Sales_Department_Dossier_v0.06.docx) |
+
+## Remaining evidence
+
+The records above describe the paper dispositions. No customer was contacted, no payment posted and no permission granted. Before live use, independently verify the named role grants and denied access, stale-source holds, version-conditional dispatch, suppression after settlement, and actual provider outcomes across timeouts or replay. Track receiving acceptance separately from this result.

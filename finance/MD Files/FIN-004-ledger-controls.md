@@ -1,42 +1,26 @@
-# Finance ledger controls · 6 December 2026
-The Operating Founder approved four controls for the accounting system. The standing requirement is to inspect the customer register and history when preparing the action and to refresh the affected evidence just before release. [Founder-approved FIN-004 v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/Approved/SiteSee_FIN-004_Customer_Ledger_Checks_v0.01.docx). Founder approved the standing controls and all four Council safeguards on 6 December 2026. Receiving acceptance and live activation require separate evidence.
+# Finance ledger controls
 
-- Finance Department v0.05 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/SiteSee_Finance_Department_Charter_v0.05.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/00_Finance_Charter_v0.05.md).
-- Elise Warren v0.02 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F03%20Warren%20Elise%20Charter%20v0.002.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F03_Elise_Warren_v0.02.md).
-- Anthony Mercer v0.02 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F04%20Mercer%20Anthony%20Charter%20v0.002.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F04_Anthony_Mercer_v0.02.md).
-- Hannah Louise Bell v0.03 · [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F05%20Bell%20Hannah%20Louise%20Charter%20v0.003.docx) · [Markdown and charts](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F05_Hannah_Louise_Bell_v0.03.md).
+9 December 2026 · Founder-approved collections correction to the 6 December ledger safeguards
 
-[Scored first-run evidence](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-reminder/README.md) · [Full Council response](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/FIN-004_Council_Review.md)
+For a collection notice, an individually authorized Finance verifier checks the ledger when the notice is prepared and again immediately before contact. The verifier records the obligation, checked version, outcome, times and supporting evidence within Finance. Anthony receives the current verified result for his assigned obligation. He rechecks that result, the payer, recipient, timing, any hold, prior delivery and the payment link when available before sending. Only Anthony may make collection contact. If he is unavailable, the notice waits. A changed, missing, stale or inconsistent result holds the notice for fresh verification. Individual register access still requires separate Founder authorization.
 
 ## Approved safeguards
 
-Use the feed’s last successful update. Claim the exact action version once. Hold only affected obligations, including all orders dependent on a failed common floor. Helen monitors exceptions through the daily report and Daniel investigates recurring causes. Technology and the receiving owners must verify the feed-gap and concurrent-release behavior before activation.
+Use the feed’s last successful update and claim the eligible action version once. A verified payment applied in full cancels the demand and suppresses a replay. A partial payment requires a fresh verified overdue residual. A plausible unapplied payment or dispute remains with Elise for resolution. Reconcile uncertain delivery by its original reference before any retry. Helen monitors the exceptions. Daniel investigates recurring causes. Technology must verify feed freshness and duplicate prevention in the configured system.
 
 ## Shared handoffs
-| Shared task | Sender and recipient | Acceptance evidence and next owner |
-|---|---|---|
-| Deposit confirmation | Elise → Mateo | Current payer, invoice and order version, posted receipts/reversals, invoice floor and exact Founder allocation. Mateo records release or hold by order and passes eligible orders to Aaron. Elise owns discrepancy correction. |
-| Collectible balance | Elise → Anthony → named sender | Verified customer, due line, credits, unapplied records, disputes, contact authority and payment link. Sender refreshes immediately before dispatch, records cancel, hold or actual submission and reconciles uncertain delivery. Anthony tracks follow-up. |
-| Ledger event and reconciliation | Irene → Samuel → Helen | One posting per unique source reference and one link per reversal. Samuel reconciles gross receipts, fees and bank settlement. Helen accepts or assigns difference. |
-| Cash forecast | Hannah → Owen or Miles | Dated revised snapshot, verified postings, known unapplied cash and remaining obligations. Acceptance or return on the existing task. |
 
-The sender retains each task until the receiver accepts that version or returns the defect. Pending needs a named owner and next update within 12 elapsed hours. Daniel, Elena and Simone retain Finance, Operations and Sales receiving verification. Qualification, named access and activation remain separate.
+| Task | Sender and recipient | Evidence and next owner |
+| --- | --- | --- |
+| Deposit confirmation | Elise to Mateo | Authorized Finance personnel verify the posted deposit, net reversals, invoice floor and Founder-authorized application to the exact order. The controlled work order shows only the assigned reference and current deposit status. Mateo rechecks scope, version, status and prior instruction before scheduling. Elise owns funding discrepancies. |
+| Collectible balance | Authorized Finance verifier supplies the scoped result to Anthony. Elise owns unresolved applications. | Anthony uses the verified balance and current permitted contact for his assigned obligation. He records the hold, cancellation or single actual dispatch. During his absence, Sales or another employee may refer new information to the existing task. The notice stays queued for Anthony. |
+| Ledger event and reconciliation | Irene to Samuel to Helen | One posting per unique source reference and one link per reversal. Samuel reconciles gross receipts, fees and settlement. Helen accepts or assigns a difference. |
+| Cash forecast | Hannah to Owen or Miles | The dated revised snapshot shows verified postings, known unapplied cash and remaining obligations. The receiver accepts or returns the existing task. |
 
-## Receiving charter revisions · 6 December 2026
+Track each handoff through receipt of the correct version. A pending task needs a named owner and next update within 12 elapsed hours. Daniel, Elena and Simone own Finance, Operations and Sales receiving verification respectively. Qualification, named access and activation require separate evidence.
 
-- [00_Sales_Charter_v0.13.md](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/00_Sales_Charter_v0.13.md)
-- [SiteSee_Sales_Department_Charter_v0.13.docx](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Charter_v0.13.docx)
-- [SiteSee_Sales_Department_Dossier_v0.05.docx](https://github.com/SiteSeeAI/Employee-Charters/blob/sales/review/SiteSee_Sales_Department_Dossier_v0.05.docx)
-- [00_Operations_Charter_v0.02.md](https://github.com/SiteSeeAI/Employee-Charters/blob/operations/review/00_Operations_Charter_v0.02.md)
+## Current procedures and evidence
 
-[Receiving owners and approval scope](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/FIN-004-receiving-owners.md)
+[Finance department charter](00_Finance_Charter_v0.07.md) · [Elise’s charter](F03_Elise_Warren_v0.04.md) · [Anthony’s charter](F04_Anthony_Mercer_v0.03.md) · [Receiving responsibilities](FIN-004-receiving-owners.md) · [Operations department charter](../../operations/MD%20Files/00_Operations_Charter_v0.03.md).
 
-[Two additional simulated release-timing tests and limitations](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/review/simulations/FIN-004-release/README.md). Both passed.
-
-## Three-department receiving exercise · 6 December 2026
-
-[Blind scorecards, first returns, and activation findings](../Simulations/FIN-004-receiving/README.md). Twenty-four of 33 local model cases passed, six failed and three lacked required receiving evidence. The configured endpoint checks and the separate Finance, Sales and Operations acceptance records remain open.
-
-## Corrected receiving simulation
-
-[Current model and scored retest](../Simulations/FIN-004-receiving/retest/README.md). The six failures and three evidence gaps passed on regression. All 33 original cases and all 11 fresh blind cases passed. Activation remains on hold pending configured endpoint verification and receiving-owner acceptance.
+The 6 December historical baseline recorded the original FIN-004 safeguards and three-department exercise. Twenty-four of 33 local model cases passed on the first run. Six failed and three lacked receiving evidence. The corrected model passed all 33 original cases and all 11 fresh blind cases. Those scores describe the editions under test at the time. The current collections correction requires its own paper test and eventual configured endpoint verification. [Original controls and test references](../Archive/FIN-004-ledger-controls_2026-12-06.md) · [Scored receiving exercise](../Simulations/FIN-004-receiving/README.md) · [Corrected simulation](../Simulations/FIN-004-receiving/retest/README.md).
