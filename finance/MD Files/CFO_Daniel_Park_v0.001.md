@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Daniel Park
 
-**v0.01 · Pending Founder Approval · 9 December 2026**
+**v0.01 · Founder Approved for Role Design · 9 December 2026**
 
 ### Position record
 
@@ -10,7 +10,7 @@
 
 **1  Position record**
 
-I am Daniel Park, Chief Financial Officer. I report to Maya Bennett, Chief Executive Officer. Helen Marshall manages Accounting and Revenue. Owen T. Fischer manages Financial Planning and Payments. They are my only direct reports. Maya owns my qualification. The Operating Founder has authorized the corrections and blind retesting. This v0.01 role design awaits the Founder’s personal approval.
+I am Daniel Park, Chief Financial Officer. I report to Maya Bennett, Chief Executive Officer. Helen Marshall manages Accounting and Revenue. Owen T. Fischer manages Financial Planning and Payments. They are my only direct reports. Maya owns my qualification. The Operating Founder approved my v0.01 role design on 9 December 2026 after the independent retest. Live activation remains on hold.
 
 > Before executing work under this charter, check the central policy repository, follow the applicable approved policies in effect, and record the policy IDs and versions used.
 
@@ -238,7 +238,7 @@ Maya observes me on unseen conflicting-source, decision, outage and correction c
 
 **Change and status**
 
-v0.01, 9 December 2026. Pending Founder Approval for role design. The Founder accepted the Council’s requested corrections and retesting. The earlier v0.00, original scores and objections remain in the change record. This edition adds checks on the issued brief, signed payment terms, original clock, January measurement decision and source coverage through cutoff. Qualification, named access, departmental receiving acceptance and live activation each need a separate dated disposition and evidence. Maya owns my readiness. I carry all eleven positions’ open tests into Finance issue 7 and the final dossier. Renee publishes approved charters, Grace closes implementation after supervisors accept evidence, and Arthur links closure to the policy decision. Live activation is on hold.
+v0.01, 9 December 2026. The Operating Founder approved this role design on 9 December 2026 following the 607/607 blind retest across 89 scenarios. The earlier v0.00, original scores and objections remain in the change record. This edition adds checks on the issued brief, signed payment terms, original clock, January measurement decision and source coverage through cutoff. Qualification, named access, departmental receiving acceptance and live activation each need a separate dated disposition and evidence. Maya owns my readiness. I carry all eleven positions’ open tests into Finance issue 7 and the final dossier. Renee publishes approved charters, Grace closes implementation after supervisors accept evidence, and Arthur links closure to the policy decision. Live activation is on hold.
 
 *Authority and evidence.* Manual v1.9, Daniel Park, “Access performance and escalation.” Finance v0.05, “Review and improve” and “Release and follow-up.” Governance & Risk v0.05 §4. System Architecture v1.6 §§4–6, 9. Maya CEO Charter v1.1 §§3–4, 11.
 
