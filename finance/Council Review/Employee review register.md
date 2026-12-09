@@ -12,11 +12,11 @@
 | F06 · David Okafor | [v0.02](../MD%20Files/F06_David_Okafor_v0.02.md) | [Word](../Employee%20Charters/F06_David_Okafor.docx) | Founder Approved for Role Design, 6 December 2026. [Council disposition](F06%20Okafor%20David%20Council%20Review%20v0.002.docx). Activation held. |
 | F07 · Lydia Tran | [v0.01](../MD%20Files/F07%20Tran%20Lydia%20Charter%20v0.001.md) | [Word](../Employee%20Charters/F07_Lydia_Tran.docx) | Founder Approved for Role Design, 6 December 2026. Qualification, named access and live activation remain open. |
 | F08 · Miles Atkinson | [v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F08_Miles_Atkinson_v0.000.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F08_Miles_Atkinson.docx) | Founder Approved for Role Design, 9 December 2026. Five-case retest 5/5, 26/26 checks. Owen owns qualification. Live activation held. |
-| F08 · Miles Atkinson | — | — | Drafting prompt issued. No standalone charter located as of 8 December 2026. |
-| F1 · Helen Marshall | — | — | No standalone charter located as of 8 December 2026. |
+| F1 · Helen Marshall | [v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/MD%20Files/F1_Helen_Marshall_v0.000.md) | [Word](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Employee%20Charters/F1_Helen_Marshall.docx) | Pending Founder Approval. Daniel owns role readiness. [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F1_Helen_Marshall_Council_Review_v0.000.docx) and [checkpoint](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Recommended%20Tests/F1_Helen_Marshall.md). Live activation held. |
 | F2 · Owen T. Fischer | — | — | No standalone charter located as of 8 December 2026. |
 | CFO · Daniel Park | — | — | No standalone charter located as of 8 December 2026. |
 
-The [Finance Department Charter v0.05](../Department%20Charter/SiteSee_Finance_Department_Charter_v0.05.docx) identifies eleven roles. Seven have standalone Word charters. Daniel carries open qualification, access, receiving and activation checkpoints into the [final dossier review](Department%20review%20record.md#final-finance-dossier-checkpoints).
+The [Finance Department Charter v0.05](../Department%20Charter/SiteSee_Finance_Department_Charter_v0.05.docx) identifies eleven roles. Nine have standalone Word charters, including Helen’s draft for Founder review. Daniel carries open qualification, access, receiving and activation checkpoints into the [final dossier review](Department%20review%20record.md#final-finance-dossier-checkpoints).
 
 [Earlier editions](https://github.com/SiteSeeAI/Employee-Charters/tree/finance-Archived)
+
