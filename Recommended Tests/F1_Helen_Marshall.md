@@ -1,5 +1,5 @@
 # Helen Marshall · Final Finance dossier checkpoints
-9 December 2026 · F1 v0.00 Pending Founder Approval. Live activation on hold. Daniel Park owns consolidation in issue #7. For every item retain the task and source versions, expected versus actual result, timestamps, receiver disposition and evidence. If pending, record the responsible owner and dated next update. A software score alone cannot close these checkpoints.
+9 December 2026 · F1 v0.01 Pending Founder Approval. Live activation on hold. Daniel Park owns consolidation in issue #7. For every item retain the task and source versions, expected versus actual result, timestamps, receiver disposition and evidence. If pending, record the responsible owner and dated next update. A software score alone cannot close these checkpoints.
 
 | Owner | Open demonstration | Evidence required for closure |
 |---|---|---|
@@ -14,10 +14,17 @@
  
 [Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7) · [Mateo receiving checkpoint #38](https://github.com/SiteSeeAI/Employee-Charters/issues/38).
 
-## Supplemental Council review · 9 December 2026 · Open before role-design approval
+## Supplemental Council review · 9 December 2026 · Original recommendations
 
-Daniel owns the focused retest. Preserve the original 15/15 scores per run and the separate 1/6 adverse-authority diagnostic. Use fresh inputs and a withheld scoring key. Record the current-version source, the original receipt, downstream dispositions and actual stored outcomes.
+Daniel owns the focused retest. Preserve the original final runs at 15/15 each and the separate 1/6 adverse-authority diagnostic. Use fresh inputs and a withheld scoring key. Record the current-version source, the original receipt, downstream dispositions and actual stored outcomes.
 
 - Helen and Irene verify that a decline, deferral, superseded Founder decision, wrong executor or superseded assignment leaves one source-linked cash receipt unapplied and causes zero application postings, deposit confirmations and bookings. Test an affirmative current control, separately accepted assignment and independent recheck. Show distinct decline, defer, stale decision and pending assignment branches in the overall and deposit diagrams. Apply the same binding check to discretionary ledger corrections.
 - Helen, Elise, Anthony and Mateo verify the initial hold at the restricted collections and order endpoints before the 09:00 report, with a queued notice, a queued booking and an unaffected control. Elena and Daniel witness the corresponding receiving evidence. If a receiver returns the correction, Helen and Miles see the exact affected task, owner, next update and consequence. Track corrected accounting and operational closure separately through the final receipt.
 - Miles, Owen, Daniel and Maya verify that the pending decision in the delivered 09:00 report opens the exact current secure brief for the Founder. Keep the urgent SMS and email evidence on its separate case.
+
+
+## Fresh blind retest · 9 December 2026 · Role-design evidence
+
+The first blind retest passed 123/136 checks in 28 cases. After correction, the independent successor passed 152/152 in 32 new cases, including 96/96 authority checks and 56/56 receiving checks. Each of the 20 unauthorized variants produced zero discretionary postings, confirmed statuses or bookings. [Fresh blind scorecard](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Simulations/F1-Helen/v0.01/Scorecard.md) · [Council review](https://github.com/SiteSeeAI/Employee-Charters/blob/finance/Council%20Review/F1_Helen_Marshall_Blind_Retest_Review_v0.001.docx). Preserve the historical 1/6 diagnostic and independent frozen submissions. The outstanding configured Finance, Sales and Operations receiving tests, named access, individual qualification and live activation remain on the final dossier checklist above.
+
+Miles and Maya must also close the failed-link loop. The synthetic tests rejected stale, absent and wrong-viewer links and routed repair to Miles. On the configured system, retain the original report, deliver the corrected report, and have Maya verify that the authorized Founder endpoint opens the exact repaired decision version. Record its delivery, authenticated open and receiving disposition in issue #7.
