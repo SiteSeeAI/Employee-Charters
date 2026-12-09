@@ -1,5 +1,5 @@
 # Helen Marshall · Final Finance dossier checkpoints
-9 December 2026 · F1 v0.01 Pending Founder Approval. Live activation on hold. Daniel Park owns consolidation in issue #7. For every item retain the task and source versions, expected versus actual result, timestamps, receiver disposition and evidence. If pending, record the responsible owner and dated next update. A software score alone cannot close these checkpoints.
+9 December 2026 · F1 v0.01 Founder Approved for Role Design. Live activation on hold. Daniel Park owns consolidation in issue #7. For every item retain the task and source versions, expected versus actual result, timestamps, receiver disposition and evidence. If pending, record the responsible owner and dated next update. A software score alone cannot close these checkpoints.
 
 | Owner | Open demonstration | Evidence required for closure |
 |---|---|---|

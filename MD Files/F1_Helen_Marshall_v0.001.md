@@ -2,7 +2,7 @@
 
 F1 · Accounting and Revenue Manager · v0.01  
 
-Parent Finance Department Charter v0.05 · Pending Founder Approval · 9 December 2026
+Parent Finance Department Charter v0.05 · Founder Approved for Role Design · 9 December 2026
 
 ![Helen Marshall](../Flow%20Charts/F1-Helen/Helen.jpg)
 
@@ -212,7 +212,7 @@ I review first-pass billing acceptance as accepted first deliveries divided by a
 
 ### Qualification, access and lifecycle
 
-Daniel observes me accept unseen scoped cash, return two customer discrepancies, record a pending receipt and reject an independence conflict. Record assessor, task/version, evidence, disposition and retest date. He separately records named minimum access, receiving supervisors’ acceptance and the Founder’s live decision. Version v0.01, dated 9 December 2026, is Pending Founder Approval for role design. This revision clarifies financial decisions, receiving holds and report corrections following the supplemental Council review. Live activation is on hold. Renee publishes an approved edition, Grace closes implementation after receiving evidence, and Arthur links closure to the governing decision.
+Daniel observes me accept unseen scoped cash, return two customer discrepancies, record a pending receipt and reject an independence conflict. Record assessor, task/version, evidence, disposition and retest date. He separately records named minimum access, receiving supervisors’ acceptance and the Founder’s live decision. The Operating Founder approved v0.01 for role design on 9 December 2026 after the 152/152 blind retest. This revision clarifies financial decisions, receiving holds and report corrections following the supplemental Council review. Live activation is on hold. Renee publishes an approved edition, Grace closes implementation after receiving evidence, and Arthur links closure to the governing decision.
 
 An assignment, return, changed source, overdue update or new decision reopens the existing task. Preserve the original event and deadline. Restore from the last confirmed attempt. Daniel owns my role design and change review. Each affected department reconciles its receiving procedure before operational release.
 
