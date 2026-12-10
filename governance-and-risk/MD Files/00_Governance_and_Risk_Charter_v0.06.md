@@ -230,7 +230,7 @@ Consolidation record. Controlled wording and calendar decisions are in the Gover
 
 ### Overall flow · How a Governance review reaches its owner
 
-![Overall flow · How a Governance review reaches its owner](../Flow%20Charts/GR_v0.04_flow01.png)
+![Overall flow · How a Governance review reaches its owner](../Employee%20Charters/Flow%20Charts/GR_v0.04_flow01.png)
 
 I am Thomas. I retain delivery until the recipient accepts the specified task and version. If a return concerns someone else’s source, I identify the defect and its original owner. If a material question is pending, I track the decision owner and next update. Urgent exposure goes immediately to Victor under the existing route.
 
@@ -238,7 +238,7 @@ Authority and evidence • Approved department appendix, assessment finding on t
 
 ### Case 1 · A hotel requests an uncapped term
 
-![Case 1 · A hotel requests an uncapped term](../Flow%20Charts/GR_v0.04_flow02.png)
+![Case 1 · A hotel requests an uncapped term](../Employee%20Charters/Flow%20Charts/GR_v0.04_flow02.png)
 
 I am Victor. In this case the Founder authorizes counsel and declines the hotel’s uncapped term. Maya returns both decisions to me. I clear Cora’s exact brief and fees. Thomas checks counsel’s reply before I reassess the clause. Thomas gives Audrey the refusal. Sales can offer an authorized alternative. A defect in the signed agreement holds both billing and fulfillment.
 
@@ -246,7 +246,7 @@ Authority and evidence • Founder decision, 1 December 2026, Changelog v0.40. D
 
 ### Case 2 · An adopted privacy rule changes the workflow
 
-![Case 2 · An adopted privacy rule changes the workflow](../Flow%20Charts/GR_v0.04_flow03.png)
+![Case 2 · An adopted privacy rule changes the workflow](../Employee%20Charters/Flow%20Charts/GR_v0.04_flow03.png)
 
 I am Arthur. I retain a separate open receipt for every affected supervisor. Renee’s acceptance closes dependency delivery. Grace closes implementation after the required evidence arrives from each owner. If web code changes, Zachary tests the correction independently and Nolan checks the hotel’s actual receipt. The authorized release and any Marketing publication each retain a separate decision and completion record.
 

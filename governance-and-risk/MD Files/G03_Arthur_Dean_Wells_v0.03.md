@@ -227,24 +227,24 @@ Portfolio Template v0.03 §§9–12. Structure v2.4, “Agent upkeep ownership.�
 
 ### Overall decision process
 
-![Overall decision process](../Flow%20Charts/G03_v0.03_flow01.png)
+![Overall decision process](../Employee%20Charters/Flow%20Charts/G03_v0.03_flow01.png)
 
 *Page references.* Decision intake asks Arthur what the source supports. Thomas returns disputed wording to its owner. Grace verifies policy implementation. A changed risk goes to Victor for classification before any new acceptance.
 
 ### Handoffs and returns
 
-![Handoffs and returns](../Flow%20Charts/G03_v0.03_flow02.png)
+![Handoffs and returns](../Employee%20Charters/Flow%20Charts/G03_v0.03_flow02.png)
 
 *Page references.* Thomas checks Arthur’s entry. Grace verifies policy implementation. The authorized risk owner decides the risk response.
 
 ### Case 1 · An adopted privacy revision changes Sales proposal evidence
 
-![Case 1 · An adopted privacy revision changes Sales proposal evidence](../Flow%20Charts/G03_v0.03_flow03.png)
+![Case 1 · An adopted privacy revision changes Sales proposal evidence](../Employee%20Charters/Flow%20Charts/G03_v0.03_flow03.png)
 
 *Page references.* Case 1 asks Thomas which proposal use is permitted, Yara whether the revised handling passes an independent test, and Audrey whether Sales can use the workflow. Grace checks the evidence before Arthur links closure.
 
 ### Case 2 · An accepted internal risk changes before expiry
 
-![Case 2 · An accepted internal risk changes before expiry](../Flow%20Charts/G03_v0.03_flow04.png)
+![Case 2 · An accepted internal risk changes before expiry](../Employee%20Charters/Flow%20Charts/G03_v0.03_flow04.png)
 
 *Page references.* Case 2 separates the noon customer deadline from Simone’s 13:50 internal risk expiry. Arthur flags missing delivery evidence to Thomas at noon and records the expired internal acceptance if recovery is still unverified at 13:50.

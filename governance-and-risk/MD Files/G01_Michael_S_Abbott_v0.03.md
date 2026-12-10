@@ -198,24 +198,24 @@ Founder decision. On 30 November 2026 the Founder replied “agreed and approved
 
 ### Overall decision process
 
-![Overall decision process](../Flow%20Charts/G01_v0.03_flow01.png)
+![Overall decision process](../Employee%20Charters/Flow%20Charts/G01_v0.03_flow01.png)
 
 *Page references.* Michael returns an unusable comparison to its source owner. Thomas decides whether a corrected finding is ready for disposition.
 
 ### Handoffs and returns
 
-![Handoffs and returns](../Flow%20Charts/G01_v0.03_flow02.png)
+![Handoffs and returns](../Employee%20Charters/Flow%20Charts/G01_v0.03_flow02.png)
 
 *Page references.* Audrey owns the customer response, Mateo owns the vendor response, and Victor assesses material exposure. Maya routes a reserved exception to the Founder.
 
 ### Case 1 · The hotel requests uncapped liability
 
-![Case 1 · The hotel requests uncapped liability](../Flow%20Charts/G01_v0.03_flow03.png)
+![Case 1 · The hotel requests uncapped liability](../Employee%20Charters/Flow%20Charts/G01_v0.03_flow03.png)
 
 *Page references.* H-17.1 identifies the uncapped liability finding on revision 4. Thomas tracks that exact version while Sales decides whether it can use an adopted fallback.
 
 ### Case 2 · A vendor omits a delivery requirement
 
-![Case 2 · A vendor omits a delivery requirement](../Flow%20Charts/G01_v0.03_flow04.png)
+![Case 2 · A vendor omits a delivery requirement](../Employee%20Charters/Flow%20Charts/G01_v0.03_flow04.png)
 
 *Page references.* V-08.1 identifies the omitted manifest. Michael checks whether the corrected schedule names both file and property before Thomas issues a new disposition.

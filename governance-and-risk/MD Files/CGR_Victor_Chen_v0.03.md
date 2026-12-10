@@ -228,7 +228,7 @@ Program means SiteSee Charter Program Blueprint v0.13, including the Founder’s
 
 C3 brings a reviewed exception to me. CEO-E takes a reserved decision to Maya. At either transfer the sender follows up until acceptance. Maya returns a reserved disposition to me. I give Thomas the decision and its limits. [Parent v0.03 §§4–6. Program v0.13, “Reply or disposition within 12 elapsed hours”.]
 
-![Overall decision flow](../Flow%20Charts/CGR_v0.02_flow01.png)
+![Overall decision flow](../Employee%20Charters/Flow%20Charts/CGR_v0.02_flow01.png)
 
 *Page references.* C3 · Victor assesses the reviewed exception Thomas submits. CEO-E · Maya accepts Victor’s reserved decision request.
 
@@ -236,7 +236,7 @@ C3 brings a reviewed exception to me. CEO-E takes a reserved decision to Maya. A
 
 C1–C3 establish the clause. C4–C5 govern counsel. C6 gives Audrey the Sales task. The next chart follows her decision. If the Founder authorizes counsel and refuses the term, Maya returns both decisions to me. I clear the exact brief for Cora. Thomas separately gives Audrey the refusal. [Parent v0.03 §5. Thomas v0.00 §§4–5.]
 
-![Case 1 · The hotel wants uncapped liability](../Flow%20Charts/CGR_v0.02_flow02.png)
+![Case 1 · The hotel wants uncapped liability](../Employee%20Charters/Flow%20Charts/CGR_v0.02_flow02.png)
 
 *Page references.* C1 · Anika supplies the exact terms Michael accepts for comparison. C2 · Thomas accepts or returns Michael’s clause comparison. C3 · Victor assesses the reviewed exception Thomas submits. C4 · Thomas checks Cora’s brief before Victor decides clearance. C5 · Cora verifies contact authority and records dispatch and advice. C6 · Audrey accepts Thomas’s disposition for the Sales decision.
 
@@ -244,7 +244,7 @@ C1–C3 establish the clause. C4–C5 govern counsel. C6 gives Audrey the Sales 
 
 At C6 Thomas owns delivery until Audrey accepts. At CEO-E Maya owns the accepted request, while Audrey owns the Sales task. A changed clause goes back through C1. [Parent v0.03 §§4–5. Program v0.13, “Reply or disposition within 12 elapsed hours”.]
 
-![Case 1 continued · A decision is still pending](../Flow%20Charts/CGR_v0.02_flow03.png)
+![Case 1 continued · A decision is still pending](../Employee%20Charters/Flow%20Charts/CGR_v0.02_flow03.png)
 
 *Page references.* C1 · Anika supplies the exact terms Michael accepts for comparison. C6 · Audrey accepts Thomas’s disposition for the Sales decision. CEO-E · Maya accepts Victor’s reserved decision request.
 
@@ -252,7 +252,7 @@ At C6 Thomas owns delivery until Audrey accepts. At CEO-E Maya owns the accepted
 
 P1–P6 trace the decision to the changed proposal. Publication, supervisor acceptance and implementation closure each require their own evidence. [Parent v0.03 §5. Arthur v0.02 §§4–5.]
 
-![Case 2 · Sales must change the evidence attached to a proposal](../Flow%20Charts/CGR_v0.02_flow04.png)
+![Case 2 · Sales must change the evidence attached to a proposal](../Employee%20Charters/Flow%20Charts/CGR_v0.02_flow04.png)
 
 *Page references.* P1 · Arthur records the decision and Thomas checks the source. P2 · Renee accepts dependencies for controlled versions. P3 · Each affected supervisor accepts a separate impact task. P4 · Grace accepts the dependency map and assigns upkeep. P5 · Benjamin accepts technical work tied to the approved change. P6 · Supervisors accept changed work and Grace verifies closure.
 
@@ -260,4 +260,4 @@ P1–P6 trace the decision to the changed proposal. Publication, supervisor acce
 
 P5 is the technical dependency. In this worked branch, a successful form submission still leaves a failed sales receipt to correct. The approved policy remains the basis for the separate proposal task. [Stage 2 Pilot v0.02, “Rejected change and recovery”, “Production release and content publication” and “Founder decision record”.]
 
-![Case 2 continued · When the change affects the live service](../Flow%20Charts/CGR_v0.02_flow05.png)
+![Case 2 continued · When the change affects the live service](../Employee%20Charters/Flow%20Charts/CGR_v0.02_flow05.png)

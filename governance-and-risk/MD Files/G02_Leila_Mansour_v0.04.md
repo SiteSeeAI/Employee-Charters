@@ -202,7 +202,7 @@ Thomas owns business readiness. Grace Eleanor Sutton (O3) coordinates upkeep, Re
 
 I assess each part of the proposed claim, data use or control against the provision that governs it.
 
-![Overall decision process](../Flow%20Charts/G02_v0.04_flow01.png)
+![Overall decision process](../Employee%20Charters/Flow%20Charts/G02_v0.04_flow01.png)
 
 *Page references.* Charter §§3–5. Victor interprets adopted policy. A change to permitted use goes through Maya to the Founder. I can report the facts and the open policy question to Thomas while that decision is pending.
 
@@ -210,7 +210,7 @@ I assess each part of the proposed claim, data use or control against the provis
 
 Thomas can accept a complete finding that identifies an open gap. The recipient of his disposition owns the next decision.
 
-![Handoffs and returns](../Flow%20Charts/G02_v0.04_flow02.png)
+![Handoffs and returns](../Employee%20Charters/Flow%20Charts/G02_v0.04_flow02.png)
 
 *Page references.* Charter §§4–5. Marcus owns the applicable Marketing decision. Benjamin assigns accepted technical work. Rachel owns technical control testing. Each internal handoff requires acceptance or reasoned return within 12 elapsed hours, including weekends.
 
@@ -218,7 +218,7 @@ Thomas can accept a complete finding that identifies an open gap. The recipient 
 
 Marketing proposes that only authorized hotel staff can view the property’s inquiries. I separate the observed read from the claim about every other viewer.
 
-![Case 1 · The word “only” exceeds the test](../Flow%20Charts/G02_v0.04_flow03.png)
+![Case 1 · The word “only” exceeds the test](../Employee%20Charters/Flow%20Charts/G02_v0.04_flow03.png)
 
 *Page references.* Illustrative case in §5. Rachel’s original test covered one assigned staff account in a test environment. Thomas decides what that result supports. Marcus decides what eligible copy may be published.
 
@@ -226,6 +226,6 @@ Marketing proposes that only authorized hotel staff can view the property’s in
 
 The new form adds a recipient. I open a linked review for that version and check policy permission separately from actual delivery.
 
-![Case 2 · The form sends the inquiry to a new recipient](../Flow%20Charts/G02_v0.04_flow04.png)
+![Case 2 · The form sends the inquiry to a new recipient](../Employee%20Charters/Flow%20Charts/G02_v0.04_flow04.png)
 
 *Page references.* Illustrative case in §5. The old route can continue while its approved scope, live version and evidence still match. If the proposed use requires new permission, Victor takes it through Maya to the Founder. A technical retest supplies delivery evidence.
