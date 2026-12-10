@@ -1,4 +1,4 @@
-Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/Charter_Repository_Guide_v0.124.md). Filing instructions in the dated entries below describe the earlier layout.
+Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/Charter_Repository_Guide_v0.124.md). Filing instructions in the dated entries below describe the earlier layout.
 
 # Sales department dossier follow-up
 
@@ -10,7 +10,7 @@ When a replacement Sales charter or dossier is published, the publishing owner c
 
 [Recommended tests and full-team retests, Sales issue #2](https://github.com/SiteSeeAI/Employee-Charters/issues/2)
 
-Add Sales test recommendations and retest results to this issue as the department dossier develops. The first entries are drawn from [Anika Shah’s full-team test notes](../Recommended%20Tests/S05_Full_Team_Test_Notes.md). Further individual testing was deferred on 3 December 2026.
+Add Sales test recommendations and retest results to this issue as the department dossier develops. The first entries are drawn from [Anika Shah’s full-team test notes](../Recommend%20Tests/S05_Full_Team_Test_Notes.md). Further individual testing was deferred on 3 December 2026.
 
 [Sales charter verification and four-pass reviews](Employee%20review%20register.md) records this review sequence and links the individual findings and editable copies.
 
