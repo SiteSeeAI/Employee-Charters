@@ -2,7 +2,7 @@
 
 ## From signed order to accepted delivery
 
-**Pending Founder Approval** • Department charter • 10 December 2026
+**Founder Approved for Role Design** • Department charter • 10 December 2026
 
 A Real Estate client must be able to open the digital replica, photographs or video it bought for the right property. A hotel must be able to use its immersive property experience and get a correction from the same service owner. Elena Brooks, Chief Operating Officer, is accountable to Maya Bennett for that outcome. Real Estate is the first implementation workflow. Hospitality is the growth priority.
 
@@ -162,7 +162,7 @@ A Real Estate client must be able to open the digital replica, photographs or vi
 
 **Authority.** Charter Program Blueprint v0.14, communication rules and “Standing decision procedure.” Sales v0.14 §11, Founder decisions of 5 December. Architecture v1.6 §§4–5, 9, 11 and Appendix A. Shared Handoff Register, 9 December receiving entries.
 
-[Charter Program Blueprint v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Charter_Program_Blueprint_v0.14.md) · [Sales v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.14.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
+[Charter Program Blueprint v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Charter_Program_Blueprint_v0.14.md) · [Sales v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.14.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
 
 *Page note. CST = SiteSee Central customer calendar. Internal deadlines use elapsed hours.*
 
@@ -185,7 +185,7 @@ Each named reference identifies one transfer. At acceptance the named recipient 
 
 **Source and limits.** Sales v0.14, signed-scope and pricing procedures. Photographer Commitment v0.07 §§2–6. Blueprint §§1–2. “Billing intake” and “Fulfillment intake” reuse the shared register. Changed Sales or Finance counterpart wording requires the receiving supervisor’s recorded review.
 
-[Sales v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.14.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md) · [Photographer commitments v0.07](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/SiteSee_SAL-001_Photographer_Commitment_Policy_v0.07.docx)
+[Sales v0.14](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.14.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md) · [Photographer commitments v0.07](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/SiteSee_SAL-001_Photographer_Commitment_Policy_v0.07.docx)
 
 ---
 
@@ -227,7 +227,7 @@ Each named reference identifies one transfer. At acceptance the named recipient 
 
 **Repair ownership.** A failed capture returns through Beatrice. A photo, cut, model mapping or packaging defect goes to Vivian, Devin, Farah or Nathan respectively. Priya assigns one source owner, and a new candidate returns through the same named production and inspection transfers. Product owns acceptance criteria. Send unclear or changed criteria to the Product owner before claiming a pass. Manual v1.9, Production and Quality team; Blueprint §3.
 
-[Approved Operations Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
+[Approved Operations Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
 
 ---
 
@@ -248,7 +248,7 @@ Each named reference identifies one transfer. At acceptance the named recipient 
 
 **Source and limits.** Manual v1.9, named Operations profiles. Architecture v1.6 Appendix A. Governance and Risk v0.06 §4. Blueprint §§3 and 7. A restricted customer-information report follows its separate Governance record and authorized route.
 
-[Client action links v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/SiteSee_GOV-003_Client_Action_Links_v0.00.docx) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md) · [Corporate usage policy v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/OP%20BLUE%20OCEAN%20%E2%80%94%20GOV-008%20Corporate%20Usage%20Policy%20v0.01.docx)
+[Client action links v0.00](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/SiteSee_GOV-003_Client_Action_Links_v0.00.docx) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md) · [Corporate usage policy v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/OP%20BLUE%20OCEAN%20%E2%80%94%20GOV-008%20Corporate%20Usage%20Policy%20v0.01.docx)
 
 ---
 
@@ -271,7 +271,7 @@ Each named reference identifies one transfer. At acceptance the named recipient 
 
 **Authority.** Operations Blueprint §§6–8. Governance and Risk v0.06 §4, controlled publication and implementation closure. Employee Manual v1.9, Renee, Isaac and Yara profiles. Initial Reporting of Customer Information Incidents v0.01 §§1–3.
 
-[Approved Operations Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) · [Customer information incidents v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/OP%20BLUE%20OCEAN%20%E2%80%94%20Initial%20Reporting%20of%20Customer%20Information%20Incidents%20v0.01.docx) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
+[Approved Operations Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) · [Customer information incidents v0.01](https://github.com/SiteSeeAI/SiteSee-Corporate-Policy/blob/main/OP%20BLUE%20OCEAN%20%E2%80%94%20Initial%20Reporting%20of%20Customer%20Information%20Incidents%20v0.01.docx) · [Shared handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md)
 
 ---
 
@@ -345,13 +345,13 @@ Each named reference identifies one transfer. At acceptance the named recipient 
 
 **Elena reviews the whole handoff.** For each property, measure elapsed time from signature to customer-accepted delivery. Show open work and time waiting by owner. Mateo reviews intake time, first-delivery acceptance and return reasons with Sales. Priya reviews first-pass customer-view results, defects by source and hours of rework. Grace reviews repeat failures and overdue training. Use the records to change the assigned correction or training. Establish a baseline before proposing numeric targets.
 
-**Operations checkpoint.** Keep issue #38 open. Record Mateo’s exact-version receipt of the 9 December packet (ledger checks v0.02, Finance v0.06, Elise v0.03, Operations v0.03, paper retest v0.01). Separately reconcile current ledger checks v0.03, Finance v0.07, Elise v0.04 and this proposed Operations v0.04. Elena accepts or returns the actual receiving evidence, records the reason, next owner and dated update. The Founder’s 8 December scoped agreement decision remains in Mateo’s pending charter. Do not infer employee or supervisor receipt from filing.
+**Operations checkpoint.** Keep issue #38 open. Record Mateo’s exact-version receipt of the 9 December packet (ledger checks v0.02, Finance v0.06, Elise v0.03, Operations v0.03, paper retest v0.01). Separately reconcile current ledger checks v0.03, Finance v0.07, Elise v0.04 and approved Operations v0.04. Elena accepts or returns the actual receiving evidence, records the reason, next owner and dated update. The Founder’s 8 December scoped agreement decision remains in Mateo’s pending charter. Do not infer employee or supervisor receipt from filing.
 
 **Finance and executive checkpoints.** Under issue #7, Daniel verifies Finance evidence. Simone Carter, Elena and Daniel record their own receiving dispositions. Maya verifies the executive handoffs. Before activation, test the configured scoped status view, access revocation, actual payment and reversal effects, concurrent booking claims, uncertain sends, customer-view permissions and end-to-end recovery. Qualification, named permissions, tested integrations and the separate Founder activation decision remain open.
 
-**Document control.** The parent is Blueprint v0.00, approved for role design 10 December. The department baseline is v0.03 on main. Each individual charter inherits only adopted authority. Register the Founder’s charter disposition by exact version and date, including partial decisions and conditions. Renee publishes approved versions. Grace closes implementation on receiving supervisors’ evidence, and Arthur links closure to the policy decision. Keep the original test return, known failures, corrected model, full regression and fresh blind results together with their versions.
+**Document control.** The parent is Blueprint v0.00, approved for role design 10 December. The drafting baseline was v0.03 on main. Each individual charter inherits only adopted authority. Register the Founder’s charter disposition by exact version and date, including partial decisions and conditions. Renee publishes approved versions. Grace closes implementation on receiving supervisors’ evidence, and Arthur links closure to the policy decision. Keep the original test return, known failures, corrected model, full regression and fresh blind results together with their versions.
 
-**Status submitted for review.** The decision charts that follow are part of this charter. Council review of the blueprint and software design-test results provide review evidence. Elena’s acceptance, independent configured receiving tests, individual grants and live activation require separate records. Outstanding tests and dispositions accompany the final cross-department packet for Sandwich Engineering.
+**Founder disposition, 10 December 2026.** The Operating Founder approved v0.04 for department role design after the 662/662 blind holdout. The decision charts form part of the approved charter. Council review of the blueprint and software design-test results provide review evidence. Elena’s acceptance, independent configured receiving tests, individual grants and live activation require separate records. Outstanding tests and dispositions accompany the final cross-department packet for Sandwich Engineering.
 
 **Authority.** Team Charter Blueprint v0.15 and Charter Program Blueprint v0.14. Governance and Risk v0.06 §4. Operations receiving checkpoint v0.01 and Finance dossier v0.01, issue #7. Founder’s 10 December Operations decision.
 
