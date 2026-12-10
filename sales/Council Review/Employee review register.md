@@ -1,4 +1,4 @@
-Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/MD%20Files/Charter_Repository_Guide_v0.124.md). Filing instructions in the dated entries below describe the earlier layout.
+Current filing instructions are in the [charter repository guide](https://github.com/SiteSeeAI/Employee-Charters/blob/main/charter-program/Archive/Charter_Repository_Guide_v0.124.md). Filing instructions in the dated entries below describe the earlier layout.
 
 # Sales charter verification and four-pass reviews
 

@@ -4,7 +4,7 @@
 
 Anthony Mercer alone contacts the payer about a collection. Sales records the inquiry and routes it to him. If Anthony is unavailable, the notice waits on the original obligation. Only an authorized Finance verifier checks the underlying ledger, both at preparation and immediately before contact. Anthony checks the verified result for his assigned obligation. A settled demand is suppressed, and uncertain payment application remains with Elise. Ordinary billing, commercial and service contacts retain their separate instructions.
 
-[Sales charter v0.14](00_Sales_Charter_v0.14.md) · [Editable dossier v0.06](../Department%20Charter/00_FULL_APPROVED_Sales_Department_Dossier_v0.06.docx)
+[Sales charter v0.14](00_Sales_Charter_v0.14.md) · [Editable dossier v0.06](../Employee%20Charters/00_FULL_APPROVED_Sales_Department_Dossier_v0.06.docx)
 
 ## Sales replies during closure and executed-contract withdrawal · 5 December 2026
 
