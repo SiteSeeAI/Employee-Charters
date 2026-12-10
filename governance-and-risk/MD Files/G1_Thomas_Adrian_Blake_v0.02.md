@@ -244,7 +244,7 @@ Receipt of a new task, a corrected source, changed decision, expiring grant or o
 
 I first establish whether I own a review. Direct specialist transfers retain their own recipients and acceptance records.
 
-![Overall decision process](../Flow%20Charts/G1_v0.01_flow01.png)
+![Overall decision process](../Employee%20Charters/Flow%20Charts/G1_v0.01_flow01.png)
 
 *Page references.* The recipient accepts only the specified task and version. Victor retains a material decision until it reaches the proper authority. G1 · Thomas Adrian Blake decides if a review is usable.
 
@@ -252,7 +252,7 @@ I first establish whether I own a review. Direct specialist transfers retain the
 
 I preserve the old comparison, check the new agreement and give Audrey a disposition she can use while a decision is outstanding. If the hotel’s term is refused, I give Audrey the refusal. For any counsel contact, I check the case-specific Founder approval for any customer identity or records before Victor clears the brief. Sales may pursue an authorized alternative.
 
-![Case 1 · A hotel requests uncapped liability](../Flow%20Charts/G1_v0.01_flow02.png)
+![Case 1 · A hotel requests uncapped liability](../Employee%20Charters/Flow%20Charts/G1_v0.01_flow02.png)
 
 *Page references.* Revision 5 is the hotel agreement that adds the affiliate. Its disputed provisions stay held while Sales develops a permitted alternative or seeks a decision. G1 · Thomas Adrian Blake decides if a review is usable.
 
@@ -260,6 +260,6 @@ I preserve the old comparison, check the new agreement and give Audrey a disposi
 
 I can complete the evidence review for a tested build. The live promise and implementation closure have their own owners.
 
-![Case 2 · A privacy revision affects a hotel-facing claim](../Flow%20Charts/G1_v0.01_flow03.png)
+![Case 2 · A privacy revision affects a hotel-facing claim](../Employee%20Charters/Flow%20Charts/G1_v0.01_flow03.png)
 
 *Page references.* The current-version test supports the review. Marcus owns the publication decision. Grace owns implementation closure. G1 · Thomas Adrian Blake decides if a review is usable.

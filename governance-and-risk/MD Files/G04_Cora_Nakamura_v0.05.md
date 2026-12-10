@@ -191,24 +191,24 @@ Maintain and resume. Arthur links policy changes. Renee Walker (O11) identifies 
 
 ### Overall decision process
 
-![Overall decision process](../Flow%20Charts/G04_v0.04_flow01.png)
+![Overall decision process](../Employee%20Charters/Flow%20Charts/G04_v0.04_flow01.png)
 
 *Page references.* Thomas checks the internal brief. Victor decides whether to clear the external packet within the Founder’s mandate.
 
 ### Handoffs and returns
 
-![Handoffs and returns](../Flow%20Charts/G04_v0.04_flow02.png)
+![Handoffs and returns](../Employee%20Charters/Flow%20Charts/G04_v0.04_flow02.png)
 
 *Page references.* Cora resolves an uncertain send and preserves counsel’s original reply. Thomas accepts the exchange. Victor assesses the advice for the business owner.
 
 ### Case 1 · A hotel requests uncapped liability
 
-![Case 1 · A hotel requests uncapped liability](../Flow%20Charts/G04_v0.04_flow03.png)
+![Case 1 · A hotel requests uncapped liability](../Employee%20Charters/Flow%20Charts/G04_v0.04_flow03.png)
 
 *Page references.* H-17 is the hotel matter. Cora uses the authorized lawyer and original fee ceiling. Audrey receives Thomas’s assessed disposition on revision 4.
 
 ### Case 2 · A revised draft exceeds the fee ceiling
 
-![Case 2 · A revised draft exceeds the fee ceiling](../Flow%20Charts/G04_v0.04_flow04.png)
+![Case 2 · A revised draft exceeds the fee ceiling](../Employee%20Charters/Flow%20Charts/G04_v0.04_flow04.png)
 
 *Page references.* The original $2,000 ceiling and revised $2,600 projected total determine whether the expanded referral must wait. Maya records the Founder’s answer before Victor can clear an expanded send.
