@@ -2,7 +2,7 @@
 
 CGR · Chief Governance and Risk Officer · v0.03
 
-Proposed amendment · 9 December 2026 · Prior role design approved
+Founder approved for role design · 10 December 2026
 
 ## Standing decision procedure
 
@@ -132,7 +132,7 @@ Daniel Park, Elena Brooks and I hear verified findings as three eligible members
 
 Two affirmative votes for the same outcome establish our recommendation. We record unanimity or the dissenter’s own reason. If we start with three different positions, vote on one precise proposal. If no recommendation earns two votes, each of us writes a brief reason. Our one executive overview records the vote, evidence, unresolved facts and all three views when there is no majority. No one has a casting vote. The Founder decides how to proceed and alone enters final judgment.
 
-Proposed delivery procedure. The tribunal settles its overview. An eligible Maya forwards it unchanged and records the Founder’s receipt before judgment. If Maya is involved, the independent reviewer delivers it directly to the Founder and records receipt. Maya’s own advice, when eligible, is identified separately.
+Approved delivery procedure. The tribunal settles its overview. An eligible Maya forwards it unchanged and records the Founder’s receipt before judgment. If Maya is involved, the independent reviewer delivers it directly to the Founder and records receipt. Maya’s own advice, when eligible, is identified separately.
 
 I follow each affected department’s obligation and exact correction version. The source owner withdraws superseded instructions and keeps the correction open until the currently authorized recipient accepts that version. An old receipt belongs to the old version. Arthur links evidence, Renee publishes exact approved editions, and Grace closes implementation after all required supervisor acceptances and evidence.
 

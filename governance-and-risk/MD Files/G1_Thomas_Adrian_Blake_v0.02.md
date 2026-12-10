@@ -2,7 +2,7 @@
 
 G1 · Governance Review Manager · v0.02
 
-Proposed amendment · 9 December 2026 · Pending Founder adoption
+Founder approved for role design · 10 December 2026
 
 ## Standing decision procedure
 

@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Cora Nakamura
 
-G04 · Counsel Coordination Specialist · v0.05<br>Proposed amendment · 9 December 2026 · Pending Founder adoption
+G04 · Counsel Coordination Specialist · v0.05<br>Founder approved for role design · 10 December 2026
 
 ## Standing decision procedure
 

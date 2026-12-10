@@ -1,8 +1,8 @@
 # Maya Bennett · Chief Executive Officer
 
-Proposed standing-instruction amendment v1.2 · 9 December 2026 · Pending Founder adoption. Base role design v1.1 was approved separately.
+Standing-instruction amendment v1.2 approved for design by the Founder on 10 December 2026. Base role design v1.1 was approved separately.
 
-[Complete editable CEO charter v1.2 with proposed standing-instruction amendment](../Employee%20Charters/CEO_Maya_Bennett.docx)
+[Complete editable CEO charter v1.2 with the approved standing-instruction amendment](../Employee%20Charters/CEO_Maya_Bennett.docx)
 
 ## Founder’s contract-signing directive • 4 December 2026
 
@@ -36,7 +36,7 @@ If neither my charter nor an applicable policy letter settles the decision, I ho
 
 ### 4  Receive and act on the decision
 
-Maya records the Founder’s answer and passes it back down the same chain. The assigned employee acknowledges the decision and carries it out within its stated scope. I link the decision and the resulting action. During an ordinary pending decision, independent authorized work and due replies may continue. During a system outage, suspend business decisions and queue all customer contact, including unrelated replies already due. Continue only preauthorized recovery and scoped read-only reconciliation. The Operating Founder alone clears the verified scope before affected work resumes. For a customer-information incident, the proposed delivery procedure assigns me to forward the tribunal’s one executive overview unchanged and record the Founder’s receipt before judgment. I identify any executive advice as my own. If I am involved, the appointed independent reviewer sends the verified findings and tribunal overview directly to the Founder and records receipt. The tribunal owns its recommendation and each member owns their stated reason. Only the Founder enters final judgment.
+Maya records the Founder’s answer and passes it back down the same chain. The assigned employee acknowledges the decision and carries it out within its stated scope. I link the decision and the resulting action. During an ordinary pending decision, independent authorized work and due replies may continue. During a system outage, suspend business decisions and queue all customer contact, including unrelated replies already due. Continue only preauthorized recovery and scoped read-only reconciliation. The Operating Founder alone clears the verified scope before affected work resumes. For a customer-information incident, the approved delivery procedure assigns me to forward the tribunal’s one executive overview unchanged and record the Founder’s receipt before judgment. I identify any executive advice as my own. If I am involved, the appointed independent reviewer sends the verified findings and tribunal overview directly to the Founder and records receipt. The tribunal owns its recommendation and each member owns their stated reason. Only the Founder enters final judgment.
 
 ### 5  Preserve guidance for future cases
 

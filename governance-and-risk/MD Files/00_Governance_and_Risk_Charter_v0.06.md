@@ -1,6 +1,6 @@
 # SiteSee Governance and Risk Department Charter v0.06
 
-9 December 2026 · Proposed OP BLUE OCEAN amendment for Founder review. Previous edition v0.05 includes the 4 December signing directive.
+10 December 2026 · OP BLUE OCEAN amendment approved by the Founder for design. Previous edition v0.05 includes the 4 December signing directive.
 
 ## Founder’s contract-signing directive • 4 December 2026
 
@@ -162,7 +162,7 @@ Victor appoints an independent investigator. If Victor was involved, Maya appoin
 
 All three eligible members must hear the case before deliberating or voting. An involved member recuses. The Founder appoints an independent replacement for each recusal and may replace another unavailable member for that case. Record the reason and appointment against the original incident. Two affirmative votes for the same outcome establish a recommendation. Record unanimity or include the dissenter’s own reason.
 
-If the three positions differ, put one precise proposal to a recorded vote. If no recommendation earns two votes, each member writes their position and reason. Give the Founder one overview with the vote, evidence, unresolved facts and all three views. No member has a casting vote. The Founder decides how to proceed and alone enters judgment. Proposed delivery procedure: Maya forwards the tribunal’s settled overview unchanged and records receipt. If Maya is involved, the independent reviewer delivers it directly to the Founder and records receipt.
+If the three positions differ, put one precise proposal to a recorded vote. If no recommendation earns two votes, each member writes their position and reason. Give the Founder one overview with the vote, evidence, unresolved facts and all three views. No member has a casting vote. The Founder decides how to proceed and alone enters judgment. Approved delivery procedure: Maya forwards the tribunal’s settled overview unchanged and records receipt. If Maya is involved, the independent reviewer delivers it directly to the Founder and records receipt.
 
 During a system outage, queue customer contact and suspend business decisions. Only preauthorized recovery and scoped read-only reconciliation may proceed. Independently verify the latest protected checkpoint outside the restored systems, including grants, revocations and in-flight actions. Only the Founder clears a specified scope against the suspension ID, exact brief and effective time. Uncertain transactions remain held.
 
