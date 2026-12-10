@@ -1,8 +1,8 @@
 # SiteSee Employee Charter for Irene Castillo
 
 F01 · Ledger Specialist · v0.02  
-Finance Department Charter v0.07 · Proposed collection correction  
-Collections correction for review · Prior role design approved 7 December 2026
+Finance Department Charter v0.07 · Founder-approved collections correction  
+Founder Approved for Role Design · 7 December 2026 · Collections correction approved 9 December 2026
 
 ![Irene Castillo](../Flow%20Charts/F01-Irene/Irene.jpg)
 

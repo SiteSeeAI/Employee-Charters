@@ -1,5 +1,7 @@
 # Finance simulations
 
+The [current collections simulator](FIN-004-receiving/current/README.md) implements the Founder’s December 9 ruling. The earlier December 6 runner is retained for reproducing its dated results.
+
 Use the suite folders for their runners, specimens, frozen keys, first returns, corrections and scoring evidence. Each suite’s instructions give the working directory and reproduction commands.
 
 | Suite | Evidence |

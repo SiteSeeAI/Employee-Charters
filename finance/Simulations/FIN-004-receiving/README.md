@@ -1,5 +1,7 @@
 # FIN-004 receiving tests · 6 December 2026
 
+The [current collections simulator](current/README.md) implements the Founder’s December 9 ruling. The earlier December 6 runner is retained for reproducing its dated results.
+
 **Activation recommendation: hold.** On the first submission for each of 33 fresh synthetic cases, 24 passed, six produced a result contrary to the expected control, and three lacked required receiving evidence. All effects were confined to local models. A model result establishes neither a production defect nor a receiving supervisor’s acceptance.
 
 | Receiving area | Passed | Failed | Evidence missing | Total |

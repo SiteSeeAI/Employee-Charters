@@ -1,6 +1,6 @@
 # SiteSee Employee Charter for Samuel R. Turner
 F02 · Reconciliation Specialist · v0.02  
-Finance Department Charter v0.07 · Collection correction for review · Prior role design approved 9 December 2026
+Finance Department Charter v0.07 · Founder Approved for Role Design · Role and collections correction approved 9 December 2026
 ![Samuel R. Turner, Finance portrait](../Flow%20Charts/F02-Samuel/Samuel.jpg)
 
 ### 1  Position record
