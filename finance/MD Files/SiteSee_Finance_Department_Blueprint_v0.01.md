@@ -268,7 +268,7 @@ Use the Approved policy branch at the time of action. The dates below identify t
 
 [Sales Department Charter v0.12, §§1–4, 7 and 11](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.12.md)
 
-[Governance & Risk Department Charter v0.05, §§4–5 and signing directive of 4 December](https://github.com/SiteSeeAI/Employee-Charters/blob/main/governance-and-risk/MD%20Files/00_Governance_and_Risk_Charter_v0.05.md)
+[Governance & Risk Department Charter v0.05, §§4–5 and signing directive of 4 December](https://github.com/SiteSeeAI/Employee-Charters/blob/8257f3c10c35fff883c706f8aa427f9483301929/governance-and-risk/MD%20Files/00_Governance_and_Risk_Charter_v0.05.md)
 
 [Finance Department working draft v0.01, receiving procedure awaiting Daniel’s acceptance](../Archive/00_Finance_Charter_v0.01.md)
 
