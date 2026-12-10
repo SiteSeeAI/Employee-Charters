@@ -4,7 +4,7 @@ F01 · Ledger Specialist · v0.02
 Finance Department Charter v0.07 · Founder-approved collections correction  
 Founder Approved for Role Design · 7 December 2026 · Collections correction approved 9 December 2026
 
-![Irene Castillo](../Flow%20Charts/F01-Irene/Irene.jpg)
+![Irene Castillo](../Employee%20Charters/Flow%20Charts/F01-Irene/Irene.jpg)
 
 ## 1  Position record
 
@@ -30,7 +30,7 @@ I record observed events under the approved accounting method and post supported
 
 # My chain of command
 
-![My chain of command](../Flow%20Charts/F01-Irene/chain.png)
+![My chain of command](../Employee%20Charters/Flow%20Charts/F01-Irene/chain.png)
 
 ## Who owns the answer
 
@@ -334,7 +334,7 @@ If only the invoice is identified, I record the $400 reversal once. The group ha
 
 # Overall decision flow
 
-![Overall decision flow](../Flow%20Charts/F01-Irene/flow0.png)
+![Overall decision flow](../Employee%20Charters/Flow%20Charts/F01-Irene/flow0.png)
 
 - Check effective policy Irene receives source → Check business, account, obligation and prior entry.
 - Check business, account, obligation and prior entry → Evidence and authority?.
@@ -360,7 +360,7 @@ The case charts below expand the three intake paths. Every return keeps its orig
 
 # Case 1 · Confirmed provider payment
 
-![Case 1 · Confirmed provider payment](../Flow%20Charts/F01-Irene/flow1.png)
+![Case 1 · Confirmed provider payment](../Employee%20Charters/Flow%20Charts/F01-Irene/flow1.png)
 
 - Irene checks policy, payment and original obligation → What does the source prove?.
 - What does the source prove? (Uncertain) → Owen and Lydia verify the original attempt.
@@ -386,7 +386,7 @@ A replay links to the original movement. A second obligation and its own verifie
 
 # Case 2 · Verified receipt, allocation pending
 
-![Case 2 · Verified receipt, allocation pending](../Flow%20Charts/F01-Irene/flow2.png)
+![Case 2 · Verified receipt, allocation pending](../Employee%20Charters/Flow%20Charts/F01-Irene/flow2.png)
 
 - Check policy, bank and payer Record verified receipt once → Can Elise identify the invoice?.
 - Can Elise identify the invoice? (Unknown / different payer) → Elise investigates; keep the receipt on the actual payer’s account.
@@ -411,7 +411,7 @@ The booking and the collection task each require their own receipt. Mateo checks
 
 # Case 3 · Reversal after cutoff
 
-![Case 3 · Reversal after cutoff](../Flow%20Charts/F01-Irene/flow3.png)
+![Case 3 · Reversal after cutoff](../Employee%20Charters/Flow%20Charts/F01-Irene/flow3.png)
 
 - Samuel finds reversal Helen assigns Irene → Irene checks source and time Refresh and link original posting.
 - Irene checks source and time Refresh and link original posting (Source uncertain) → Samuel verifies uncertainty Helen assigns the discrepancy.

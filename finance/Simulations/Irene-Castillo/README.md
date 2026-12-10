@@ -63,6 +63,6 @@ Finance Department Charter v0.05, Cases 1–3 and “Two checks before the next 
 - [Final blind score sheet with all 51 observations](Final-blind-score.json).
 - [Posting controls, concurrent writes and Founder/report channel evidence](Posting-and-report-controls.zip). Independently sealed supplement scored 10/11 initially and 11/11 after adding a second connection posting the same movement between checks. The included 59 internal readback checks are a separate verification.
 - [Multi-period report repair, trial, independent regression and exact inputs](Multiple-period-regression.zip). Revision 4 chose the most recent issued report and passed 5/9. Its successor chose the effective period, preserved four reports and flagged two carry-forwards, passing 9/9. Its separate unchanged-key regression after unblinding was 51/51.
-- [Council review](../../Council%20Review/F01%20Castillo%20Irene%20Council%20Review%20v0.000.docx) and [deferred tests](../../Recommended%20Tests/F01-Irene-Castillo.md). [Finance issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
+- [Council review](../../Council%20Review/F01%20Castillo%20Irene%20Council%20Review%20v0.000.docx) and [deferred tests](../../Recommend%20Tests/F01-Irene-Castillo.md). [Finance issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7).
 
 The legacy F02 prefix inside generated run IDs identifies a fixture. Irene's employee ID is F01. The simulated March 2027 dates exercise reporting boundaries, and all monetary amounts and decisions in those fixtures are synthetic.

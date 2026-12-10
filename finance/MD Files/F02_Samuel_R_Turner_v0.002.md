@@ -1,7 +1,7 @@
 # SiteSee Employee Charter for Samuel R. Turner
 F02 · Reconciliation Specialist · v0.02  
 Finance Department Charter v0.07 · Founder Approved for Role Design · Role and collections correction approved 9 December 2026
-![Samuel R. Turner, Finance portrait](../Flow%20Charts/F02-Samuel/Samuel.jpg)
+![Samuel R. Turner, Finance portrait](../Employee%20Charters/Flow%20Charts/F02-Samuel/Samuel.jpg)
 
 ### 1  Position record
 
@@ -54,7 +54,7 @@ Maya initiates SMS first and immediately duplicates by email with the same restr
 ## Who receives my recommendation
 
 My routine reconciliation goes directly to Helen. She supplies Miles with accepted balances and each open difference. A financial decision begins with me and follows the chain below immediately. The Founder’s dated answer returns through the same people.
-![My reporting line](../Flow%20Charts/F02-Samuel/chain.png)
+![My reporting line](../Employee%20Charters/Flow%20Charts/F02-Samuel/chain.png)
 
 ### A decision with a deadline
 
@@ -241,7 +241,7 @@ I check all required accounts, feeds, pages, opening/closing balances and outsta
 *Decision flowcharts · Reconciliation*
 
 ## Overall decision flow
-![Decision flowcharts · Reconciliation](../Flow%20Charts/F02-Samuel/flow0.png)
+![Decision flowcharts · Reconciliation](../Employee%20Charters/Flow%20Charts/F02-Samuel/flow0.png)
 - Check current policy and task version → Samuel retrieves ledger, bank and processor.
 - Samuel retrieves ledger, bank and processor → Do identities, periods, totals and rows agree?.
 - Do identities, periods, totals and rows agree? → Helen accepts the supported scope (All match).
@@ -267,7 +267,7 @@ Helen can accept verified balances while assigning each remaining difference. A 
 *Decision flowcharts · Worked case 1*
 
 ## Case 1 · Hotel receipt reconciled
-![Decision flowcharts · Worked case 1](../Flow%20Charts/F02-Samuel/flow1.png)
+![Decision flowcharts · Worked case 1](../Employee%20Charters/Flow%20Charts/F02-Samuel/flow1.png)
 - Check policy; identify hotel, invoice and currency → Samuel traces $1,500 gross, $15 fee, $1,485 net.
 - Samuel traces $1,500 gross, $15 fee, $1,485 net → Is the second receipt independently identified?.
 - Is the second receipt independently identified? → Preserve both hotels and each credit (Distinct references).
@@ -290,7 +290,7 @@ Each hotel retains the gross credit supported by its own evidence. Where a split
 *Decision flowcharts · Worked case 2*
 
 ## Case 2 · One receipt, two installments
-![Decision flowcharts · Worked case 2](../Flow%20Charts/F02-Samuel/flow2.png)
+![Decision flowcharts · Worked case 2](../Employee%20Charters/Flow%20Charts/F02-Samuel/flow2.png)
 - Check policy; compare both $1,200 entries → How many independently supported movements?.
 - How many independently supported movements? → Two references and two debits: keep both (Two distinct payments).
 - How many independently supported movements? → One debit: Samuel identifies the duplicate (One reused reference).
@@ -312,7 +312,7 @@ One receipt supports one movement. Two distinct settled installments survive. I 
 *Decision flowcharts · Worked case 3*
 
 ## Case 3 · The 09:00 report
-![Decision flowcharts · Worked case 3](../Flow%20Charts/F02-Samuel/flow3.png)
+![Decision flowcharts · Worked case 3](../Employee%20Charters/Flow%20Charts/F02-Samuel/flow3.png)
 - Check policy; inventory every required source → Samuel confirms each account, period and balance.
 - Samuel confirms each account, period and balance → Is every required source complete and matched?.
 - Is every required source complete and matched? → Helen gives Miles verified totals or verified zero (Yes, including holidays).

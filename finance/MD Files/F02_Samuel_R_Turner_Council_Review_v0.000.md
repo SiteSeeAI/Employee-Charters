@@ -70,4 +70,4 @@ Approved Corporate Policy branch, 7 December 2026, revision 0e0d940. Finance v0.
 
 **Page key.** FIN-001 — photography holds and electronic payments · FIN-002 — Founder financial authority and daily reporting · FIN-003 — customer collection notices · FIN-004 — two ledger checks and release safeguards · GOV-001 — coworker review and decision escalation
 
-[Full policy review](F02_Samuel_R_Turner_Policy_Review_v0.000.md) · [Simulation evidence](../Simulations/F02-Samuel/) · [Final Finance dossier checkpoints](../Recommended%20Tests/F02_Samuel_R_Turner.md)
+[Full policy review](F02_Samuel_R_Turner_Policy_Review_v0.000.md) · [Simulation evidence](../Simulations/F02-Samuel/) · [Final Finance dossier checkpoints](../Recommend%20Tests/F02_Samuel_R_Turner.md)

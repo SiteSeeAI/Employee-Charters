@@ -4,7 +4,7 @@ F1 · Accounting and Revenue Manager · v0.01
 
 Parent Finance Department Charter v0.05 · Founder Approved for Role Design · 9 December 2026
 
-![Helen Marshall](../Flow%20Charts/F1-Helen/Helen.jpg)
+![Helen Marshall](../Employee%20Charters/Flow%20Charts/F1-Helen/Helen.jpg)
 
 ### 1  Position record
 
@@ -30,7 +30,7 @@ I accept an independently supported balance at the stated account, currency, per
 
 ## Who answers to whom
 
-![Who answers to whom](../Flow%20Charts/F1-Helen/chain.jpg)
+![Who answers to whom](../Employee%20Charters/Flow%20Charts/F1-Helen/chain.jpg)
 
 Daniel assigns and reviews my management work. I assign separate posting, comparison, billing and collections tasks. A financial decision travels through Daniel and Maya to the Operating Founder. I follow the exact decision back to its originator and to each affected recipient through that person’s authorized view.
 
@@ -312,7 +312,7 @@ Miles links the later correction to the dated original, showing before, after, r
 
 ## Overall decision flow
 
-![Overall decision flow](../Flow%20Charts/F1-Helen/flow0.png)
+![Overall decision flow](../Employee%20Charters/Flow%20Charts/F1-Helen/flow0.png)
 
 - Helen checks current policy, evidence and task → Facts, defect or financial choice? (Intake).
 - Facts, defect or financial choice? → Source owner corrects; Helen rechecks (Defect).
@@ -339,7 +339,7 @@ I check the current policy at each transaction. The receipt names the scope and 
 
 ## Case 1 · Deposit allocation
 
-![Case 1 · Deposit allocation](../Flow%20Charts/F1-Helen/flow1.png)
+![Case 1 · Deposit allocation](../Employee%20Charters/Flow%20Charts/F1-Helen/flow1.png)
 
 - Irene records cash once; Samuel reconciles → Elise proposes split; Helen routes to Founder through Daniel and Maya (Unapplied).
 - Elise proposes split; Helen routes to Founder through Daniel and Maya → Maya returns dated decision to Elise through Daniel and Helen (Personal decision).
@@ -366,7 +366,7 @@ Finance retains the amounts and decision. Mateo checks the assigned order, depos
 
 ## Case 2 · Payment before a reminder
 
-![Case 2 · Payment before a reminder](../Flow%20Charts/F1-Helen/flow2.png)
+![Case 2 · Payment before a reminder](../Employee%20Charters/Flow%20Charts/F1-Helen/flow2.png)
 
 - Anthony prepares one verified obligation → Anthony refreshes restricted result and payer-specific link (Eligible business window).
 - Anthony refreshes restricted result and payer-specific link → Anthony blocks affected send; Elise investigates; Irene records verified cash once (Possible receipt).
@@ -389,7 +389,7 @@ Anthony stops a queued demand as soon as the final check fails. A retry reconcil
 
 ## Case 3 · Equal and opposite errors
 
-![Case 3 · Equal and opposite errors](../Flow%20Charts/F1-Helen/flow3.png)
+![Case 3 · Equal and opposite errors](../Employee%20Charters/Flow%20Charts/F1-Helen/flow3.png)
 
 - 08:50: Samuel identifies two hotel errors → Helen accepts cash; Elise sets collection and order holds (Verified bank cash).
 - Helen accepts cash; Elise sets collection and order holds → Anthony blocks queued notice; Mateo blocks affected booking (Affected queues).

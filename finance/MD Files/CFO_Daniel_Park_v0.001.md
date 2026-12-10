@@ -6,7 +6,7 @@
 
 # SiteSee Employee Charter for Daniel Park
 
-![Daniel Park, official Employee Manual portrait](../Flow%20Charts/CFO-Daniel/Daniel.jpg)
+![Daniel Park, official Employee Manual portrait](../Employee%20Charters/Flow%20Charts/CFO-Daniel/Daniel.jpg)
 
 **1  Position record**
 
@@ -40,7 +40,7 @@ Helen accepts the independent accounting evidence or names each unresolved diffe
 
 Helen’s filed v0.01 records Founder approval for role design on 9 December after 152/152 checks in 32 cases. Owen’s filed v0.01 and the Founder’s decision of 9 December record approval for role design after the 190/190 focused retest across 20 cases. His conditions carry the open tests into the final dossier, with live activation held. I own both managers’ qualification and Finance receiving evidence.
 
-![My chain of command](../Flow%20Charts/CFO-Daniel/chain.jpg)
+![My chain of command](../Employee%20Charters/Flow%20Charts/CFO-Daniel/chain.jpg)
 
 *Authority and evidence.* Structure v2.4, “Finance reporting register.” Helen v0.01, approval record and blind retest. Owen v0.01, Word approval of 9 December and focused scorecard. Charter Register v0.137, Owen approval entry. Finance test issue 7, 9 December entries.
 
@@ -386,7 +386,7 @@ I inspect the actual last successfully covered event interval for every required
 
 My verified report and an urgent financial choice can proceed at the same time. A signed report and a frozen decision brief each keep their own immutable issued content, owner and receipts. Maya receipts each version separately. The return path ends with the person who can act and independent evidence of the result.
 
-![Overall decision flow](../Flow%20Charts/CFO-Daniel/overall.png)
+![Overall decision flow](../Employee%20Charters/Flow%20Charts/CFO-Daniel/overall.png)
 
 - Helen or Owen sends accepted work → Daniel checks source and signs scope
 - Daniel checks source and signs scope → Maya delivers report or issues brief
@@ -417,7 +417,7 @@ My verified report and an urgent financial choice can proceed at the same time. 
 
 Preserve the original version, separate channel results and next-update owner. A late source creates a separately verified, linked correction for each affected report subscriber. The prior link retains the earlier issued content with its superseded status. If a decision becomes urgent, start the separate Founder financial decision route.
 
-![Missing processor statement](../Flow%20Charts/CFO-Daniel/case1.png)
+![Missing processor statement](../Employee%20Charters/Flow%20Charts/CFO-Daniel/case1.png)
 
 - Miles assembles previous Central day → Owen checks, Daniel verifies bank evidence
 - Owen checks, Daniel verifies bank evidence → Processor source complete?
@@ -446,7 +446,7 @@ Preserve the original version, separate channel results and next-update owner. A
 
 The clock runs from Beatrice’s original verified completion. Expense or unmatched prior debit holds execution. A single fee-only exception must bind the exact installment and verified signed terms. A refusal or return keeps Owen tracking the payable and the existing deadline. Receipt at destination requires its own evidence.
 
-![Provider deadline and uncertain submission](../Flow%20Charts/CFO-Daniel/case2.png)
+![Provider deadline and uncertain submission](../Employee%20Charters/Flow%20Charts/CFO-Daniel/case2.png)
 
 - Beatrice records completion and assets → David checks accepted signed terms and prior effects
 - David checks accepted signed terms and prior effects → **Present evidence and gaps** → Maya seeks exact Founder disposition
@@ -477,7 +477,7 @@ The clock runs from Beatrice’s original verified completion. Expense or unmatc
 
 If the Founder defers, Miles provides conditional comparisons. When all four authenticated terms and complete source coverage are present, Miles rebuilds from eligible events and I verify that version. Maya delivers the corrected interim and full-cutoff records to their respective subscribers, retaining each predecessor. In both routes the full January close reconciles the additional day and later corrections.
 
-![The January assessment and its correction](../Flow%20Charts/CFO-Daniel/case3.png)
+![The January assessment and its correction](../Employee%20Charters/Flow%20Charts/CFO-Daniel/case3.png)
 
 - Maya authenticates four Founder terms → Decision and source intervals complete?
 - Decision and source intervals complete? → **Incomplete, stale or conflict** → Daniel qualifies figures, Maya requests decision or evidence
