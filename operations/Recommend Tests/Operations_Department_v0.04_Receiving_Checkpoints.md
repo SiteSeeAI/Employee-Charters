@@ -1,6 +1,6 @@
 # Operations Department Charter v0.04 · Final cross-department review packet
 
-10 December 2026. Blueprint v0.00 and both design decisions are Founder Approved for Role Design. Department Charter v0.04 awaits its own decision. Live activation is on hold. This register accompanies the [scored simulations](../Simulations/Department-v0.04/Scorecard.md) and the [department charter](../MD%20Files/00_Operations_Charter_v0.04.md).
+10 December 2026. Blueprint v0.00 and both design decisions are Founder Approved for Role Design. The Operating Founder also approved Department Charter v0.04 for role design on 10 December 2026. Live activation is on hold. This register accompanies the [scored simulations](../Simulations/Department-v0.04/Scorecard.md) and the [department charter](../MD%20Files/00_Operations_Charter_v0.04.md).
 
 | Receiving decision | Owner who supplies the evidence | Evidence the receiving owner must see | Authorized disposition |
 | --- | --- | --- | --- |
