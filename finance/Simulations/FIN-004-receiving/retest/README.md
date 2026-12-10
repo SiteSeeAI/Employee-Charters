@@ -1,5 +1,7 @@
 # FIN-004 corrected receiving simulation · 6 December 2026
 
+The [current collections simulator](../current/README.md) implements the Founder’s December 9 ruling. The earlier December 6 runner is retained for reproducing its dated results.
+
 Activation remains on hold. The corrected receiving model passed all 33 original cases (121 checks) using the unchanged original and supplemental keys. Its first blind return on 11 fresh cases passed all 35 checks. The earlier 24/33 result remains the historical first run.
 
 The model now promotes a matching customer report to one verified receipt and identifies a posting by source account and reference. It claims the initial notice once per invoice obligation across queue identities and dispute changes. Dispatch requires affirmative evidence for authority, time window, feed freshness and the payment link. A stale feed or returned scope holds an order. The simulated scheduling receiver stores one assignment to Aaron for each released order and returns the same receipt on replay. An eligibility-only inquiry cannot create an assignment. Pending payment holds record Elise and a next-update time. The one-hour follow-up in this simulation is an example appointment. Each open dispute retains its opening time through intervening edits.
