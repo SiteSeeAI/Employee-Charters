@@ -1,0 +1,5 @@
+# Operations department revision · 10 December 2026
+
+**10 December 2026.** Operations Blueprint v0.00 and both recommended design decisions were approved. Operations Department Charter v0.04 is Pending Founder Approval. The final blind holdout passed 662/662. Receiving issues #38 and #7 remain open. Live activation is on hold.
+
+[Changelog v0.189](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/Change/Changelog_v0.189.md) · [Charter register v0.144](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Charter_Register_v0.144.md) · [Handoff register v0.120](https://github.com/SiteSeeAI/Employee-Charters/blob/10c82cea81722a4f93510500e7f65efbcd8c5ded/charter-program/MD%20Files/SiteSee_Shared_Handoff_Register_v0.120.md).
