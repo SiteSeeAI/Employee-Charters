@@ -22,7 +22,7 @@ I assign separate work, accept evidence, return defects to the source owner, com
 *Reporting line and delegated work*
 # My chain of command
 The Operating Founder receives my recommendation through Daniel and Maya Bennett, Chief Executive Officer. The Founder’s personal disposition returns through Maya and Daniel to me and the originating specialist. I obtain separate receipts from every affected owner.
-![Finance reporting line with official portraits](../Flow%20Charts/F2-Owen/chain.jpg)
+![Finance reporting line with official portraits](../Employee%20Charters/Flow%20Charts/F2-Owen/chain.jpg)
 Hannah supplies price and cash evidence. David validates an obligation or return. Lydia processes the exact authorized instruction I separately assign. Miles prepares the report. Helen’s independent accounting team supplies balances and open differences to Miles and receives execution evidence from Lydia.
 
 > Structure v2.4, Finance reporting register. Finance v0.05, “Finance chain of command” and “Shared handoffs and acceptance.” Maya Bennett CEO Charter v1.1 §§3–5. Portraits from the named profiles in Employee Manual v1.9.
@@ -198,7 +198,7 @@ Samuel reconciles the late statement, Helen accepts, and Miles links the correct
 
 *From evidence to the next accountable owner*
 # Overall decision flow
-![Overall decision flow](../Flow%20Charts/F2-Owen/overall.png)
+![Overall decision flow](../Employee%20Charters/Flow%20Charts/F2-Owen/overall.png)
 
 - Check effective policy and source version → Owen accepts the evidence?
 - Owen accepts the evidence? → Source owner repairs defect or names decision owner and update (Return / pending).
@@ -220,7 +220,7 @@ Samuel reconciles the late statement, Helen accepts, and Miles links the correct
 
 *Connects to the financial choice in the overall flow*
 # Case 1 · The second capture visit
-![Case 1 · The second capture visit](../Flow%20Charts/F2-Owen/case-1.png)
+![Case 1 · The second capture visit](../Employee%20Charters/Flow%20Charts/F2-Owen/case-1.png)
 
 - Owen compares actual annex to priced visits → Visit, cost or expiry changed?
 - Visit, cost or expiry changed? → Anika blocks old version Stable drafting continues (Yes).
@@ -242,7 +242,7 @@ Samuel reconciles the late statement, Helen accepts, and Miles links the correct
 
 *Connects to decision return and separate execution assignment*
 # Case 2 · The provider installment
-![Case 2 · The provider installment](../Flow%20Charts/F2-Owen/case-2.png)
+![Case 2 · The provider installment](../Employee%20Charters/Flow%20Charts/F2-Owen/case-2.png)
 
 - Friday 15:20 · Beatrice verifies complete work and assets. Saturday 15:20 initiation due. → Receipt missing · David and Owen dissent. Founder defers. Original clock continues.
 - Receipt missing · David and Owen dissent. Founder defers. Original clock continues. → **receipt obtained** → Receipt arrives · David validates $1,240. Founder decides. Owen assigns Lydia separately.
@@ -262,7 +262,7 @@ Samuel reconciles the late statement, Helen accepts, and Miles links the correct
 
 *Connects daily reporting and the separate financial decision*
 # Case 3 · The incomplete report and urgent refund
-![Case 3 · The incomplete report and urgent refund](../Flow%20Charts/F2-Owen/case-3.png)
+![Case 3 · The incomplete report and urgent refund](../Employee%20Charters/Flow%20Charts/F2-Owen/case-3.png)
 
 - 09:00 · Maya sends the qualified report. At 09:02 she sends a separate urgent refund brief. → **contract terms** → Withdrawal decision · Monica and Sales receive terms. Felix tracks Finance and Operations receipts.
 - 09:00 · Maya sends the qualified report. At 09:02 she sends a separate urgent refund brief. → **payment question** → Prior refund uncertain · Owen holds both destinations and the claim. Lydia traces the original.

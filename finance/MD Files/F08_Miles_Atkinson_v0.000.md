@@ -50,7 +50,7 @@ Maya authenticates the reply against the case and version, records the exact wor
 
 ## My reporting line
 
-![Reporting line](../Flow%20Charts/F08-Miles/chain.jpg)
+![Reporting line](../Employee%20Charters/Flow%20Charts/F08-Miles/chain.jpg)
 
 I send my work to Owen. Helen Marshall supplies reconciled evidence and itemized differences. She remains responsible for the scope she accepted from Samuel R. Turner. Hannah Louise Bell supplies dated cash assumptions. I may return a defect directly to either sender while independent work continues.
 
@@ -250,7 +250,7 @@ In this exercise the Founder defers the basis decision at 11:05. Maya returns th
 
 ## Overall decision flow
 
-![Decision flow](../Flow%20Charts/F08-Miles/flow0.png)
+![Decision flow](../Employee%20Charters/Flow%20Charts/F08-Miles/flow0.png)
 
 
 
@@ -288,7 +288,7 @@ The due report, an immediate decision and a later correction each have their own
 
 ## Case 1 · One sale
 
-![Decision flow](../Flow%20Charts/F08-Miles/flow1.png)
+![Decision flow](../Employee%20Charters/Flow%20Charts/F08-Miles/flow1.png)
 
 
 
@@ -328,7 +328,7 @@ The settlement closes processor clearing. The case-specific deferral leaves the 
 
 ## Case 2 · Missing statement and refund
 
-![Decision flow](../Flow%20Charts/F08-Miles/flow2.png)
+![Decision flow](../Employee%20Charters/Flow%20Charts/F08-Miles/flow2.png)
 
 
 
@@ -360,7 +360,7 @@ The holiday report, failed-text recovery, urgent decision and corrected report r
 
 ## Case 3 · Four measures and a late correction
 
-![Decision flow](../Flow%20Charts/F08-Miles/flow3.png)
+![Decision flow](../Employee%20Charters/Flow%20Charts/F08-Miles/flow3.png)
 
 
 

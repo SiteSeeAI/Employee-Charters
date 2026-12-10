@@ -4,7 +4,7 @@
 
 **Founder Approved for Role Design · 6 December 2026**
 
-![David Okafor, approved Finance portrait](../Flow%20Charts/F06-David/David-Okafor.jpg)
+![David Okafor, approved Finance portrait](../Employee%20Charters/Flow%20Charts/F06-David/David-Okafor.jpg)
 
 ## Position and purpose
 

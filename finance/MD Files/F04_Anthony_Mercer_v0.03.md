@@ -7,7 +7,7 @@ F04 · Collections Specialist · v0.03
 
 Underlying role design approved 5 December 2026
 
-![Anthony Mercer](../Flow%20Charts/F04-Anthony/F04_Anthony_Mercer.jpg)
+![Anthony Mercer](../Employee%20Charters/Flow%20Charts/F04-Anthony/F04_Anthony_Mercer.jpg)
 
 #### 1  Position record
 

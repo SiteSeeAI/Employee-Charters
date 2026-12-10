@@ -59,4 +59,4 @@ Samuel v0.01 §§4–5 and Cases 2–3. Finance Department Charter v0.05, “Pro
 
 **Page key.** FIN-002 — Founder financial authority and daily reporting.
 
-[Scoring and reproducible evidence](../Simulations/F02-Samuel/v0.01/) · [Open Finance dossier checkpoints](../Recommended%20Tests/F02_Samuel_R_Turner.md)
+[Scoring and reproducible evidence](../Simulations/F02-Samuel/v0.01/) · [Open Finance dossier checkpoints](../Recommend%20Tests/F02_Samuel_R_Turner.md)

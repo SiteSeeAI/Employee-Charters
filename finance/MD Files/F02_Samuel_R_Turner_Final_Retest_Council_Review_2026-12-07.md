@@ -50,4 +50,4 @@ Finance Department Charter v0.05, “Processor result / ledger entry / reconcili
 
 **Page key.** FIN-002 — Founder financial authority and daily reporting.
 
-[Supplemental diagnostics and reviewer findings](../Simulations/F02-Samuel/F02_Samuel_Final_Retest_Council_Probes.zip) · [Original blind scorecard](../Simulations/F02-Samuel/F02_Samuel_R_Turner_Blind_Scorecard_v0.00.md) · [Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+[Supplemental diagnostics and reviewer findings](../Simulations/F02-Samuel/F02_Samuel_Final_Retest_Council_Probes.zip) · [Original blind scorecard](../Archive/Simulations/F02-Samuel/F02_Samuel_R_Turner_Blind_Scorecard_v0.00.md) · [Finance test issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7)

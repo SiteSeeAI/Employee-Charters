@@ -18,4 +18,4 @@ Use the suite folders for their runners, specimens, frozen keys, first returns, 
 | [FIN-004 · Order release](FIN-004-release/) | Release checks and recorded results |
 | [FIN-004 · Cross-department receiving](FIN-004-receiving/) | [First return and scores](FIN-004-receiving/receiving/) and [corrected regression and fresh blind cases](FIN-004-receiving/retest/) |
 
-[Historical simulation evidence](Historical/) · [Recommended receiving tests](../Recommended%20Tests/) · [Standing Finance issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
+[Historical simulation evidence](../Archive/Simulations/Historical/) · [Recommended receiving tests](../Recommend%20Tests/) · [Standing Finance issue #7](https://github.com/SiteSeeAI/Employee-Charters/issues/7)
