@@ -1,22 +1,21 @@
-# Beatrice James · Word and Markdown review
+# Beatrice James · Editable Word and Markdown review
 
-11 December 2026 · v0.00 · Pending Founder Approval
+11 December 2026 · v0.01 · Pending Founder Approval
 
-I rendered the editable Word document and inspected all 28 pages. The supplied employee template matches the current program template byte for byte. Its cover table, portrait frame, header, footer, heading styles and section dimensions are retained. Beatrice’s portrait is from the named profile in Employee Manual v1.9. The source figure accompanies the Markdown.
+The document retains the employee template’s header, footer, cover table, portrait placement, section size and text styles. The portrait comes from Beatrice’s Employee Manual v1.9 entry. I rendered all 29 pages, inspected the page images and rechecked pages 10 and 14 after the second review. I checked pages 6, 7, 9, 19 and 28 again after the evidence correction and pages 8, 14 and 23 after making Mateo’s booking authorization explicit. Page breaks can vary with Word and the installed fonts.
 
-| Pages | Review |
+| Pages | Reconciliation |
 | --- | --- |
-| 1–2 | Checked identity, supervisor, portrait, pending status and standing procedure. |
-| 3–6 | Checked the preparation boundary, dispatch, actual status, holds and the two event times. |
-| 7–9 | Matched the seven shared reference headings and the receiver decisions. |
-| 10–11 | Checked communication timing, qualification owners, implementation and version controls. |
-| 12–19 | Checked all eight narratives, including Maple 410, the 10:48 completion, the two hotel assignments, the 16:25 model and the Saturday deadline. |
-| 20–28 | Checked the overall chart and eight case charts in narrative order, including conditional paths, labels and return loops. The same node and edge lists generated the Word figures and Markdown diagrams. |
+| 1–2 | Portrait, position, supervisor, direct reports, current approval status and decision procedure. |
+| 3–7 | Preparation, current crew and property, delivery uncertainty, holds, travel costs and distinct completion events. |
+| 8–10 | All seven shared references, common receipt rules, independent inspection and separate restricted alert. Page 10 adds the outage fallback. |
+| 11–12 | Client timing, qualification, backup, pending decision and version maintenance. |
+| 13–20 | Eight first-person cases. Checked the crew-only receipt on page 14, both hotels, the actual safe stop, the 16:25 model and the Saturday alternatives. |
+| 21–29 | Overall decision chart followed by eight case charts in narrative order. Compared retry exit, shared reversal, reissue conditions, incident routing, actual late check-in, expenses and amended scope with the text. |
 
-All 242 narrative, heading, caption and footer-note checks appeared on their intended pages and in Markdown. The pending designation appeared on 28 of 28 pages. All nine graphs passed a reachability check from their starting node. No cut-off, stray page, old role name or missing portrait was found. Template heading sizes and the 7-inch figure width and 6.7-inch height limits were retained. Actual pagination can vary with installed fonts and the Word rendering engine.
+The rendered comparison found all 259 expected text elements on their intended pages and in Markdown. Each page carries the pending designation and explanatory notes. All nine diagrams use the same node and edge lists in Word and Markdown. The separate diagram script passed 73 structural checks, including path exclusions. The document contains a portrait and nine embedded chart figures. Word text is editable and the diagram source is editable in Markdown. No clipped content or extra page was visible.
 
 | File | SHA-256 |
 | --- | --- |
-| Editable Word | `68156c3f059e59c38de3e45ae5a42d532a982ab3ea0cef8b77548ee9f133e7e5` |
-| Markdown | `7b99e67b3fa81ad0127e51ef7bdbc6a0985ef2c2921e2e56bd505de39ff744f2` |
-| Corrected paper-test narrative | `aa780df9bdf198ac0046b0c09ae9502f0e8e7573166213349c9a08cfe3a296ee` |
+| O03_Beatrice_James.docx | c18727fc7a4acbbf7a1e13b48192a84969a8f01e8ded4dddd7eafb86b5710645 |
+| O03_Beatrice_James_v0.01.md | 9b80ac4b1de49fc6c026b1680ab85503411c7b57edae5bfbd82526fce67be5c5 |

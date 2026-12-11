@@ -1,6 +1,6 @@
 # Beatrice James · Open receiving and activation checks
 
-11 December 2026 · v0.00 · Proposed tests. Live activation remains on hold.
+11 December 2026 · v0.01 · Proposed tests. Live activation remains on hold.
 
 The paper simulations tested reader decisions. No person has accepted an actual receiving task through this filing. Use synthetic records in a controlled test environment once testing is authorized. Preserve the first return, linked repair, independent retest and each recipient’s disposition. Record owner, scope, evidence, version, time, outstanding defect, correction deadline and next review in the receiving register.
 
@@ -27,3 +27,25 @@ For each row, use a valid packet, one defect and a pending decision including a 
 - Renee publishes adopted content. Grace closes implementation only after the affected supervisors accept and supply evidence. Arthur links closure to the decision. Record the distinct live decision and its authorized scope before any actual dispatch.
 
 Sources include Operations v0.04, “Oversight and outstanding acceptance,” the two field handoff tables and training roles, Finance dossier v0.01, receiving tests for David and Owen, and Governance and Risk v0.06 §4. The issue numbers identify the open Operations and Finance records. O03 is the field coordination role.
+
+## Additional evidence required after the 11 December revision
+
+All rows are open. A paper score supplies no operational acceptance. Record the tested version, input, expected and observed outcomes, original receipt, decision owner, resolution and independent retest. Recheck both sides after any change.
+
+| Test and owner | What must be demonstrated |
+| --- | --- |
+| Mateo and Aaron with Technology | Replace a provider, lose a reply and fail the first permitted retry. Block any second retry. Replay an old instruction after travel. Preserve the acknowledged booking and reconcile both prior effects. |
+| Mateo, Elise and Owen | Remove the common floor after one crew leaves. Verify both holds. Restore only one order. Require actual crew status, booking reconciliation, current customer status and applicable full advance receipt before reissue. Suppress duplicate travel. |
+| Governance intake and Oliver | Test an unknown viewer and an unavailable incident channel. Keep the report minimal, use only a preauthorized fallback or queue it, preserve times and follow intake acceptance separately from field repair. |
+| David and Owen | Distinguish proof recovered Saturday from an actual Saturday check-in. Test a forbidden split even with internal assent. Retain the earliest credible deadline during a dispute and actual initiation evidence. |
+| Elena and Finance | Decline a rental upgrade and nonweather fee. Check the economy alternative, client disclosure, authorization and a documented company-paid amount. |
+| Mateo, Grace and Technology | Record the role training plan version and approving authority. Refuse an unqualified backup, an expired scope and an unaccepted task. Resume only after rechecking permissions, dependencies, effects, timers and ownership. |
+| Communications owner | Show an early provider-channel receipt and incoming property confirmation without a proactive client message. Test the next permitted client window separately. |
+
+Additional authorities include Operations Blueprint v0.00 §5, Portfolio Master Template v0.04 §§9–12, Photographer Commitment v0.07 §6 and the Finance dossier v0.01, Daniel v0.01 Case 2. No named backup or authorized qualification approver is established here.
+
+## Additional reader observations
+
+At the next diagram revision, show the no-suspicion outcome and Priya’s successful acceptance as explicit endpoints in Case 6. Test the existing parallel defect route with and without suspected disclosure. Priya must record the outcome on Malcolm’s independent finding. Governance intake must separately receipt every required alert.
+
+Have Mateo and David test a disconnected evidence submission with delivery confirmed, still unknown and conclusively without effect. Preserve the first attempt, verify the destination and require current authority before any retry. Test that the dispatch retry rule cannot be misapplied as permission to initiate a transfer of money. For a taxi or shuttle cancellation, require Mateo to identify the actual holder of delegated authority and record the decision before the cutoff. An uncertain delegation goes to Elena immediately.
