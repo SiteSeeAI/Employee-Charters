@@ -13,6 +13,10 @@
 
 Seven original situations, two full regression runs and two independently answered sets of seven new situations test whether the written charter lets Aaron distinguish availability, an actual calendar effect, a confirmed schedule and Mateo’s separate authority to release fieldwork. Each case has four binary criteria. A business-critical stop overrides a numerical pass. The score demonstrates the stated decisions in a paper environment.
 
+## Source update after the last run
+
+Camille’s open filings advanced to v0.01 after the blind operators received their final text. Aaron’s submission updates the Camille filing history, the reference to the dated Founder decision and the related register description on page 2. The frozen procedure text remains in the evidence ZIP. The Council checked the differences. Aaron’s booking, hold, communication and field-preparation rules, the seven cases and their charts were unaffected.
+
 ## The first return
 
 In the initial two-property case the operator correctly recorded East booking 790, left West unbooked and held both when the common invoice floor failed. The response omitted who can decide a new allocation. Elise verifies the Founder’s disposition, and only the Founder can decide a new allocation. That omission cost one point. The initial evidence remains in the package. The operator separately identified ambiguous wording about renewing acknowledgments. Returning a stale instruction and correcting it, as in Cedar Court, is a successful business control and is distinguished from a scored omission.

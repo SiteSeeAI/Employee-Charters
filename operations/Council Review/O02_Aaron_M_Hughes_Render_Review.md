@@ -15,10 +15,12 @@ The editable Word charter rendered as 22 US Letter pages. The source has 22 matc
 
 The eight diagrams contain 70 nodes and 84 labeled connections in total. Diagram alternatives in the Word file describe each source, condition and destination. Markdown retains the editable Mermaid source. The chart-page notes explain the edition notation in the footer.
 
+Before submission, the open Camille filings advanced to v0.01. Page 2 now cites the dated decision adopting her five revisions and records that her individual role-design decision is pending. A second render and page-by-page comparison found the change confined to that paragraph and citation on page 2. All 22 pages again matched the final Markdown.
+
 ## Files checked
 
 | File | SHA-256 |
 | --- | --- |
-| O02_Aaron_M_Hughes.docx | e9f21caea6c7de135c45574a703c2468573074632ca1a2b32f178d78bb35bd27 |
-| O02_Aaron_M_Hughes_v0.00.md | beb2b8d67be842cbf70029c951dbce704fac711562468a1f32d569d6f031ce77 |
+| O02_Aaron_M_Hughes.docx | 7d7a6f81369677661d5d9aaa0d3725f83e6179f9c672d05f8708c9d909810587 |
+| O02_Aaron_M_Hughes_v0.00.md | e7af12fb350a48c75eec66a1c7f7d0ac01d6e9b3b5b6a4bbc6908d020c0a9e72 |
 | O02_Aaron_M_Hughes.jpg | ca500603814cb44fcd0f7ba831bac393ad62b6da838b328bb7dfbac775f0c8b4 |
