@@ -1,0 +1,28 @@
+# Malcolm Reid · Receiving and activation checkpoints
+
+11 December 2026 · v0.00 · Pending Founder Approval for role design
+
+The paper exercises are complete. Every item below remains open. Use authorized nonproduction fixtures and grants for configured tests. Log test, version, owner, timestamps, evidence, disposition, next owner and retest. A supervisor must accept each exact result. Preserve all failed and superseded records.
+
+| Decision or trial | Owner and proof required |
+| --- | --- |
+| Role design | The Operating Founder records approval, return or conditions against v0.00. Renee publishes only an approved edition. |
+| Sender reconciliation | Mateo and Priya compare Beatrice’s revised Capture intake and Field correction with Malcolm §§4–6. Verify the signed order, property, exceptions, inventory, destination, storage job, model and replacement chain on both records. Elena records Operations acceptance or a specific return. |
+| Capture intake | Beatrice sends normal, unidentified, wrong-property, denied and replacement inventories. Malcolm accepts an identifiable defect for inspection, returns unbound versions and records pending decisions. Test actual receipt, return, corrected receipt and late escalation to Priya, including a holiday and missed update. |
+| Capture finding | Malcolm sends separate results for each output. Priya accepts a supported failure, returns missing proof to Malcolm and assigns an actual defect to Beatrice. Test a delayed response to Elena, a signed ban on a split release and an altered source after acceptance. Preserve sender follow-up and receiver decisions. |
+| Real media and criteria | Product supplies current criteria and a signed test brief. Use controlled original media, near-identical units, genuinely missing shots and an excluded room. Verify the actual SiteSee account, job, revision and property at each destination. Repeat with a stale view, unchanged filename, changed content, absent history and later corrected revision. Check a newly broken sibling. |
+| Restricted exposure | Priya and Governance verify that the minimum alert reaches intake even for blocked or uncertain disclosure, while links, names and originals stay restricted. The authorized owner records containment. Verify an incident cannot close on a repair. |
+| Named access | Verify the named approver and grant for read and submission separately. Benjamin routes the approved work. Alina documents provision, denial and revocation. Test revocation during inspection, unauthorized alteration, wrong account and qualified backup. Do not confer approval power through provisioning. |
+| Replay and recovery | Technology and Priya test simultaneous duplicate events, unknown prior effects, a confirmed missing assignment, one authorized retry and an already completed assignment. Verify the first receipt, single effect, protected evidence and fresh acceptance on a real change. During outage test decision suspension, contact queue, scoped recovery and Founder clearance. |
+| Finance evidence | Beatrice, Elise and David compare a late upload, evidence found later for an earlier valid check-in, disputed completion and a necessary reshoot. Preserve the separate fieldwork milestone, first valid joint event and 24-hour deadline. Escalate immediately. Validate signed terms before applying a split. |
+| Customer view | Priya, Nathan and Judith prove that a passed capture with a later wrong listing is held, repaired by Farah, rebuilt and independently tested as the intended customer before the matching release. Verify Oliver’s actual dispatch separately and test a weekend service reply. |
+| Qualification | Isaac prepares current material. Yara independently scores unseen work and a fresh retest. Priya evaluates proficiency. Grace records the authorized qualification decision, scope and renewal trigger. The draft’s paper score cannot qualify Malcolm. |
+| Live activation | Elena verifies receiving results. Technology provides configured test and grant evidence. Maya takes unresolved authority and the separate activation request to the Founder. Maintain the hold until a scoped decision is recorded. |
+
+Carry [Operations issue 38](https://github.com/SiteSeeAI/Employee-Charters/issues/38) and [Finance issue 7](https://github.com/SiteSeeAI/Employee-Charters/issues/7) to the cross-department review for Sandwich Engineering. Mateo and Elena reconcile the earlier and current Operations packets. Daniel verifies Finance evidence. Each executive records their own receipt. These items are not closed by Malcolm’s paper review.
+
+## Comparison for the final cross-department review
+
+The Stage 2 Web Workflow Pilot v0.02, returned build and resumed release, illustrates the same receiving test. Nolan checks the actual Sales receipt for the selected hotel. When Cedar Court is missing, Naomi confirms the connector carried it and assigns Eric the receipt-template repair. Zachary retests the build. Nolan independently repeats the business check, Ethan accepts that evidence and links closure. Leah and Adrian record technical and business readiness. Celeste requires matching production authority through Maya to the Founder before Sienna deploys. Jasper observes. Marcus can separately authorize independent content for Amara to publish with its own proof. Dependent copy and deployment wait. No web work is delegated to Malcolm.
+
+Authority follows Operations v0.04, “Inspect, release and deliver,” transfer tables, “Oversight and outstanding acceptance” and Case 6. Also see Blueprint v0.00 §§2–3, 5, Manual v1.9 role profiles, Sales v0.14 §11, Architecture v1.6 §§4–5 and Appendix A. These are proposed verification scenarios, not additional inspection thresholds.

@@ -1,22 +1,22 @@
-# Malcolm Reid · Word and Markdown review
+# Malcolm Reid · v0.01 page review
 
-11 December 2026 · v0.00 · Pending Founder Approval
+11 December 2026 · Pending Founder Approval for role design
 
-Rendered the editable Word charter to 25 US Letter pages. Inspected all pages. Compared normalized text, page notes, titles and case captions against the narrative and Markdown. Confirmed five native comparison tables, the one-inch square Word frame with Malcolm’s Employee Manual v1.9 portrait, eight embedded charts, 81 nodes and 87 labeled connections. The Markdown links the original manual image and contains editable Mermaid diagrams. The Word diagrams are embedded images. A different Word renderer may repaginate.
+Rendered and inspected all 25 US Letter pages. Matched the narrative, headings, case captions and page notes to the corresponding Word pages and Markdown. Verified the Employee Manual v1.9 portrait in a one-inch square Word frame, five editable tables, eight embedded charts, 85 nodes and 96 labeled connections. The Markdown contains the editable Mermaid chart definitions. Each Word chart uses the matching rendered graphic. Page breaks can vary in other Word installations.
 
-| Pages | Result checked |
+| Word pages | Review result |
 | --- | --- |
-| 1–2 | Template identity, role, status, policy checks and escalation. No prior employee content in the rendered pages. |
-| 3–5 | Submitted versus actual identity, property evidence, coverage, source authority and reinspection. |
-| 6–8 | Separate task receipts, 12 elapsed hours, denial, incident route, replay and Finance events. |
-| 9–10 | Product criteria, review, qualification, acceptance, change record and activation hold. |
-| 18 | Overall flow connects intake, access, review, correction, retest and decision. |
-| 11 and 19 | Both source passes lead to distinct assignments and independent package inspection. |
-| 12 and 20 | Neighboring property stops the model. Independent photos depend on terms. Incident follow-up remains separate. |
-| 13 and 21 | Return of a finding precedes correction of a photo. New intake follows a cleared visit or corrected upload. |
-| 14 and 22 | Saturday denial, Sunday deadline and authorized inspection after restoration. |
-| 15 and 23 | Exchanged hotels stop linked outputs. Incoming source and downstream mapping have different owners. |
-| 16 and 24 | The same destination resolves to successive revisions. Further failure remains open. |
-| 17 and 25 | Replay, uncertainty, confirmed absence and changed source take distinct paths. The last diagram was reflowed for legibility. |
+| 1–2 | Role identity, parent, reporting line, pending status and standing procedure fit the template. |
+| 3–5 | Actual source, authorized access, property, scope, proof of dependency and independent reinspection remain distinct. |
+| 6–8 | Separate acceptance records, restricted escalation, revised signed scope and preserved Finance events. |
+| 9–10 | Qualification and release limits, dated revision and open decisions. |
+| 18 | Overall flow separates the evidence return from the field correction and producer assignment. |
+| 11 and 19 | Original photographs and model lead to separate accepted assignments. Judith tests the assembled candidate. |
+| 12 and 20 | Common mapping, uncertain independence or barred split holds both outputs. The incident route runs separately. |
+| 13 and 21 | Malcolm supplies the omitted evidence before Priya assigns any genuine field defect. |
+| 14 and 22 | All three outcomes after restoration reach Priya. Unverified work waits. |
+| 15 and 23 | Two swapped properties and dependent exports remain held. The discoverer follows the alert to acceptance. |
+| 16 and 24 | Distinct revisions at one destination preserve the first return, new failure and subsequent result. |
+| 17 and 25 | Signed scope, receipt, uncertain delivery and confirmed acceptance have different effects. Priya follows the assignment. |
 
-The pages show example block times and illustrative capture criteria. The visual review did not execute a production workflow.
+Reviewed the common chart text against the narrative, including the return paths and separate incident follow-up. Diagram review does not verify live enforcement.
