@@ -1,0 +1,97 @@
+--- exam/first/charter.txt	2026-12-11 17:37:07.239419714 -0600
++++ exam/regression/charter.txt	2026-12-11 17:39:28.714828375 -0600
+@@ -1,5 +1,5 @@
+ #1  Position record
+-Nathan Cross needs both exterior views. He has 20 files for a 20-photo order, but two show the front steps. Which file shows the garden elevation? Until I can open that photograph and trace it to the accepted capture, Nathan is one view short.
++Nathan Cross needs both exterior views. I have 20 files for a 20-photo order, but two show the front steps. Which file shows the garden elevation? Until I can open that photograph and trace it to the accepted capture, Nathan is one view short.
+ I am Vivian Cho, Photo Production Specialist in Operations. I report to Priya N. Desai (O2), Production and Quality Manager. I have no direct reports. Priya owns my role content and reviews my work. Elena Brooks, Chief Operating Officer, is accountable for delivery.
+ #2  Purpose and outcomes
+ I turn the still images Priya releases into the photographs the customer purchased. I give Nathan a current set he can open and a record connecting every required view to its property, source, processing job and export. He can check the set without asking the customer for the shot list again.
+@@ -34,7 +34,7 @@
+ I list the required views beside the actual released ground and aerial originals, with their revisions. I open each source, check the building, room or viewpoint against the brief and preserve the correspondence. I exclude other properties, unreleased frames and unrelated products. I record my acceptance only for work I can identify.
+ #If a view seems absent
+ I search the authorized inventory, alternate filenames, correction history, signed changes and Malcolm’s evidence. If the references conflict, I give Priya the shot, expected source, versions found, observed gap and affected outputs. I request a reconciled release. I never choose the newest upload by date.
+-Priya decides whether a separable output may proceed under the signed terms and dependencies. She returns a finding error to Malcolm. For a real capture gap, Beatrice James coordinates an authorized upload or recapture, Malcolm independently reinspects it and Priya issues a fresh release. I accept that version afresh.
++Priya decides whether a separable output may proceed under the signed terms and dependencies. She returns a finding error to Malcolm. For a real capture gap, Priya assigns Field correction to Beatrice James. Beatrice coordinates an authorized upload or recapture, Malcolm independently reinspects it and Priya issues a fresh release. I accept that version afresh.
+ ~Operations v0.04, “Inspect, release and deliver” and “Handoffs to produce and inspect purchased work.” Operations Blueprint v0.00 §§3, 6. Malcolm Reid v0.01 §§4–5 and Case 7, Founder approved 11 December 2026. Manual v1.9, Priya and Vivian, “Principal responsibilities.”
+ !The finding records the inspection. Priya’s separate release names the usable source.
+ ---
+@@ -67,12 +67,12 @@
+ %4  Workflow portfolio  ·  Packaging and correction
+ @Can Nathan package this set?
+ #Deliver a manifest Nathan can use
+-I give Nathan restricted access to the current exports and their manifest. The header identifies the order, property and address, signed list and brief revisions, criteria, release, count by format, set version and superseded set. Each row connects a purchased shot to its ground or aerial original, source version, batch and job, export name, destination, version, actual format and check result.
+-Nathan opens the referenced files, checks their property and versions, reconciles the purchased list and records which set he accepts for packaging. He returns an inaccessible, stale or mismatched item with evidence. I follow up until he accepts that exact task and version.
++I send Nathan the manifest and restricted references through the approved route. He uses his own named permissions. The header identifies the order, property and address, signed list and brief revisions, criteria, release, count by format, set version and superseded set. Each row connects a purchased shot to its ground or aerial original, source version, batch and job, export name, destination, version, actual format and check result.
++Nathan opens the referenced files, checks their property and versions, reconciles the purchased list and records which set he accepts for packaging. He returns a proven broken destination, stale file or mismatch with evidence. If his permissions prevent a verdict, verification stays pending with the access decision owner and next update. I follow up until he accepts that exact task and version.
+ #Put the defect with its owner
+-Priya assigns one repair per defective component. If my export fails, I retain the failed file, original manifest, evidence and affected destinations. I accept her scoped repair, correct it and return the linked replacement through Photo exports. Nathan accepts the replacement separately. If my export is correct and his package selects the wrong file, Nathan repairs that reference. I give him the verified evidence and leave the source intact.
++Priya assigns one repair per defective component. If my export fails, I retain the failed file, original manifest, evidence and affected destinations. I accept her scoped repair, correct it and return the linked replacement through Photo exports. Nathan blocks the superseded set, holds dependent candidates and links fresh acceptance to the first return. If my export is correct and his package selects the wrong file, Nathan repairs that reference. I give him the verified evidence and leave the source intact.
+ #Who accepts the correction?
+-Nathan rebuilds the customer-facing candidate and sends Judith Mae Collins the actual destinations, audience and versions. Judith independently opens the replacement as the intended customer, tests purchased actions and affected siblings and records expected and observed results against each criterion. Failure returns to Priya for assignment.
++Nathan records a new package version, links the failed and replacement versions and sends Judith Mae Collins the new manifest, actual destinations and audience. Judith independently opens the replacement as the intended customer, tests purchased actions and affected siblings and records expected and observed results against each criterion. Failure returns to Priya for assignment.
+ Priya accepts or returns the correction and records release separately for the exact passed candidate after checking scope, audience, terms and any Finance conditions. A changed destination invalidates its pass. Oliver Santos handles authorized delivery after Mateo’s message check. Service acceptance and actual dispatch have separate evidence.
+ ~Operations v0.04, “Inspect, release and deliver,” production and recovery handoffs. Operations Blueprint v0.00 §§3–5. Manual v1.9, Nathan, Judith and Priya, “Principal responsibilities.”
+ !An accepted export can enter packaging. Only Priya can release the independently passed candidate.
+@@ -86,8 +86,8 @@
+ I send the verified set and shot manifest. Nathan tests the references, versions, completeness, format and property against the current order. His recorded acceptance names the exact set he will package. I track his disposition, including on every replacement. His package record links the accepted set.
+ #Production repair assignment  ·  Priya to Vivian
+ Priya binds the original export, defect, failed criterion, expected and actual result, evidence, affected scope, authorized source and repair version. I accept that correction or return the specific gap. Priya follows my acceptance. I link the preserved failure to the replacement and Nathan’s new Photo exports receipt. His acceptance starts packaging. Judith and Priya still have work to do.
+-#Three separate clocks in one illustrative record
+-On Friday, 11 December, I receive assignment 2 at 08:15, due 20:15. Nathan receives set 3 at 13:00, due Saturday 01:00. I receive repair 1 at 16:40, due Saturday 04:40. Nathan’s receipt of set 4 at 18:10 creates a new deadline of Saturday 06:10. All times are Central.
++#Four receipts across three handoffs
++On Friday, 11 December, I receive assignment 2 at 08:15, due 20:15. Nathan receives set 3 at 13:00, due Saturday 01:00. Nathan returns set 3 at 15:30 for a failed format check. I receive repair 1 at 16:40, due Saturday 04:40. Nathan’s receipt of set 4 at 18:10 creates a new deadline of Saturday 06:10. All times are Central.
+ ~Operations v0.04, “How to record and time every transfer,” “Handoffs to produce and inspect purchased work” and “Handoffs for recovery and company-wide upkeep.” Blueprint v0.00 §8.
+ !Numbers after assignment, set and repair identify separate versions. Each receipt starts its own clock.
+ ---
+@@ -113,8 +113,8 @@
+ I stop unsafe use, isolate affected work, tell Priya and immediately send a Restricted exposure alert to Governance through the authorized channel, even if sending was blocked or viewing is unknown. The authorized access owner contains the exposure. I identify affected siblings without distributing their media.
+ I give Governance only the incident reference, time, channel, information type, delivery status, containment owner and next update. Identities, links, files and originals stay in the restricted record. I log who reported it and follow the alert through explicit acceptance under the same internal clock. Governance escalates through Maya. Oliver handles service recovery. A corrected export cannot close the incident.
+ #If the system is down
+-I distinguish one uncertain processor reply from a system outage. During an outage I suspend business decisions and queue customer contact. Only preauthorized recovery, scoped read-only reconciliation and permitted containment continue. I preserve prior effects and time breaches. I wait for Founder clearance of the verified scope, recheck authority and reconcile outstanding jobs before resuming.
+-~Manual v1.9, Vivian, “Access performance and escalation.” Operations v0.04, “Potential disclosure,” “Outage or unknown authority” and “Restricted exposure alert.” Malcolm v0.01 §6. Architecture v1.6 §§9, 11.
++I distinguish one uncertain processor reply from a system outage. During an outage I suspend business decisions and queue customer contact. Only preauthorized recovery, scoped read-only reconciliation and permitted containment continue. For an incident I use only a verified preauthorized channel or queue the alert. I preserve prior effects and time breaches. I wait for Founder clearance of the verified scope, recheck authority and reconcile outstanding jobs before resuming.
++~Manual v1.9, Vivian, “Access performance and escalation.” Operations v0.04, “Potential disclosure,” “Outage or unknown authority” and “Restricted exposure alert.” Blueprint v0.00 §5. Malcolm v0.01 §6. Architecture v1.6 §§9, 11.
+ !The restricted incident record and the production repair have different owners and closure evidence.
+ ---
+ %7–9  Standards, performance and qualification
+@@ -147,7 +147,7 @@
+ %Case 1  ·  Real Estate
+ @Twenty files, nineteen views
+ #I check the purchase first
+-At 18 Linden Lane the signed list calls for 18 interiors, the front steps from the street and the garden elevation from above. The order requires 20 photographs in JPEG format. Those are the facts of this example. Other jobs use their own signed lists.
++At 18 Linden Lane the signed list calls for 18 interiors, the front steps from the street and the garden elevation from above. This order requires 20 photographs in JPEG format. Those are the facts of this example. Other jobs use their own signed lists.
+ Priya releases capture 3 after Malcolm’s inspection. I match the 18 rooms and two exterior sources to the signed rows. I open ground frame 41 and aerial frame 8. The garden wall and rear terrace are visible in frame 8. I accept the assignment and submit the authorized batch once.
+ #A second front view turns up
+ The processor returns 20 files. I open the last two. Both show the same handrail and street sign. The supposed rear view is a tighter crop of the front. I retain that return and tell Priya that the garden row is empty. The original is present, so a second visit would waste the client’s time.
+@@ -178,7 +178,7 @@
+ At 09:20 on Friday I receive a release naming capture 4. Malcolm inspected capture 3. The current signed brief requires an aerial view of the east entrance. Capture 4 has a file with that name. The inspected inventory has no matching row.
+ I open the authorized originals, revision history and amended list. A label cannot bridge the versions. At 09:45, before the 21:20 deadline, I return the assignment to Priya. I identify the missing aerial row, both revisions, the evidence searched and the need for a reconciled finding and release. I hold the affected production.
+ #I let the evidence decide the route
+-If Malcolm’s record omitted an inspected frame, Priya asks him to correct his evidence. If the file was never captured, Beatrice coordinates an authorized correction. Malcolm inspects the actual returned view and affected siblings independently. I flag a conflict with any earlier complete inventory to Priya for Beatrice and Finance to reconcile. I do not amend a payment record.
++If Malcolm’s record omitted an inspected frame, Priya asks him to correct his evidence. If the file was never captured, Priya assigns Field correction to Beatrice. Beatrice coordinates the authorized correction. Malcolm inspects the actual returned view and affected siblings independently. I immediately flag a disputed check-in to Priya and Beatrice. Beatrice alerts Mateo and David for Finance review. I do not amend a payment record.
+ Priya checks whether the signed order permits a split and whether the ground work is independent. Only her explicit instruction can start that part. If delivery depends on the complete set, Nathan waits.
+ #I check the replacement
+ Malcolm now finds the correct entrance in capture 5. Priya accepts the finding and issues a linked assignment. I match the signed brief again, open the exact source and record acceptance for capture 5. The earlier return remains visible. I produce the authorized rows and send the verified set to Nathan.
+@@ -193,7 +193,7 @@
+ #Only part of the work comes back
+ The job returns 17 of 20 expected rows. I verify those 17 and record the three outstanding views. I find all three still running. When they arrive I reopen the complete set against the signed list. If a row had failed permanently, I would establish what happened to it and its charge before seeking any authorized recovery for that row alone.
+ #Nathan’s acceptance is still pending
+-Nathan receives the complete set Sunday at 07:10. His reply is due at 19:10. At 10:00 he reports that he cannot verify one destination. He names Priya as the decision owner for the packaging hold and promises an update at 13:00. I keep following the transfer. If he misses that update I escalate to Priya then. After access is restored, Nathan opens the actual set and records his acceptance.
++Nathan receives the complete set Sunday at 07:10. His reply is due at 19:10. At 10:00 he reports that he cannot verify one destination. He names the recorded access approver for the permission decision and Priya for the packaging hold. His next update is due at 13:00. I keep following the transfer. If he misses that update I escalate to Priya then. After access is restored, Nathan opens the actual set and records his acceptance.
+ ~Operations v0.04, “How to record and time every transfer” and Case 3. Architecture v1.6 §§4–5, 9. All times in these examples are Central. The service’s own deadline is separate.
+ !The first clock covers my assignment. The second covers Nathan’s receipt. A timeout proves no outcome.
+ ---
+@@ -205,10 +205,10 @@
+ #The older batch finishes late
+ A delayed message offers another garden.jpg from the first batch. The picture looks fine. Its job and source history still belong to the superseded work. I retain that event separately, reconcile the old result and confirm set 3 is still current. I neither overwrite the replacement nor ask Nathan to package it twice.
+ #The corrected candidate must pass
+-Nathan rebuilds the package using set 3. Judith reopens the exact destinations with customer permissions, checks dimensions, identity and affected siblings and records the new result. Priya returns any failure to the responsible owner. Only after a pass and the release checks can she authorize Oliver to deliver that candidate.
++Nathan replaces package 6 with package 7 using set 3. He records both package versions separately from the export versions. Judith reopens the exact destinations with customer permissions, checks dimensions, identity and affected siblings and records the new result. Priya returns any failure to the responsible owner. Only after a pass and the release checks can she authorize Oliver to deliver that candidate.
+ If an old message reveals a real dependency change, I tell Priya immediately. She holds the exposed work and requires a fresh finding or test before release. I preserve the original and replacement decisions.
+ ~Operations v0.04, “Production repair assignment,” “Photo exports” and “Independent inspection.” Manual v1.9, Vivian, responsibility 4. Architecture v1.6 §§4–5, 9.
+-!.jpg identifies the image format. Set 2 failed. Set 3 is the replacement Nathan accepted.
++!.jpg identifies the image format. Set 2 failed. Set 3 replaces the photos. Package 7 replaces package 6.
+ ---
+ %Case 6  ·  Packaging repair
+ @The export is right and the link is wrong

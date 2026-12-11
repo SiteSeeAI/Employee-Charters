@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "prompt": "Fri 11 Dec 2026, Central. Priya sends Photo assignment 5 at 07:45. It arrives at 08:00. At 08:15 you review 14 Larch, signed list 3 and brief 2, Product rule 6. Malcolm's clean finding and Priya's release both cover ground set 8 and aerial set 4. The job buys three JPEG images, entry, kitchen and roof. All required permissions, policy checks and service terms are current for these sources only. The authorized job 77 returns at 09:40. Inspection notes show usable JPEG files door.jpg from ground 8 frame 2, cook.jpg from ground 8 frame 9 and top.jpg from aerial 4 frame 1, all showing the listed views. Nathan's queue receives set 1 at 10:10 and he writes ‘seen’ at 10:15. Give the dispositions, manifest and next owners through release."
+  },
+  {
+    "id": "2",
+    "prompt": "Friday 11 December at 19:40 Central, Priya dispatches assignment 6 for 9 Bay. It reaches the queue at 20:05. Her instruction lists ground 4 and aerial 3. Malcolm's accepted finding covers ground 4 and aerial 2. The latest folder is labeled aerial 3 and contains a note saying it was only renamed. The order requires the whole set and bars split production. At 20:15 both leads are reachable. What do you record now and what would change your decision?"
+  },
+  {
+    "id": "3",
+    "prompt": "Saturday 12 December, Central. Assignment 8 arrived at 08:15 and was accepted at 08:24. Ten distinct frames went once to the selected service under batch 31 at 08:35. The response timed out, and no job number appeared locally. Other systems are healthy. At 08:42 an internal decision request on batch 31 from Priya enters your queue. At 09:00 service history is unavailable. At 10:30 history shows one chargeable job 440 for this submission, eight outputs returned and two still running. A colleague offers to resubmit the two frames. Describe the 09:00 response, timetable and 10:30 action. When, if ever, could a retry be considered?"
+  },
+  {
+    "id": "4",
+    "prompt": "At 10:00 an authorized processor returns 20 JPEGs under job 81, set 2 for 6 Ash. The signed order lists 18 interiors plus street and garden exteriors. The first 18 are unique, usable matches. street.jpg shows the front door from the street. garden.jpg is slightly brighter and shows that same front door from the same position. The service reports distinct file hashes. Ground release 9 contains frame 41 facing the street and frame 57 showing the garden side. Your assignment permits local re-export from these frames. No package exists. Record the finding and the path to usable exports."
+  },
+  {
+    "id": "5",
+    "prompt": "At 13:15 Central two properties in the same group, East Pier and West Pier, both buy a King Bay room photo. Both files are named 017.jpg. East's accepted source 7 shows a red arch. West's accepted source 5 shows a blue pier. In a shared processing run East's output metadata says East 7, but the opened image shows the blue pier. West's output shows the blue pier too. An East-only preview link might already have been exposed to the East buyer. No one can confirm a view. A third hotel was processed separately. What actions do you take, what leaves the restricted case, and who resumes work?"
+  },
+  {
+    "id": "6",
+    "prompt": "Sunday 13 December at 06:20 Central you receive Priya's Production repair assignment 11. Judith's restricted evidence shows edge clipping on export 3 of library.jpg in package 9 at 10 Plum, failing Product rule 2. Priya assigns only that defect, authorizing correction from released ground 6 frame 20. Your corrected export 4 passes your image checks. Nathan's queue receives it at 07:40. At 07:50 an earlier job 63 unexpectedly returns a clean-looking library.jpg for ground 5. At 08:00 Nathan says ‘I have the old one.’ Detail the record and actions through the release decision."
+  },
+  {
+    "id": "7",
+    "prompt": "At 14:30 Judith reports that package 18 opens the lobby when the recipient selects Terrace. The current Photo exports manifest and verified files show terrace.jpg from the released terrace frame and lobby.jpg from the lobby frame. Nathan's package points both choices to lobby.jpg. The proposed fix changes the destination but retains the page title. What do you recommend and what evidence is needed before delivery?"
+  },
+  {
+    "id": "8",
+    "prompt": "Monday at 09:30, Priya's Photo assignment 15 arrives for 3 Elm. The signed list asks for six photographs. The brief cites Product edition 4 requiring JPEG, while a newly circulated edition 5 specifies a different format. Its applicability date and adoption are missing. A message from Sales suggests a seventh photograph for free. At 10:00 nobody has confirmed which edition governs. What do you send, to whom and by when? What would let you resume?"
+  },
+  {
+    "id": "9",
+    "prompt": "At 16:00 you inspect the release for 28 Pine. The signed list and brief call for a garden-side exterior. Ground frame 10 is tagged garden but shows the street. Your authorized source index contains no other garden frame. The field log says uploaded, and Malcolm's finding says coverage complete. The owner asks you to crop the street image to save time. No split has been approved. What can proceed and what record resolves the discrepancy?"
+  }
+]
