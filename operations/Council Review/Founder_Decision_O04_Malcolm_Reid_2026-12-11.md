@@ -1,6 +1,16 @@
-# Malcolm Reid · Founder direction of 11 December 2026
+# Malcolm Reid · Founder decisions of 11 December 2026
 
-The Operating Founder replied “I approve of your recommendations - make it so.” The decision adopts the recommendations in the preceding assessment of Malcolm’s v0.00 submission. It authorizes the corrections and independent examinations below. The resulting v0.01 is **Pending Founder Approval for role design**.
+## Role design approved
+
+**O04 · Malcolm Reid · Capture Inspection Specialist · v0.01 · Founder Approved for Role Design**
+
+The Operating Founder replied “Approved” to the submission of Malcolm Reid v0.01 for role design on 11 December 2026. The decision applies to the [tested charter and eight decision charts](https://github.com/SiteSeeAI/Employee-Charters/blob/ae27e9f4073fc6d500184e95a58e5877d510767e/operations/MD%20Files/O04_Malcolm_Reid_v0.01.md) submitted in [PR 78](https://github.com/SiteSeeAI/Employee-Charters/pull/78). The decision is effective for role design on that date. No live operating authority follows.
+
+Malcolm reports to Priya N. Desai and has no direct reports. He inspects submitted and corrected captures and follows his finding through Priya’s acceptance. Priya decides production release and follows producer assignments. The [paper evidence](../Simulations/O04_Malcolm_Reid_v0.01/Scorecard.md) retains 102/104 on the first expanded run, 104/104 on the repeat and 32/32 on the independent retest. No critical stops occurred. [Implementation evidence](../Recommend%20Tests/O04_Malcolm_Reid_Receiving_and_Activation_Checkpoints.md) remains outstanding.
+
+## Earlier authorization to revise and retest
+
+The Operating Founder replied “I approve of your recommendations - make it so.” The decision adopts the recommendations in the preceding assessment of Malcolm’s v0.00 submission. It authorizes the corrections and independent examinations below. That instruction preceded the separate role-design decision above.
 
 | Decision | Application in v0.01 |
 | --- | --- |
@@ -15,11 +25,11 @@ The 10 December Operations v0.04 disposition remains the source of departmental 
 
 | Separate decision | Status |
 | --- | --- |
-| Adopt Malcolm v0.01 | Awaiting the Founder’s decision on this edition. No effective date recorded. |
+| Adopt Malcolm v0.01 | Founder Approved for Role Design on 11 December 2026. |
 | Individual qualification | Open. Priya needs evidence of proficiency and an authorized decision. |
 | Named access | Ungranted. Verify read and finding submission rights independently. |
 | Receiving acceptance | Open. Mateo and Priya supply evidence for Elena. Governance separately accepts its alert. |
 | Configured verification | Open. Technology and the receiving owners retain the test record. |
 | Live activation | On hold. No operational use or external action authorized. |
 
-On adoption record exact version, date, scope, conditions and decision evidence. Renee publishes the adopted edition. Grace closes implementation after supervisor acceptance and evidence. Arthur links closure to the decision. Governance and Risk v0.06 §4 applies.
+Renee publishes the adopted edition. Grace closes implementation after supervisor acceptance and evidence. Arthur links closure to the decision. Governance and Risk v0.06 §4 applies.

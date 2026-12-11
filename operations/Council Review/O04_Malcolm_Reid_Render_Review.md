@@ -1,6 +1,8 @@
 # Malcolm Reid · v0.01 page review
 
-11 December 2026 · Pending Founder Approval for role design
+11 December 2026 · Founder Approved for Role Design
+
+After the Founder’s decision, only the title status, page status lines and sections 10–11 changed in the charter. The eight decision charts and worked cases remain as submitted.
 
 Rendered and inspected all 25 US Letter pages. Matched the narrative, headings, case captions and page notes to the corresponding Word pages and Markdown. Verified the Employee Manual v1.9 portrait in a one-inch square Word frame, five editable tables, eight embedded charts, 85 nodes and 96 labeled connections. The Markdown contains the editable Mermaid chart definitions. Each Word chart uses the matching rendered graphic. Page breaks can vary in other Word installations.
 

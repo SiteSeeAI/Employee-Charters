@@ -1,8 +1,8 @@
 # Malcolm Reid · Business Council review of v0.01
 
-11 December 2026 · Capture Inspection Specialist · Pending Founder Approval
+11 December 2026 · Capture Inspection Specialist · Founder Approved for Role Design
 
-**Decision requested** — Approve the revised role design. Malcolm’s job ends with a supported finding and follow-up through Priya’s acceptance. Priya assigns production, follows producer acceptance and assigns recovery. Malcolm remains responsible for his own open incident reports. The Founder’s approval of the revision work is recorded [separately](Founder_Decision_O04_Malcolm_Reid_2026-12-11.md).
+**Decision recorded** — The Founder approved v0.01 for role design on 11 December 2026. Malcolm’s job ends with a supported finding and follow-up through Priya’s acceptance. Priya assigns production, follows producer acceptance and assigns recovery. Malcolm remains responsible for his own open incident reports. The revision and role-design decisions are recorded [separately](Founder_Decision_O04_Malcolm_Reid_2026-12-11.md).
 
 ## Pass 1 · Who may decide
 
@@ -26,6 +26,6 @@ The lead reviewer marked the independent answers. The fresh reader then checked 
 
 ## Decision sources and limits
 
-- [Operations v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/00_Operations_Charter_v0.04.md), “Inspect, release and deliver,” “How to record and time every transfer,” “Experience assignment,” “Restricted exposure alert” and the 10 December disposition. [Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) §§2–3 and 5. The Founder’s 11 December instruction approves these corrections and examinations only.
+- [Operations v0.04](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/00_Operations_Charter_v0.04.md), “Inspect, release and deliver,” “How to record and time every transfer,” “Experience assignment,” “Restricted exposure alert” and the 10 December disposition. [Blueprint v0.00](https://github.com/SiteSeeAI/Employee-Charters/blob/main/operations/MD%20Files/SiteSee_Operations_Department_Blueprint_v0.00.md) §§2–3 and 5. The Founder authorized corrections and examinations, then separately approved the tested v0.01 for role design on 11 December.
 - Structure v2.4, Operations reporting register. Manual v1.9, Malcolm, Priya, Beatrice and Farah profiles. Architecture v1.6 §§4–5 and Appendix A. [Sales v0.14 §11](https://github.com/SiteSeeAI/Employee-Charters/blob/main/sales/MD%20Files/00_Sales_Charter_v0.14.md) governs inbound messages. Proactive outreach retains the next-open-business-morning rule.
 - [Scorecard](../Simulations/O04_Malcolm_Reid_v0.01/Scorecard.md) · [Page checks](O04_Malcolm_Reid_Render_Review.md) · [Outstanding tests](../Recommend%20Tests/O04_Malcolm_Reid_Receiving_and_Activation_Checkpoints.md) · [Earlier review](../Archive/O04_Malcolm_Reid_v0.00/Council%20Review/O04_Malcolm_Reid_Council_Review_v0.00.md)

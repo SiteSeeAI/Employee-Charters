@@ -1,12 +1,12 @@
 # Malcolm Reid · Receiving and activation checkpoints
 
-11 December 2026 · v0.01 · Pending Founder Approval for role design
+11 December 2026 · v0.01 · Founder Approved for Role Design
 
-The design exercises use fictional records. Every item below remains open. Use authorized nonproduction fixtures and grants for configured tests. Log test, version, owner, timestamps, evidence, disposition, next owner and retest. A supervisor must accept each exact result. Preserve all failed and superseded records.
+The design exercises use fictional records. Only role design is approved. The remaining items are open. Use authorized nonproduction fixtures and grants for configured tests. Log test, version, owner, timestamps, evidence, disposition, next owner and retest. A supervisor must accept each exact result. Preserve all failed and superseded records.
 
 | Decision or trial | Owner and proof required |
 | --- | --- |
-| Role design | The Operating Founder records approval, return or conditions against v0.01. Renee publishes only an approved edition. |
+| Role design | Approved on 11 December 2026 for v0.01. See the [Founder decision](../Council%20Review/Founder_Decision_O04_Malcolm_Reid_2026-12-11.md). |
 | Sender reconciliation | Wording compared against Beatrice v0.01 §§5–6. Mateo and Priya must prove both sides of Capture intake and Field correction against Malcolm §§4–6. Verify the signed order, property, exceptions, inventory, destination, storage job, model and replacement chain on both records. Elena records Operations acceptance or a specific return. |
 | Capture intake | Beatrice sends normal, unidentified, wrong-property, denied and replacement inventories. Malcolm accepts an identifiable defect for inspection, returns unbound versions and records pending decisions. Test actual receipt, return, corrected receipt and late escalation to Priya, including a holiday and missed update. |
 | Capture finding | Malcolm sends separate results for each output. Priya returns missing proof to Malcolm. Repeat with sound originals and a false finding. Require Malcolm’s linked correction without a vendor request. Only a supported source defect goes to Beatrice. Test a delayed response to Elena, a signed ban on a split release and an altered source after acceptance. Preserve sender follow-up and receiver decisions. |

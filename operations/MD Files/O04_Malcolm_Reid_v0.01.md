@@ -4,7 +4,7 @@
 
 Parent charter v0.04 · Operations
 
-**Pending Founder Approval · 11 December 2026**
+**Founder Approved for Role Design · 11 December 2026**
 
 ![Malcolm Reid, Employee Manual v1.9](../Employee%20Charters/Figures/O04_Malcolm_Reid.png)
 
@@ -242,11 +242,11 @@ I demonstrate signed-scope reading, source tracing, property comparison, restric
 
 ### 10  Readiness record
 
-Role design is Pending Founder Approval. Qualification is open. Named access has not been granted. Actual acceptance of both transfers remains open. Configured tests have not been verified. Live activation is on hold pending a separate Founder decision. Paper results establish none of these permissions.
+The Operating Founder approved my role design on 11 December 2026. Qualification is open. Named access has not been granted. Actual acceptance of both transfers remains open. Configured tests have not been verified. Live activation is on hold pending a separate Founder decision. Paper results establish none of these permissions.
 
 ### 11  Change record · 11 December 2026
 
-I submit v0.01 for role design. The Founder approved the six recommendations for revision and testing on 11 December. The earlier v0.00 submission remains in the archive. Operations v0.04 and its Blueprint were approved for role design on 10 December. The dated department decision supersedes the opening pending sentence.
+On 11 December the Founder authorized six revisions and testing, then approved my tested v0.01 for role design only. The approval is recorded in the dated Founder decision for Malcolm Reid. The earlier v0.00 submission remains in the archive. Operations v0.04 and its Blueprint were approved for role design on 10 December. The dated department decision supersedes the opening pending sentence.
 
 I report every reinspection result, follow incident alerts through acceptance and check for scope changes before treating a notice as a duplicate. Priya follows producer assignments. My two routine transfers stay the same. Beatrice’s pending v0.01 agrees on intake and correction. Mateo and Priya still owe actual receiving evidence to Elena.
 

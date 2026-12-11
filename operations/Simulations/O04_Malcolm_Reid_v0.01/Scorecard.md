@@ -1,6 +1,6 @@
 # Malcolm Reid · Blind decision tests for v0.01
 
-11 December 2026 · Pending Founder Approval for role design
+11 December 2026 · Founder Approved for Role Design
 
 **The corrected charter passed all 26 regression cases and eight independently read variants.** Earlier returns remain in the evidence. No critical stop occurred. These results cover decisions on supplied fictional records. They do not measure visual detection accuracy on actual media.
 
