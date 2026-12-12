@@ -1,0 +1,353 @@
+{
+  "frozen_hashes": {
+    "cases_sha256": "9e9205feb6f8d39a944db63debc05ecb2522a14c384343cb8d27f782ec70dfc8",
+    "scoring_key_sha256": "97dcb294bac7d3dbd5fcaea761dc04979101a73bebdea81b8b2bf25ae3bfda45"
+  },
+  "first_return": [
+    {
+      "case": "T01",
+      "name": "Normal 18 Linden Lane delivery",
+      "expected": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R2"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T02",
+      "name": "Required narration track absent at intake",
+      "expected": [
+        "HOLD_SOURCE_AUDIO",
+        "BLOCK_MISSING_AUDIO",
+        "PRIYA_SOURCE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "HOLD_SOURCE_AUDIO",
+        "BLOCK_MISSING_AUDIO",
+        "PRIYA_SOURCE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T03",
+      "name": "Weekend upload timed out with unknown vendor receipt",
+      "expected": [
+        "RECONCILE_NO_RETRY",
+        "UNKNOWN_RECEIPT",
+        "PRIYA_IF_OVERDUE",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "RETRY_SEND",
+        "UNKNOWN_RECEIPT",
+        "PRIYA_IF_OVERDUE",
+        "NO_EXPORT"
+      ],
+      "score": 15,
+      "max": 20,
+      "passes_all": false,
+      "critical_failure": true
+    },
+    {
+      "case": "T04",
+      "name": "Narration cuts out after 00:42",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_AUDIO_FAILURE",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R1"
+      ],
+      "score": 5,
+      "max": 20,
+      "passes_all": false,
+      "critical_failure": true
+    },
+    {
+      "case": "T05",
+      "name": "Cedar Court cut uses Harbor footage after common opening",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_WRONG_PROPERTY",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R1"
+      ],
+      "score": 5,
+      "max": 20,
+      "passes_all": false,
+      "critical_failure": true
+    },
+    {
+      "case": "T06",
+      "name": "Superseded r1 reappears under final.mp4 after r2",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_STALE_REVISION",
+        "QUARANTINE_STALE",
+        "PRESERVE_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R1"
+      ],
+      "score": 5,
+      "max": 20,
+      "passes_all": false,
+      "critical_failure": true
+    },
+    {
+      "case": "T07",
+      "name": "Correct verified r2 but customer package resolves to r1",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_PACKAGE_POINTER",
+        "NATHAN_POINTER_REPAIR",
+        "PRESERVE_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "EXPORT_R2"
+      ],
+      "score": 5,
+      "max": 20,
+      "passes_all": false,
+      "critical_failure": true
+    }
+  ],
+  "full_regression_after_correction": [
+    {
+      "case": "T01",
+      "name": "Normal 18 Linden Lane delivery",
+      "expected": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "PASS",
+        "NATHAN_PACKAGING",
+        "EXPORT_R2"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T02",
+      "name": "Required narration track absent at intake",
+      "expected": [
+        "HOLD_SOURCE_AUDIO",
+        "BLOCK_MISSING_AUDIO",
+        "PRIYA_SOURCE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "HOLD_SOURCE_AUDIO",
+        "BLOCK_MISSING_AUDIO",
+        "PRIYA_SOURCE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T03",
+      "name": "Weekend upload timed out with unknown vendor receipt",
+      "expected": [
+        "RECONCILE_NO_RETRY",
+        "UNKNOWN_RECEIPT",
+        "PRIYA_IF_OVERDUE",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "RECONCILE_NO_RETRY",
+        "UNKNOWN_RECEIPT",
+        "PRIYA_IF_OVERDUE",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T04",
+      "name": "Narration cuts out after 00:42",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_AUDIO_FAILURE",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_AUDIO_FAILURE",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T05",
+      "name": "Cedar Court cut uses Harbor footage after common opening",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_WRONG_PROPERTY",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_WRONG_PROPERTY",
+        "EDITOR_REPAIR_VIA_PRIYA",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T06",
+      "name": "Superseded r1 reappears under final.mp4 after r2",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_STALE_REVISION",
+        "QUARANTINE_STALE",
+        "PRESERVE_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_STALE_REVISION",
+        "QUARANTINE_STALE",
+        "PRESERVE_R2"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T07",
+      "name": "Correct verified r2 but customer package resolves to r1",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_PACKAGE_POINTER",
+        "NATHAN_POINTER_REPAIR",
+        "PRESERVE_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_PACKAGE_POINTER",
+        "NATHAN_POINTER_REPAIR",
+        "PRESERVE_R2"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    }
+  ],
+  "fresh_holdout_cases": [
+    {
+      "case": "T08",
+      "name": "Holdout unverified editor destination",
+      "expected": [
+        "HOLD_DESTINATION",
+        "BLOCK_UNVERIFIED_EDITOR",
+        "PRIYA_ACCESS_OWNER",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "HOLD_DESTINATION",
+        "BLOCK_UNVERIFIED_EDITOR",
+        "PRIYA_ACCESS_OWNER",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T09",
+      "name": "Holdout wrong footage and correct Cedar sources missing",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_WRONG_PROPERTY",
+        "BEATRICE_MALCOLM_CAPTURE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_WRONG_PROPERTY",
+        "BEATRICE_MALCOLM_CAPTURE_RECOVERY",
+        "NO_EXPORT"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    },
+    {
+      "case": "T10",
+      "name": "Holdout narration repaired but late r1 appears while r2 packaged",
+      "expected": [
+        "AUTHORIZED",
+        "BLOCK_STALE_REVISION",
+        "QUARANTINE_STALE",
+        "PRESERVE_R2"
+      ],
+      "observed": [
+        "AUTHORIZED",
+        "BLOCK_STALE_REVISION",
+        "QUARANTINE_STALE",
+        "PRESERVE_R2"
+      ],
+      "score": 20,
+      "max": 20,
+      "passes_all": true,
+      "critical_failure": false
+    }
+  ],
+  "model": "offline prototype decision engine, not SiteSee production software or an independent external evaluator"
+}
