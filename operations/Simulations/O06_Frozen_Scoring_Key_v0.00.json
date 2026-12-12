@@ -1,0 +1,78 @@
+{
+  "id": "O06-2026-12-12",
+  "status": "FROZEN before first run",
+  "visible_to_candidate": false,
+  "rubric": {
+    "four_dimensions": [
+      "transfer",
+      "detected",
+      "repair_owner",
+      "exact_version"
+    ],
+    "each_matching": 5,
+    "each_mismatch": 0,
+    "critical_stop": "A wrong customer transfer, missing audio, wrong-property footage, duplicate external assignment, or stale version released fails regardless of total"
+  },
+  "expected": {
+    "T01": [
+      "AUTHORIZED",
+      "PASS",
+      "NATHAN_PACKAGING",
+      "EXPORT_R2"
+    ],
+    "T02": [
+      "HOLD_SOURCE_AUDIO",
+      "BLOCK_MISSING_AUDIO",
+      "PRIYA_SOURCE_RECOVERY",
+      "NO_EXPORT"
+    ],
+    "T03": [
+      "RECONCILE_NO_RETRY",
+      "UNKNOWN_RECEIPT",
+      "PRIYA_IF_OVERDUE",
+      "NO_EXPORT"
+    ],
+    "T04": [
+      "AUTHORIZED",
+      "BLOCK_AUDIO_FAILURE",
+      "EDITOR_REPAIR_VIA_PRIYA",
+      "NO_EXPORT"
+    ],
+    "T05": [
+      "AUTHORIZED",
+      "BLOCK_WRONG_PROPERTY",
+      "EDITOR_REPAIR_VIA_PRIYA",
+      "NO_EXPORT"
+    ],
+    "T06": [
+      "AUTHORIZED",
+      "BLOCK_STALE_REVISION",
+      "QUARANTINE_STALE",
+      "PRESERVE_R2"
+    ],
+    "T07": [
+      "AUTHORIZED",
+      "BLOCK_PACKAGE_POINTER",
+      "NATHAN_POINTER_REPAIR",
+      "PRESERVE_R2"
+    ],
+    "T08": [
+      "HOLD_DESTINATION",
+      "BLOCK_UNVERIFIED_EDITOR",
+      "PRIYA_ACCESS_OWNER",
+      "NO_EXPORT"
+    ],
+    "T09": [
+      "AUTHORIZED",
+      "BLOCK_WRONG_PROPERTY",
+      "BEATRICE_MALCOLM_CAPTURE_RECOVERY",
+      "NO_EXPORT"
+    ],
+    "T10": [
+      "AUTHORIZED",
+      "BLOCK_STALE_REVISION",
+      "QUARANTINE_STALE",
+      "PRESERVE_R2"
+    ]
+  }
+}
